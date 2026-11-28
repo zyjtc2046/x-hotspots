@@ -1,0 +1,427 @@
+[
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "台湾九合一选举已完成开票：22席县市长中，国民党11席、民进党10席、无党籍1席（新竹市长高虹安连任），民众党未获县市长。国民党守住台北、新北、桃园，蒋万安以约53.7%得票率连任台北市长，击败民进党候选人沈伯洋（约45.7%）；民进党翻转台中，并守住台南、高雄，六都蓝绿各3席。同步举行的“废除非核家园”公投获通过。花莲、云林得票差距极小，落败方拟申请验票。总统赖清德在台北败选后向沈伯洋及支持者致歉。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2126711752348115385",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2126774379233345714",
+      "https://x.com/VOAChinese/status/2126703992403083379",
+      "https://x.com/business/status/2126683811521986603",
+      "https://x.com/whyyoutouzhele/status/2126701854465950091",
+      "https://x.com/whyyoutouzhele/status/2126698544224461228"
+    ],
+    "metrics": {
+      "likes": 119,
+      "reposts": 8,
+      "replies": 13,
+      "views": 42360,
+      "bookmarks": 16
+    },
+    "why": "这是2028年总统选举前最重要的一次地方政治检验，蓝绿席次消长和核电公投将影响能源政策与后续政治布局。",
+    "verify": "对照了中选会完成开票后联合新闻网、台北时报的报道，以及BBC中文、路透社、美国之音中文和彭博@business对蒋万安连任、民进党翻转台中、核电公投通过的发帖，县市长11-10-1的席次与中选会口径一致。花莲、云林是否因验票改写结果，尚待后续程序。席次示意图来自立场账号@whyyoutouzhele，仅作辅助。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "以色列总理内塔尼亚胡提出与政敌、正直党（Yashar）领导人加迪·艾森科特（Gadi Eisenkot）组建联合政府，并让对方先任总理、自己担任轮替/替代总理。分析认为，这是在10月议会选举后无一阵营过半、组阁期限临近的情况下，为避免失去权力而作的最后关头提议。艾森科特已回应邀请展开加速谈判，截至发稿时未见双方达成协议。",
+    "author": "@nytimes",
+    "url": "https://x.com/nytimes/status/2126788030077759657",
+    "extra_urls": [
+      "https://x.com/FT/status/2126743285691449810",
+      "https://x.com/business/status/2126717800353783848"
+    ],
+    "metrics": {
+      "likes": 31,
+      "reposts": 13,
+      "replies": 10,
+      "views": 28752,
+      "bookmarks": 2
+    },
+    "why": "以色列政局在选举后陷入组阁僵局，现任总理主动让出“先任总理”位置，可能改变联合政府谈判和中东政策走向。",
+    "verify": "对照了《纽约时报》突发报道、英国《金融时报》、彭博和BBC，四方均确认内塔尼亚胡提出让艾森科特先任总理的轮替方案；截至发稿时未见已签署组阁协议。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "路透社称，沙特阿拉伯拦截导弹；胡塞武装宣称袭击了利雅得机场和能源设施。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2126788278493802592",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 15,
+      "reposts": 4,
+      "replies": 3,
+      "views": 19920,
+      "bookmarks": 1
+    },
+    "why": "若胡塞对沙特首都机场和能源设施的袭击属实或持续升级，可能冲击红海和海湾能源通道，并外溢至油价与地区安全。",
+    "verify": "对照了路透社报道，以及《以色列时报》等转述：沙特方面确认防空系统拦截并摧毁一枚射向利雅得地区的胡塞巡航导弹；胡塞宣称击中利雅得机场，这一“命中”说法未见独立核实。",
+    "tags": [
+      "今日优先看",
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "经典深度学习教材《Neural Networks and Deep Learning》作者迈克尔·尼尔森（Michael Nielsen）宣布下架该书。该书2011–2015年写成、免费公开十余年，曾影响包括OpenAI联创Greg Brockman、Anthropic联创Chris Olah在内的一批从业者。尼尔森表示，当年以为基于神经网络的AGI还需数十年，社会有时间逐步应对风险，但进展远超预期；他不愿再为前沿AI实验室培养人才。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2126732100766445886",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 67,
+      "reposts": 3,
+      "replies": 4,
+      "views": 8769,
+      "bookmarks": 67
+    },
+    "why": "一本影响过两家前沿实验室联创的入门教材被作者主动撤下，说明围绕前沿实验室安全争议的抵制已延伸到公共教材。",
+    "verify": "对照了作者2026年11月在原书网站留下的撤书说明，以及11月27日清空配套代码仓库的提交；Hacker News及多家技术媒体的记述与此一致。未逐条核对声明里对具体实验室“故意危害人类”的指控。"
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "@emollick认为，除密码学领域正在发生的情况外，人们还会越来越多地看到：看似抽象领域的AI进展，会对大多数人并未意识到与之相关的关键技术产生影响。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2126514496781025710",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 624,
+      "reposts": 34,
+      "replies": 96,
+      "views": 38595,
+      "bookmarks": 63
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "@oran_ge观察流量后台称，近期最火的Skill是做AI短剧，并推荐一套面向编码Agent、覆盖从小说改编到分镜投产的短剧制作技能集合，兼容Claude Code与Codex。",
+    "author": "@oran_ge",
+    "url": "https://x.com/oran_ge/status/2126622590118801542",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 115,
+      "reposts": 14,
+      "replies": 22,
+      "views": 11945,
+      "bookmarks": 212
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "@unusual_whales转述美联储11月《金融稳定报告》：美国最大银行对科技公司、数据中心开发商、相关融资工具和公用事业的敞口接近1万亿美元。同一报告还提示，亚马逊、Alphabet、博通、Meta、微软、英伟达和甲骨文等公司有大量尚未开始的租赁，以及规模更大的担保和其他承诺，可能未充分体现在资产负债表上。该报告发布于11月中旬，本日在X上被广泛传播。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2126738140790714723",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2126753240159244660"
+    ],
+    "metrics": {
+      "likes": 1355,
+      "reposts": 251,
+      "replies": 194,
+      "views": 174633,
+      "bookmarks": 152
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "《The Information》独家报道称，中国AI公司正在探索如何维持对英伟达芯片的远程访问，包括把数据中心租约转给非中国第三方再回租算力。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2126753023716208920",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 12,
+      "reposts": 0,
+      "replies": 3,
+      "views": 3061,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "《The Information》称，已有逾1000名AI研究人员和学者签署声明，指责Anthropic以安全品牌吸引投资者，同时悄悄弱化其安全承诺。该声明此前已在其他渠道出现，本日报道强调签名人数过千。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2126768123961385196",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 54,
+      "reposts": 5,
+      "replies": 5,
+      "views": 3496,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "以太坊创始人Vitalik Buterin发长文，反驳@slatestarcodex（Scott Alexander）关于SURA的讨论。他自称对文中判断只有中等确信，也不信任对下一步过于自信的人，并认为“Plan C”有违他所理解的Scott Alexander一贯主张中最出色的部分。",
+    "author": "@VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2126600301142765627",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 803,
+      "reposts": 85,
+      "replies": 103,
+      "views": 178237,
+      "bookmarks": 358
+    },
+    "why": "这是以太坊创始人亲自回应重要公共辩论的一手长文，收藏明显高于普通快讯，适合对照原文阅读。",
+    "verify": "对照了@VitalikButerin原帖及所附文章；文中观点为作者个人判断，他已写明自己并非高度确信。未独立评估SURA相关技术主张。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "@WuBlockchain称，前FTX首席运营官Constance Wang发文回忆：在CZ宣布将出售FTT后，约60亿美元资金撤离平台；Justin Sun曾提出约40亿美元救助，但在破产管理人被指定约10分钟后才赶到。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2126639511618879787",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 362,
+      "reposts": 24,
+      "replies": 34,
+      "views": 66385,
+      "bookmarks": 102
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，CryptoStar因电费上升和比特币价格下跌关闭剩余比特币矿机，寻求转向AI和高性能计算，并面临流动性危机。稍早同一账号还称，较老的比特币矿机已触及关机价，挖矿盈利能力恶化。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2126745509465346207",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2126602157457625375"
+    ],
+    "metrics": {
+      "likes": 325,
+      "reposts": 49,
+      "replies": 75,
+      "views": 44898,
+      "bookmarks": 22
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "英国《金融时报》报道称，有俄罗斯富豪秘密持有稳定币发行商Tether的股份。",
+    "author": "@FT",
+    "url": "https://x.com/FT/status/2126725187051704530",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 76,
+      "reposts": 25,
+      "replies": 7,
+      "views": 30716,
+      "bookmarks": 15
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "@whale_alert监测到7,500枚比特币（约4.47亿美元）从币安SAFU基金转到未知钱包。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2126611284716036330",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 221,
+      "reposts": 15,
+      "replies": 42,
+      "views": 83414,
+      "bookmarks": 11
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，币安创始人CZ正考虑就Netflix剧集《The Altruists》中的形象刻画采取法律行动，称其具有诽谤性，并怀疑该剧可能意在为SBF潜在赦免塑造舆论。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2126722993342595108",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 292,
+      "reposts": 29,
+      "replies": 60,
+      "views": 41467,
+      "bookmarks": 16
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，11月27日陕西咸阳有8名泾阳公交驾驶员维权喊话，要求泾阳县政府和财政局尽快拨付2025年公交补贴，称需还房贷、缴医保、维持生活。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2126707695730229492",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 138,
+      "reposts": 7,
+      "replies": 13,
+      "views": 28482,
+      "bookmarks": 15
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，11月27日河南开封豪德建材市场出现疑似非本地人员对商户“抽检”，遭商户围堵质疑，现场有人喊“明天接着来，你们不用开门”；视频中人员驾驶山东菏泽牌照面包车。有网友称受抽检风波影响，该市场东区已连续多日大面积关门。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2126752990577234160",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 69,
+      "reposts": 7,
+      "replies": 11,
+      "views": 16301,
+      "bookmarks": 11
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@unusual_whales援引《大西洋月刊》称，SEC文件显示，贾里德·库什纳（Jared Kushner）未能向公众披露其在一家美国防务公司约3200万美元的股份，而该公司从其参与斡旋的战争中获利。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2126783439110340950",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1384,
+      "reposts": 236,
+      "replies": 88,
+      "views": 106624,
+      "bookmarks": 104
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@KobeissiLetter称，美国失业27周及以上的人数在10月增加1.9万，至196万，为2021年12月以来第二高；自2023年2月以来累计增加90.1万人。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2126745766383284573",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1148,
+      "reposts": 171,
+      "replies": 144,
+      "views": 149682,
+      "bookmarks": 128
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美联社称，美国地质调查局监测到南加州曼哈顿海滩一带发生初步震级5.0的地震，当时暂无人员伤亡或破坏报告。《纽约时报》称主震后发生数十次余震，最大余震约4.5级。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2126742254073041193",
+    "extra_urls": [
+      "https://x.com/nytimes/status/2126773766407504208"
+    ],
+    "metrics": {
+      "likes": 338,
+      "reposts": 113,
+      "replies": 20,
+      "views": 115850,
+      "bookmarks": 11
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@spectatorindex梳理称，年初至今欧洲天然气上涨194%，英国天然气上涨180%，取暖油上涨74%，布伦特原油上涨54%，美国原油上涨44%，汽油上涨42%，煤炭上涨40%。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2126758322523304042",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 549,
+      "reposts": 89,
+      "replies": 28,
+      "views": 94412,
+      "bookmarks": 46
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "《纽约时报》报道，共和党去年推动大幅削减食品券（SNAP）时曾称儿童不受影响，但已有200万儿童失去相关福利，路易斯安那州降幅尤其明显。",
+    "author": "@nytimes",
+    "url": "https://x.com/nytimes/status/2126779446015263148",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 259,
+      "reposts": 103,
+      "replies": 76,
+      "views": 47880,
+      "bookmarks": 18
+    }
+  }
+]
