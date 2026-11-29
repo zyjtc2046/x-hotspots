@@ -423,5 +423,200 @@
       "views": 47880,
       "bookmarks": 18
     }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "《华盛顿邮报》报道称，伊朗曾利用埃隆·马斯克旗下 SpaceX 的星链（Starlink）卫星互联网，协助对美军采取行动。报道指，在2026年3月初对美军的报复性打击中，伊方曾用星链做指挥控制，并用于监视单向攻击无人机。马斯克获悉后据称大为不满。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2126799753132511612",
+    "extra_urls": [
+      "https://x.com/DeItaone/status/2126800917311660038",
+      "https://x.com/TechCrunch/status/2126805611840942097",
+      "https://x.com/zaobaosg/status/2126863003794501787"
+    ],
+    "metrics": {
+      "likes": 1032,
+      "reposts": 121,
+      "replies": 129,
+      "views": 185488,
+      "bookmarks": 49
+    },
+    "why": "如果属实，这意味着美国公司的民用卫星网络曾被对手用于对美军的指挥与无人机作战，会直接推高对星链开户、管控和出口限制的争议。",
+    "verify": "对照了《华盛顿邮报》2026年11月28日报道：伊方在2026年3月初的行动中使用星链做指挥控制并监视单向攻击无人机；报道援引一份据称的美军中央司令部机密更新，但五角大楼表示不掌握该报告、也未予以确认。报道并未证实星链被用于3月1日导致6名美军死亡的科威特舒艾巴港（Port Shuaiba）无人机袭击。纽约邮报、耶路撒冷邮报、Fortune、TechCrunch和联合早报均转述同一报道。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "11月27日，湖南常德中院一审认定，广西壮族自治区党委原副书记、自治区政府原主席蓝天立受贿5.87亿余元，判处死刑缓期二年执行，剥夺政治权利终身，没收个人全部财产；死缓减为无期徒刑后终身监禁，不得减刑、假释。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2126858691723026903",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 103,
+      "reposts": 7,
+      "replies": 15,
+      "views": 40409,
+      "bookmarks": 19
+    },
+    "why": "这是近期级别最高的省部级官员刑事判决之一，受贿金额接近6亿元并适用终身监禁，是观察本轮反腐力度的重要节点。",
+    "verify": "对照了最高人民法院权威发布、人民网和央视网2026年11月27日报道，判决日期、法院、罪名、5.87亿余元数额以及死缓并在减为无期徒刑后终身监禁、不得减刑假释等主刑内容一致。X上该条由@whyyoutouzhele发布，文中关于二十大广西代表团讨论等背景叙述是该账号的解读，判决结果本身与官方报道相符。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "@unusual_whales转述彭博称，Anthropic首席执行官达里奥·阿莫代（Dario Amodei）认为“开放权重”AI模型是威胁，而英伟达首席执行官黄仁勋复职后，Anthropic可能在这场路线之争中落于下风。《The Information》则报道，特朗普与万斯支持黄仁勋回归，部分是因为他们视黄为保护开源AI的关键人物，担心OpenAI、Anthropic等封闭模型公司变得过于强大。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2126813638589878490",
+    "extra_urls": [
+      "https://x.com/theinformation/status/2126798303673159939"
+    ],
+    "metrics": {
+      "likes": 1948,
+      "reposts": 102,
+      "replies": 132,
+      "views": 209686,
+      "bookmarks": 119
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "BBC报道，谷歌已停止在比利时建设一座人工智能数据中心，当地当局认定该项目属于“违法施工”。工程位于瓦隆大区法尔西安讷/艾索-普雷勒（Farciennes/Aiseau-Presles），修订后的规划许可此前被撤销，谷歌仍继续施工后被责令停工；其上诉将于2027年1月7日开庭。",
+    "author": "@BBCWorld",
+    "url": "https://x.com/BBCWorld/status/2126865932421067085",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 121,
+      "reposts": 45,
+      "replies": 16,
+      "views": 58133,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Coinbase发文称，尽管近期有“人工智能突破可能削弱现代密码学”的传闻，客户资产仍然安全；该公司表示，目前没有人公开演示过对主流区块链签名方案的实际攻击，并正在为网络转向后量子密码学做准备。这是对昨日午报所报斯科特·阿罗森“理论密码分析突破”讨论的交易所回应。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2126851237333110819",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 300,
+      "reposts": 43,
+      "replies": 57,
+      "views": 36014,
+      "bookmarks": 15
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "特朗普家族关联的 World Liberty Financial（WLFI）称，已出售部分金库中的 ETH 和 mETH 以偿还债务、降低清算风险，并将 WLFI 抵押品清算价下调约70%至约0.00631美元，同时称未出售 WLFI 代币。@lookonchain还监测到，金库公司 ALT5 Sigma 将约35.8亿枚 WLFI（约6095万美元）转入 BitGo 后又转出，并称其以每股/每枚0.20美元购入的约72.8亿枚目前浮亏约13.3亿美元（约-91%）。这是昨日晚报所报 WLFI 大跌之后的新进展。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2126828607209173111",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2126871663488987320",
+      "https://x.com/lookonchain/status/2126878883962302555"
+    ],
+    "metrics": {
+      "likes": 226,
+      "reposts": 40,
+      "replies": 63,
+      "views": 39537,
+      "bookmarks": 9
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "联合早报称，全国政协副主席胡春华发文表示，要“全面学、反复学、深入学”中共总书记习近平讲话，并写明始终忠诚核心、拥戴核心、维护核心、捍卫核心，坚持对习近平思想的信仰信念，自觉接受组织管理监督。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2126859106237501813",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 182,
+      "reposts": 14,
+      "replies": 59,
+      "views": 82258,
+      "bookmarks": 37
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号称，企业家薛健在向习近平发表公开信后，其百度百科词条被删除。公开信内容在海外媒体中被报道为要求习近平放弃连任。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2126805033870393645",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1125,
+      "reposts": 64,
+      "replies": 50,
+      "views": 232171,
+      "bookmarks": 161
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@unusual_whales援引ProPublica称，五角大楼正考虑向一家与唐纳德·特朗普Jr.有资金关联的初创公司提供约150亿美元贷款，规模将跻身美国史上最大政府贷款之列。报道指该公司为加州的 Hadrian Automation，特朗普Jr.担任合伙人的风投机构1789 Capital是其投资者；五角大楼称讨论仍处早期，政治关系不参与拨款决定，并对150亿美元这一金额表述有异议。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2126828737731998199",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1971,
+      "reposts": 285,
+      "replies": 166,
+      "views": 289645,
+      "bookmarks": 227
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，特朗普将于周五为台积电在亚利桑那州的大规模晶圆厂扩建项目奠基，预计将带来逾2.1万个就业岗位。公开报道指仪式定于2026年12月4日，对应台积电菲尼克斯园区第五阶段扩建及南校园项目。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2126806833645891687",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 5171,
+      "reposts": 362,
+      "replies": 104,
+      "views": 165779,
+      "bookmarks": 195
+    }
   }
 ]
