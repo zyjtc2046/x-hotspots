@@ -1,0 +1,379 @@
+[
+  {
+    "date": "2026-12-01",
+    "category": "AI",
+    "summary": "OpenAI与CEO萨姆·奥特曼（Sam Altman）提出，应对超智能相对人类的聪明程度设限，且可随安全措施的信心和人类能力提高而放宽；官方称必须确保人类对未来保持控制，并为此公布两项原则。",
+    "author": "@sama",
+    "url": "https://x.com/sama/status/2127475421830852976",
+    "extra_urls": [
+      "https://x.com/OpenAI/status/2127474840118702200",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    ],
+    "metrics": {
+      "likes": 6382,
+      "reposts": 594,
+      "replies": 1871,
+      "views": 718987,
+      "bookmarks": 1794
+    },
+    "why": "这是ChatGPT四周年之际，OpenAI首次把“超智能相对人类的能力上限”写成公开原则，会直接影响前沿实验室的竞赛节奏和治理辩论。",
+    "verify": "已对照@OpenAI、@sama原帖及官网文章《People must remain in control of the future》，“人类必须保持对未来的控制”、上限可随安全保障和人类能力提高而放宽等表述一致。文中未给出具体数值上限或执行机制。有转述称OpenAI曾在9月暂停训练最强模型并“付出了真实的竞争代价”，细节以官网和原帖为准。"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "AI",
+    "summary": "《卫报》称，Anthropic即将公布一项可攻击后量子加密标准ML-KEM的量子算法，并至少推迟6周训练下一款模型。该结果需要量子计算机才能执行，并不等于现网加密或比特币已被破解。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2127480633559543849",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 8470,
+      "reposts": 664,
+      "replies": 358,
+      "views": 802287,
+      "bookmarks": 1269
+    },
+    "why": "ML-KEM是美国国家标准与技术研究院（NIST）主推的后量子标准，若该结果成立，会影响银行、云厂商和即时通讯的远期加密路线，但不是“现在的互联网加密已被破解”。",
+    "verify": "已对照《卫报》报道和WIRED解读：这是针对格密码/ML-KEM的量子算法，需要量子计算机才能执行，不威胁目前广泛使用的RSA或椭圆曲线，也不等于立刻攻破比特币或Signal；《卫报》还引述理论计算机科学家斯科特·亚伦森（Scott Aaronson）称，更常用的RSA目前未被触及。@KobeissiLetter帖中“已威胁银行、政府广泛使用的加密标准”容易被理解成现网已被攻破，这一表述过满，已按上述报道收窄。本窗口结束时尚未看到Anthropic正式论文公布。"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "AI",
+    "summary": "萨姆·奥特曼发帖纪念ChatGPT上线四周年，称AI进步惊人、社会得到了真正好的东西，但对未来四年“更有保留”，强调仍须设定限制以保住人类控制权。",
+    "author": "@sama",
+    "url": "https://x.com/sama/status/2127481816756216165",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 10082,
+      "reposts": 703,
+      "replies": 901,
+      "views": 431475,
+      "bookmarks": 685
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "AI",
+    "summary": "《The Information》独家：一名推理云厂商高管称，英伟达部分最先进服务器芯片的多年期租赁价在两三周内下跌30%至40%；若跌势持续，可能挤压高杠杆采购硬件的云厂商，并最终抑制芯片订单。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2127470252443234349",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 173,
+      "reposts": 38,
+      "replies": 20,
+      "views": 74613,
+      "bookmarks": 81
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "AI",
+    "summary": "@xiaohu称，字节跳动发布Seed Audio 1.5，可为无声视频生成对白、音效和音乐，单次最长约6分钟，并支持最多6个音色参考、分轨，以及对30多个语种的翻配。",
+    "author": "@xiaohu",
+    "url": "https://x.com/xiaohu/status/2127431043032707225",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 87,
+      "reposts": 12,
+      "replies": 10,
+      "views": 8041,
+      "bookmarks": 72
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "AI",
+    "summary": "@turingou展示自做工具，把各云端Agent云电脑里的浏览器和可用真机汇到一处，便于接管，并自动填入Apple密码和1Password。",
+    "author": "@turingou",
+    "url": "https://x.com/turingou/status/2127372038478471319",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 147,
+      "reposts": 7,
+      "replies": 9,
+      "views": 27309,
+      "bookmarks": 134
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，加纳央行因针对金融系统的网络攻击，临时限制银行和手机钱包取现。英国广播公司（BBC）和加纳央行的口径是下调取现与转账额度，并称存款未被窃取；当局认为这是涉及多个人工智能代理的“agent swarm”攻击。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127490553084359086",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 231,
+      "reposts": 41,
+      "replies": 41,
+      "views": 29645,
+      "bookmarks": 19
+    },
+    "why": "这是过去24小时里少有的、由官方确认并已影响到银行和移动支付取现额度的金融系统攻击，而且当局公开将其与多代理人工智能攻击联系起来。",
+    "verify": "已对照加纳央行2026年11月29日新闻稿和BBC报道：央行临时下调银行账户与手机钱包的每日额度，并要求银行延长营业时间，称客户资金未被改动。BBC写明当局认为这是“agent swarm”攻击，即由多个人工智能代理发起。Cointelegraph原帖写“限制取现”，比官方“下调额度”更绝对，正文已按官方口径表述。"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，上周XRP现货ETF录得净流入约698万美元，而比特币、以太坊和Solana现货ETF分别为净流出约16.4亿美元、2.87亿美元和395万美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127296752092840187",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 451,
+      "reposts": 72,
+      "replies": 89,
+      "views": 51104,
+      "bookmarks": 21
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Crypto",
+    "summary": "@lookonchain称，地址0x7245在2021年12月以太坊接近高点时以约4278美元买入10117枚ETH并质押，近两日以约1663美元卖出10000枚ETH；即便计入约165万美元质押收益，仍亏损约2480万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2127292823422820384",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 405,
+      "reposts": 38,
+      "replies": 88,
+      "views": 80123,
+      "bookmarks": 25
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，德国联邦网络安全局（BSI）表示正在“密集”核查RSA-2048已被破解的说法，并提醒比特币使用的是椭圆曲线签名，而不是RSA。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127477726806241455",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 205,
+      "reposts": 29,
+      "replies": 36,
+      "views": 31529,
+      "bookmarks": 18
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Crypto",
+    "summary": "CoinDesk称，与特朗普家族关联的World Liberty Financial在Dolomite上借入的USD1多于其存入金额，抽空该借贷池，导致其他存款人暂时无法取出；因其同时是最大贷款方和借款方，可以内部结清自身债务。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2127472743712973184",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 130,
+      "reposts": 21,
+      "replies": 37,
+      "views": 16780,
+      "bookmarks": 7
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国内形势",
+    "summary": "《金融时报》称，中国宣布对可能用于军事目的的腿式及其他人形机器人相关物项实施出口管制。商务部、海关总署公告显示，相关管制自2026年12月29日起实施；普通达不到管制构型的双足人形机器人硬件可豁免，但专为腿式机器人设计的软件和技术仍受管制。",
+    "author": "@FT",
+    "url": "https://x.com/FT/status/2127507476907974761",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 15,
+      "reposts": 5,
+      "replies": 2,
+      "views": 6930,
+      "bookmarks": 3
+    },
+    "why": "这是中国首次把部分高性能腿式机器人及相关软件、技术纳入出口许可管理，关系到机器人产业链和外销节奏。",
+    "verify": "已对照商务部、海关总署2026年第63号公告及商务部新闻发言人答问：自12月29日起，对部分高性能腿式或轮足机器人、指定一体化关节，以及专为腿式机器人设计的软件和技术实施出口许可；普通无法组成受控构型的双足人形机器人硬件不在硬件管制之列。@FT原帖较简略，细节以官方公告为准。该帖本身热度未达常规门槛，因属官方政策而作为价值观察收入。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国内形势",
+    "summary": "@_FORAB称，界面新闻证实网红“梭哈哥”周文强已被刑事拘留，其多个账号自今年8月停更。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2127331083918413990",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 297,
+      "reposts": 22,
+      "replies": 89,
+      "views": 119873,
+      "bookmarks": 85
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国内形势",
+    "summary": "立场账号称，南京传媒学院学工公众号11月27日发文称校园网会进行安全监测，学生“翻墙”一经查实，最高可至留校察看甚至退学，并提到发现同学“翻墙”可向辅导员报告；该文随后被删除。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127331803283468432",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 305,
+      "reposts": 16,
+      "replies": 40,
+      "views": 64662,
+      "bookmarks": 51
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国内形势",
+    "summary": "立场账号转述新华社：2027年度国考公共科目实际参考270.4万人，约76人竞争一个计划名额；比上一年实际参考283.1万人少约12.7万，竞争比由约74:1升至约76:1。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127326780750971077",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 76,
+      "reposts": 4,
+      "replies": 7,
+      "views": 42886,
+      "bookmarks": 21
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "立场账号称，瑞典议会投票让乌尔夫·克里斯特松（Ulf Kristersson）及其中右翼联盟再执政四年，这将是需要瑞典民主党配合才能通过预算和政策的少数派政府。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2127390431801389512",
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2127389900987133963",
+      "https://x.com/business/status/2127435022772609234"
+    ],
+    "metrics": {
+      "likes": 4833,
+      "reposts": 529,
+      "replies": 70,
+      "views": 103905,
+      "bookmarks": 116
+    },
+    "why": "这是瑞典大选后僵持两个多月、中间党转而支持之后的正式投票结果，北欧政府走向由此确定；11月30日午报和晚报只预告了表决时间，尚未报道结果。",
+    "verify": "已对照瑞典议会官网：赞成127、反对158、弃权63、缺席1，因反对票未满175票的否决门槛而通过；中间党16票赞成、7票反对、2票弃权，瑞典民主党61票弃权。彭博@business和美联社亦报道其获得新任期。主帖来自立场账号@visegrad24，事实部分与官网一致。正式交接还要在有国王出席的国务会议（Council of State）上完成。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "美联社称，美国向在华经营的美国企业发出新警告，指北京近期举措使营商环境恶化，企业遵守美国法律的风险上升。美国国务院、国土安全部和贸易代表办公室的联合咨询提到，新规可能导致资产被扣押、因遵守美方制裁或出口管制而受罚、供应链外迁受罚，以及外籍高管面临出入境限制。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2127495858631393345",
+    "extra_urls": [
+      "https://x.com/DeItaone/status/2127493447514734758"
+    ],
+    "metrics": {
+      "likes": 160,
+      "reposts": 81,
+      "replies": 31,
+      "views": 51650,
+      "bookmarks": 26
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基称，当天在基辅首次与美军欧洲司令部司令讨论安全保障的具体方案，并称美欧已共同确认相关选项；谈判还更认真地讨论安全保障与战后重建资金的直接联系，团队将为他与美国总统、国会及欧方代表的会谈做准备。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2127503272424374603",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1400,
+      "reposts": 268,
+      "replies": 134,
+      "views": 46884,
+      "bookmarks": 34
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "立场账号称，德国特里尔警方逮捕22岁约旦交换生Abdullah Z.，其被指预谋对当地圣诞市场发动自杀式袭击；市场此前已疏散。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2127490156617679295",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 4449,
+      "reposts": 555,
+      "replies": 118,
+      "views": 136433,
+      "bookmarks": 282
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "@spectatorindex称，胡塞武装控制的也门首都萨那传出爆炸声。独立确认仍不足。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2127507986625261975",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 230,
+      "reposts": 36,
+      "replies": 7,
+      "views": 49052,
+      "bookmarks": 10
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "路透社称，巴基斯坦首位进入轨道、也是首位登上中国空间站的外国人Zeeshan Ali，结束为期五天的任务后返回地球，两国均视为里程碑。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2127329286160032048",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 587,
+      "reposts": 101,
+      "replies": 17,
+      "views": 72688,
+      "bookmarks": 24
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "category": "国际形势",
+    "summary": "@unusual_whales转述《华尔街日报》独家报道：Robinhood计划自2027年1月起允许用户在周末交易股票。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2127512479790182842",
+    "extra_urls": [
+      "https://x.com/WSJ/status/2127503456692797564"
+    ],
+    "metrics": {
+      "likes": 213,
+      "reposts": 21,
+      "replies": 42,
+      "views": 51168,
+      "bookmarks": 14
+    }
+  }
+]
