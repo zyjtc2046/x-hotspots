@@ -375,5 +375,269 @@
       "views": 51168,
       "bookmarks": 14
     }
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Anthropic官方账号宣布，已发布一组关于格密码（lattice cryptography）的理论论文，称这是其评估模型、并让加密更难被攻击的工作的一部分。密码学事件评估组（CIRG）11月30日的初步评估指出，最受关注的是针对某些模格问题的量子拟多项式算法，所需算力被形容为“星系级”（galactic），对目前美国国家标准与技术研究院（NIST）后量子标准ML-KEM、ML-DSA的现行参数并不构成实际攻击，建议继续推进后量子迁移，并采用混合、可替换的密码设计。论文与Lean 4形式化已放到GitHub仓库anthropics/formal-math。这是今日早报所报《卫报》预告、当时论文尚未公布之后的官方公开。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+    "extra_urls": [
+      "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices",
+      "https://cirg.org/statements/1/",
+      "https://x.com/cz_binance/status/2127556840234119292",
+      "https://x.com/dotey/status/2127549067517370653",
+      "https://x.com/VitalikButerin/status/2127586485075665160",
+      "https://x.com/Polymarket/status/2127539611677454835"
+    ],
+    "metrics": {
+      "likes": 27672,
+      "reposts": 4642,
+      "replies": 1650,
+      "views": 3748962,
+      "bookmarks": 9642
+    },
+    "why": "早报还只看到媒体预告；本窗口Anthropic正式公开论文，并由独立评估组给出“对现行参数没有实际威胁、后量子迁移应继续”的结论，直接关系到加密路线和此前的市场恐慌。",
+    "verify": "已对照@AnthropicAI原帖、GitHub仓库anthropics/formal-math中的四篇论文说明、CIRG 11月30日声明，以及美联社、WIRED的解读：结果由内部研究用Claude模型发现，属于渐近意义上的理论算法，并不适用于ML-KEM固定环次数n=256的现行参数，现网广泛使用的RSA或椭圆曲线也不在其列。@cz_binance、@dotey、@VitalikButerin等亦转述了“对今天的系统没有实际影响”这一结论。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "立场账号称，Anthropic首席执行官达里奥·阿莫迪（Dario Amodei）发表文章《We Must Pace the Frontier, Part 2》，主张为人工智能设定“速度上限”，尤其要限制用现有模型改进下一代模型、以防失控的递归自我提升。华尔街日报中文亦转述他呼吁立法，并由合格机构设定能力与安全门槛；报道还提到，该公司正将其下一代模型的训练再推迟至少六周。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2127542996774379640",
+    "extra_urls": [
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "https://x.com/ChineseWSJ/status/2127560832150102208",
+      "https://x.com/dotey/status/2127524628121715013"
+    ],
+    "metrics": {
+      "likes": 330,
+      "reposts": 36,
+      "replies": 31,
+      "views": 86903,
+      "bookmarks": 27
+    },
+    "verify": "已对照阿莫迪个人网站原文和华尔街日报中文转述：文章主张由合格政府机构设定能力与安全制度、要求安全改进，并设置等待期。推迟下一代模型训练至少六周，今日早报已结合《卫报》报道提及，本窗口是其公开文章和中文媒体的跟进。这是政策倡议，并非已经立法。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "@vista8称，百度开源文心Unlimited SVG，能像画师临摹一样逐笔复刻原始图像，输出可编辑的SVG矢量图；并称该模型每步约激活0.5B参数，有可能在普通笔记本上部署。",
+    "author": "@vista8",
+    "url": "https://x.com/vista8/status/2127607056085688816",
+    "extra_urls": [
+      "https://huggingface.co/baidu/Unlimited-SVG"
+    ],
+    "metrics": {
+      "likes": 67,
+      "reposts": 8,
+      "replies": 16,
+      "views": 4730,
+      "bookmarks": 83
+    },
+    "verify": "已对照Hugging Face页面baidu/Unlimited-SVG及IT之家等报道：2026年12月1日开源，可将图像转为带坐标、分组和图层信息的可编辑SVG；总参数约3.34B，每token约激活0.5B，支持最高2048×2048输入，权重和代码已开源。@vista8“普通笔记本就能部署”是据此作出的推断，原文未给出官方运行基准。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "@fxtrader称，英伟达宣布将在以色列大规模建设人工智能基础设施，与Crusoe、Highrise AI、Nebius及SDS AI等合作，部署超过20万块Blackwell和Rubin GPU，相关设施计划于2030年前陆续投入运营。",
+    "author": "@fxtrader",
+    "url": "https://x.com/fxtrader/status/2127561687670866067",
+    "extra_urls": [
+      "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+    ],
+    "metrics": {
+      "likes": 56,
+      "reposts": 4,
+      "replies": 14,
+      "views": 20605,
+      "bookmarks": 8
+    },
+    "verify": "已对照英伟达新闻稿以及美联社、以色列时报报道：Crusoe、Highrise AI、Nebius和SDS AI将在以色列的“AI工厂”部署超过20万块Blackwell和Rubin GPU，分阶段至2030年。SDS AI计划2027年先部署30240块Rubin、2029年合计约10万块。这是建设规划，并非已经全部装机。"
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "立场账号称，莫斯科交易所和圣彼得堡交易所开始交易加密货币。俄罗斯媒体和交易所公告显示，自2026年12月1日起，莫斯科交易所与圣彼得堡交易所（SPB交易所）上线比特币、以太坊和USDT现货；莫斯科交易所提供与卢布及USDX的交易对，时段约为莫斯科时间6:50至23:50，初期为经纪商逐步接入的试点；圣彼得堡交易所提供与卢布的交易对，时段约9:00至16:00，当天卢布结算。非合格投资者设有年度额度上限。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127518234140147894",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 254,
+      "reposts": 39,
+      "replies": 30,
+      "views": 32494,
+      "bookmarks": 8
+    },
+    "verify": "已对照俄新社、Vedomosti报道及圣彼得堡交易所公告：启动日期和交易品种一致。USDT交易仍有规模限制；非合格投资者每年每家经纪商上限约30万卢布，并需通过测试。Cointelegraph原帖较简略，细节以交易所和俄媒为准。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "立场账号称，特朗普媒体（Trump Media & Technology Group）已回购全部8.835亿美元、2028年5月到期的未偿还可转债。公司新闻稿称，约4.5亿美元来自新的比特币抵押融资，其余用自有现金（包括出售与比特币相关证券的所得）；回购后相关票据已全部结清。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127520749963387009",
+    "extra_urls": [
+      "https://www.globenewswire.com/news-release/2026/11/30/3412470/0/en/trump-media-completes-repurchase-of-all-883-5-million-in-outstanding-convertible-notes.html"
+    ],
+    "metrics": {
+      "likes": 234,
+      "reposts": 34,
+      "replies": 52,
+      "views": 46021,
+      "bookmarks": 18
+    },
+    "verify": "已对照公司2026年11月30日新闻稿：持有人有权要求公司于当天回购这些零票息、2028年5月29日到期的票据；新融资约4.5亿美元专门用于回购，其余用账面现金。新闻稿未披露贷款方、利率、期限和抵押了多少比特币。暂任首席执行官凯文·麦古恩（Kevin McGurn）还提到，公司计划下月完成与TAE Technologies的合并，并将择机把未抵押比特币换成现金。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "@lookonchain称，与特朗普家族关联的World Liberty Financial（WLFI）当日又以约1636美元卖出5725枚ETH（约936万美元），并卖出18392.55枚SOL（约130万美元）用于还款。这是对昨日已报该代币大跌、以及今日早报所报其在Dolomite借贷池操作之后的链上跟进。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2127575971322859864",
+    "extra_urls": [
+      "https://x.com/lookonchain/status/2127601037490135359",
+      "https://x.com/Cointelegraph/status/2127606324326244602"
+    ],
+    "metrics": {
+      "likes": 170,
+      "reposts": 14,
+      "replies": 31,
+      "views": 43946,
+      "bookmarks": 4
+    },
+    "verify": "目前主要依据@lookonchain的链上解读，@Cointelegraph亦做了转述；本窗口未独立核对交易哈希。卖出价格和“用于还款”的定性以链上分析账号为准，可能存在地址归集误判。昨日已报道该代币两日跌幅超过60%，本条只记新的卖出，不重复报价。"
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号转述Hysteria团队11月27日声明称，外部开发者haruue仅因给这款开源翻墙工具写过代码，于2025年12月被江西赣州国安抓捕，2026年10月以“破坏计算机信息系统罪”被判处有期徒刑三年六个月。团队称其并无项目控制权，并指办案人员向其及家人施压、迫使其认罪认罚；还称多地国安向光圈（apernet）成员在国内的亲友施压，要求关闭服务器出租业务、交出数据和客户资料，并移交项目控制权。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127553273963888814",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 698,
+      "reposts": 64,
+      "replies": 31,
+      "views": 72831,
+      "bookmarks": 139
+    },
+    "verify": "已对照Hysteria官方Telegram频道11月27日声明及转述：目前公开信息几乎全部来自项目方单方陈述，未见判决书、家属或律师的公开说明，也未见官方回应，因此不能认定“仅因贡献代码而获刑”已得到独立证实。团队表示项目开发和光圈业务仍在继续。本账号11月25日曾转述甘文关于贡献者被抓的消息，团队称当时外界细节“并不完全准确”。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "立场账号称，加拿大政府怀疑遭到大规模人工智能辅助网络攻击。美联社等转述，加政府已在其网络中发现疑似由恶意行为者使用人工智能工具实施的未授权活动，并警告部分面向公众的网站和服务可能暂时下线。加拿大首席信息官办公室11月30日声明证实：过去数周在政府网络中发现未授权活动，看起来是恶意行为者使用了人工智能工具；为打补丁，可能暂时关闭部分公共网页和服务。外交部出口许可系统NEXCOL此前曾关停并已恢复。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2127602478455914812",
+    "extra_urls": [
+      "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "https://x.com/Polymarket/status/2127599179975496099",
+      "https://x.com/Cointelegraph/status/2127597858807271678"
+    ],
+    "metrics": {
+      "likes": 1590,
+      "reposts": 247,
+      "replies": 56,
+      "views": 135189,
+      "bookmarks": 118
+    },
+    "why": "这是继近日加纳央行之后，又一个由官方确认、并可能让政府公共服务暂时下线的“人工智能辅助”网络攻击案例，说明这类手法已进入国家基础设施层面。",
+    "verify": "已对照加拿大财政部秘书处首席信息官办公室11月30日声明，以及美联社、CBC报道，核心表述一致。声明写的是“疑似由使用人工智能工具的恶意行为者造成的未授权活动”，不是已定性的“大规模攻击”；@spectatorindex原帖“large-scale”表述偏满，正文已按官方口径收窄。已知受影响系统包括全球事务部的NEXCOL出口许可系统（11月25日关停、28日恢复）。攻击来源和是否已造成个人信息泄露，官方称仍在调查。",
+    "tags": [
+      "今日优先看",
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "昨日午报已报中联部宣布金正恩将对中国进行国事访问、但未公布日期。本窗口出现行程进展：自由亚洲电台等称，朝中社确认金正恩应习近平邀请，于11月30日晚乘专列离开平壤访华；南华早报亦报道其乘夜班专列前往中国，展开首次被中方定性为国事访问的行程。华尔街日报中文转述，中国外交部周一表示金正恩即将访华。",
+    "author": "@RFA_Chinese",
+    "url": "https://x.com/RFA_Chinese/status/2127556579117674629",
+    "extra_urls": [
+      "https://x.com/SCMPNews/status/2127591971082400069",
+      "https://x.com/ChineseWSJ/status/2127598660015853716"
+    ],
+    "metrics": {
+      "likes": 9,
+      "reposts": 0,
+      "replies": 4,
+      "views": 9347,
+      "bookmarks": 3
+    },
+    "verify": "对照了自由亚洲电台、南华早报对朝中社关于11月30日晚出发的转述，以及华尔街日报中文对外交部表态的报道。中方此前公报未写具体日期，本窗口的新信息是朝方确认已经启程。抵境时间、访问日程和会谈安排，仍以两国官方后续通报为准。该组帖本身热度不高，因属官方行程进展作为价值观察收入。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "路透社转述彭博社报道：SpaceX等公司被移出“金色穹顶”（Golden Dome）导弹防御计划中、用于控制武器化卫星的软件合同竞争。报道称，军方以首个里程碑（早期软件等分项）表现不足为由，将SpaceX、Turion Space和通用动力任务系统公司（General Dynamics Mission Systems）移出该部分竞赛。SpaceX仍参与该计划的其他工作，包括军事卫星网络和导弹防御软件。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2127565888823918852",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 131,
+      "reposts": 33,
+      "replies": 23,
+      "views": 157220,
+      "bookmarks": 41
+    },
+    "verify": "已对照路透社对彭博报道的转述，以及彭博法律等二次报道：被移出的是卫星武器控制软件竞赛的一部分，不是整个金色穹顶项目。官方理由为首个里程碑表现不足；SpaceX仍承担其他相关工作。未见五角大楼在本窗口发布单独新闻稿，细节以彭博原报道为准。"
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "立场账号称，11月30日晚，一名女子在东京JR马喰町站排队等车时被人从背后推下站台，遭进站列车撞死；日本电视台报道，被捕的20岁中国留学生告诉警方，当时以为闹出点事就能见到母亲，警方正在核实。朝日新闻、NHK、读卖新闻、时事通讯等报道，事件约发生在当天下午6时40分，一名20岁中国籍日语学校学生因涉嫌杀人被捕，并向警方供述是故意推人、想让对方被列车撞到。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127618692846621158",
+    "extra_urls": [
+      "https://x.com/Byron_Wan/status/2127549515880354046"
+    ],
+    "metrics": {
+      "likes": 74,
+      "reposts": 16,
+      "replies": 14,
+      "views": 9714,
+      "bookmarks": 12
+    },
+    "verify": "已对照朝日新闻、NHK、读卖新闻、时事通讯和产经新闻的报道，核心事实一致：11月30日约18:40，JR马喰町站总武快速线站台，一名女子被从背后推下站台后遭列车撞击死亡，一名20岁中国籍日语学校学生因涉嫌杀人被捕，并有“故意推人、想让对方被电车撞到”的供述。关于“以为闹出事就能见到母亲”的说法，见于部分日媒对供述的转述，警方表示仍在调查动机。主帖来自立场账号，事实部分与日媒报道相符。",
+    "tags": [
+      "立场账号"
+    ]
   }
 ]
