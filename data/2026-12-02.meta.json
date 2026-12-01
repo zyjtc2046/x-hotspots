@@ -1,0 +1,7 @@
+{
+  "window": "北京时间 2026-12-01 05:30 至 2026-12-02 05:30",
+  "queries": 18,
+  "ok": 18,
+  "failed": [],
+  "note": "search_posts_all共18次（大号组合8+关键词8+机动2），全部成功，无失败、无限流、无重试。因每次最多25条且不翻页，国际媒体两个12小时窗口各自只覆盖约最后40–55分钟（约北京时间12月1日16:35–17:27、12月2日04:40–05:25）；英文AI大号约覆盖12月2日00:19–05:23；中文AI大号约12月1日16:42至12月2日01:28；币圈前段约13:17–17:24、后段约02:00–05:29；国内前段约14:23–17:29、后段约00:00–05:28。机动查询补了12月1日19:30之后的国际中号账号（约覆盖12月2日03:49–05:28）以及主流媒体相关度检索。关键词8次多为低互动账号，但覆盖到bbcchinese关于习金会谈的跟进报道。本窗口未检索到或覆盖不足的名单账号包括：OpenAI、AnthropicAI、sama、karpathy、xiaohu、VitalikButerin、cz_binance、EmberCN、evilcos、RFA_Chinese、nytchinese、SCMPNews、realDonaldTrump、ZelenskyyUa等。国内大号组合查询未放入SCMPNews。已与12月1日早报、午报、晚报去重。另用公开网页核验CellGemma、Amazon Ergo、DeepSeek DeepInfer、习金会谈、艾森科特组阁、联合国黎巴嫩报告、XRP借贷延迟、Fintertech、福特德国停产、土耳其S-400、亚马逊裁员和11月票房等，不计入18次上限。"
+}

@@ -1,0 +1,435 @@
+[
+  {
+    "date": "2026-12-02",
+    "category": "AI",
+    "summary": "谷歌DeepMind宣布开源CellGemma，这是基于Gemma 4 E4B架构的细胞反应预测模型，可在虚拟环境中筛查药物、细胞因子、CRISPR扰动和真实治疗对人体细胞的影响，并称已与学术合作方在实验室验证：其预测帮助找到让原本耐药的肿瘤细胞对CAR-T免疫治疗重新敏感的候选药物。官方称模型足够轻量，可在单张工作站GPU上运行；已放到Hugging Face（google/cellgemma-e4b），并按Apache 2.0许可开源。",
+    "author": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+    "extra_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "https://huggingface.co/google/cellgemma-e4b",
+      "https://deepmind.google/models/gemma/cellgemma/"
+    ],
+    "metrics": {
+      "likes": 9130,
+      "reposts": 1058,
+      "replies": 290,
+      "views": 397944,
+      "bookmarks": 1823
+    },
+    "why": "这是过去24小时热度最高的人工智能官方发布，把开源模型直接用到药物筛查和癌症免疫治疗实验，而不是只停留在基准测试。",
+    "verify": "已对照Google官方博客（2026年12月1日）、DeepMind产品页和Hugging Face页面google/cellgemma-e4b：模型基于Gemma 4 E4B，训练数据超过5.64亿个细胞状态，官方写明实验室已验证其对CAR-T增敏候选药物的预测。独立媒体如SiliconANGLE亦作了转述。实验室验证由官方及其学术合作方报告，更大范围的临床意义仍有待后续研究。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "AI",
+    "summary": "在AWS re:Invent期间，亚马逊正式发布开源权重模型Amazon Ergo：混合专家（MoE）架构，总参数1.1万亿、每个token约激活550亿，上下文窗口100万token、最长输出12.8万token，定位软件工程和智能体工作流。官方称它在所报告的七项编程基准上是美国开源权重模型中的第一，并强调企业可把权重拿到自有硬件上运行或用自有数据微调。Polymarket转述杰夫·贝索斯（Jeff Bezos）称外界“低估了我们的芯片业务”；这句原话未出现在亚马逊官网稿中，尚未单独核实。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2127857968658198532",
+    "extra_urls": [
+      "https://www.aboutamazon.com/amazon-ergo",
+      "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "https://x.com/TechCrunch/status/2127822305673843197"
+    ],
+    "metrics": {
+      "likes": 610,
+      "reposts": 31,
+      "replies": 33,
+      "views": 37364,
+      "bookmarks": 49
+    },
+    "why": "这是亚马逊自研的前沿开源权重模型首次完整亮相，也是美国科技公司在开源模型赛道上的一次直接对标。",
+    "verify": "已对照亚马逊2026年12月1日官网介绍页和re:Invent新闻简报：规格、基准排名和开源权重表述来自官方。TechCrunch亦报道这是AWS首个内部自研开源权重模型，并提到其面向企业、减少向专有模型厂商分享提示词和数据。贝索斯关于“芯片业务”的那句话仅见于社交转发，官网稿中未见，标为未核实。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "AI",
+    "summary": "@vista8以“DeepSeek 牛逼”转发相关消息。DeepSeek于12月1日在GitHub开源自研推理引擎DeepInfer在华为昇腾平台上的生产级推理代码，仓库为deepseek-ai/DeepInfer，支持DeepSeek-V4.1-Flash在昇腾950DT上的离线推理。@MaxForAI转述官方公布的线上数据，并推测对照对象可能是英伟达B200（GB200 NVL72），该对照尚未得到官方确认；同时指出开源版本并不包含全部在线推理组件。",
+    "author": "@vista8",
+    "url": "https://x.com/vista8/status/2127754037328265626",
+    "extra_urls": [
+      "https://github.com/deepseek-ai/DeepInfer",
+      "https://x.com/MaxForAI/status/2127801523032019353"
+    ],
+    "metrics": {
+      "likes": 813,
+      "reposts": 25,
+      "replies": 93,
+      "views": 143658,
+      "bookmarks": 84
+    },
+    "verify": "已对照GitHub仓库deepseek-ai/DeepInfer及财联社、IT之家等报道：12月1日开源的是昇腾生产推理路径，构建需指定昇腾加速器；公开说明中写明该版本不含KV cache、Prefill/Decode分离和负载均衡等组件。@MaxForAI列出的吞吐、延迟和“竞品很可能是B200”是其根据公开数据所作对照，并非DeepSeek官方点名。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "AI",
+    "summary": "@turingou正式发布电话产品Tuwa 1.0：面向不熟悉人工智能或智能手机的用户，可通过转接电话用母语在各地通话；内置个人助理，并支持对接Muse、Grok bot等外部Agent，应用内可克隆语音。同步提供Tuwa device（Mac插件，识别同一Wi-Fi下的电话并代拨或代接）。即日起提供App Store、官方Play商店及面向中国大陆的APK，按实际通话时长计费，无订阅套餐。",
+    "author": "@turingou",
+    "url": "https://x.com/turingou/status/2127700258042052635",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 445,
+      "reposts": 29,
+      "replies": 28,
+      "views": 61425,
+      "bookmarks": 301
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "AI",
+    "summary": "路透社独家报道，Megaspeed的记录显示其与阿里巴巴旗下单位、以及与浪潮有关联的供应商之间，存在约130亿美元的英伟达相关交易。国务卿马尔科·鲁比奥（Marco Rubio）随后表示，高端英伟达芯片可能被转用于中国或受限实体，此事应当调查；公开报道称相关出口管制调查由美国商务部和司法部负责，英伟达表示将配合。黄仁勋当天在众议院两个委员会作了闭门陈述，《金融时报》称已获得其开场陈述文本。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2127691683382940089",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2127854489529159704",
+      "https://x.com/FT/status/2127867508891726075",
+      "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+    ],
+    "metrics": {
+      "likes": 30,
+      "reposts": 12,
+      "replies": 18,
+      "views": 38988,
+      "bookmarks": 4
+    },
+    "verify": "已对照路透社独家报道原文摘要、彭博社/The Hill对鲁比奥表态的转述，以及美国司法部与商务部关于Megaspeed调查的联合声明。130亿美元是路透社根据Megaspeed记录所作报道，调查仍在进行，并不等于已经认定违法。《金融时报》称拿到黄仁勋开场陈述，但本轮未能核对陈述全文，故不转述其中具体措辞。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "AI",
+    "summary": "《The Information》独家称，OpenAI现金消耗加快，可能使其难以按约1.25万亿美元的私人估值推进上市。帖中仅有这一判断，详细论据在付费文章里。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2127847733964779544",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 8,
+      "reposts": 3,
+      "replies": 2,
+      "views": 12563,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，XRP Ledger推迟上线原生借贷协议，因最后一轮安全检查发现问题；Ripple和其他验证者撤回投票，待修复并经独立验证后再议。报道称该功能尚未在主网启用，因此没有资金处于风险之中。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127830287337800180",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 394,
+      "reposts": 60,
+      "replies": 56,
+      "views": 42821,
+      "bookmarks": 22
+    },
+    "why": "这是XRP生态原定近期激活的关键功能被临时叫停，直接影响借贷协议的上线时间表。",
+    "verify": "已对照多家加密媒体对同一事件的转述：验证者撤回支持后，原定约12月9日和11日的激活窗口被重置，尚未公布新的上线日期；各报道均写明相关功能并未在主网运行，因而没有用户资金因这次推迟而受损。具体技术缺陷的细节仍以项目方后续披露为准。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，大和证券与Credit Saison合资的Fintertech成为日本首家提供以XRP为抵押的日元贷款的机构，贷款额为5000万至5亿日元，年利率4.0%–6.8%，抵押率（LTV）30%。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127826068027449574",
+    "extra_urls": [
+      "https://fintertech.jp/news/20261201_press_xrp/",
+      "https://prtimes.jp/main/html/rd/p/000000374.000056375.html"
+    ],
+    "metrics": {
+      "likes": 425,
+      "reposts": 61,
+      "replies": 19,
+      "views": 33268,
+      "bookmarks": 22
+    },
+    "verify": "已对照Fintertech 12月1日新闻稿：该公司由大和证券集团持股80%、Credit Saison持股20%，将XRP新增为“数字资产担保贷款”的合格抵押物，面向法人和个人事业主，额度5000万至5亿日元，LTV 30%，期限一年、到期一次性偿还，年利率与转述一致。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Crypto",
+    "summary": "CoinDesk转述维塔利克·布特林（Vitalik Buterin）称，在Anthropic公布针对格密码关键假设的量子攻击研究后，加密行业“迫切需要”格密码之外的备选方案。他同时表示，这些攻击目前还不具备实际可操作性，但备份方案现在就应该开始做。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2127695338785914971",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 302,
+      "reposts": 34,
+      "replies": 87,
+      "views": 49148,
+      "bookmarks": 30
+    },
+    "verify": "这是对昨日已报Anthropic格密码论文的跟进评论。Independent评估此前已指出，该结果对现行NIST后量子标准的固定参数并不构成实际攻击。布特林强调的是要提前准备替代方案，而非声称现网加密已被破解。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Crypto",
+    "summary": "@lookonchain称，一名开发者在不到两天内上线20个代币，上线时买下大部分供应量再抛售，据此获利超过200万美元。这是链上观察，不构成对特定地址或项目的司法认定。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2127663377610850804",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 254,
+      "reposts": 16,
+      "replies": 87,
+      "views": 80336,
+      "bookmarks": 122
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Crypto",
+    "summary": "@qinbafrank结合比尔·阿克曼（Bill Ackman）前一天的讨论称，近两年美股波动更频繁，一个原因是指数基金等被动投资持续扩张，把大量股份从“活跃交易池”中拿走，使真正决定日常股价的边际买卖方——高杠杆短线量化对冲基金和散户——变得更有力量。这是市场结构分析，不是对后市的核实结论。",
+    "author": "@qinbafrank",
+    "url": "https://x.com/qinbafrank/status/2127683374781501883",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 199,
+      "reposts": 26,
+      "replies": 26,
+      "views": 29972,
+      "bookmarks": 189
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国内形势",
+    "summary": "立场账号转述猫眼专业版数据：截至11月30日晚9点，内地11月电影票房约7.15亿元，较去年同期约35.4亿元下降近八成；场次只少约2.7%，但售票少了约7066万张，平均一场由约8张降到不到2张。按前11个月约323亿元推算，若12月与去年持平，全年约360亿元，大约回到2014–2015年的水平。对比2011年以来的11月，只有疫情中的2022年更低。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127694190498779506",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 425,
+      "reposts": 43,
+      "replies": 48,
+      "views": 86984,
+      "bookmarks": 49
+    },
+    "why": "这是过去一天里少见的、可用行业数据库核对的内地文化消费数据，降幅之大足以反映影院端的现实压力。",
+    "verify": "已对照猫眼专业版口径的新浪等转载：截至11月30日21时，11月总票房为7.15亿元，当月冠军为《神探之痕迹》。原帖中的同比、场次和全年推算与猫眼转述一致；全年约360亿元是在“12月与去年持平”这一假设下的估算，不是已经公布的全年最终数据。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国内形势",
+    "summary": "立场账号称，网红户晨风11月30日在朋友圈发布海报，开放付费线下见面预约；12月1日四川官媒封面新闻在微博跟进，并使用“劣迹网红户晨风线下复出”的话题标签。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127684124705968425",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 642,
+      "reposts": 15,
+      "replies": 129,
+      "views": 242893,
+      "bookmarks": 89
+    },
+    "verify": "原帖附了朋友圈海报截图，并指出封面新闻已作报道。本轮核验了该转述与互动热度，但未能打开封面新闻原文逐句核对标签和措辞，报道细节以官媒原文为准。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国内形势",
+    "summary": "@_FORAB称，自马化腾把腾讯内部员工分成维护传统核心业务、负责赚钱的“陆军”，以及探索新兴人工智能、负责投入的“海军”后，两边的薪资待遇之争仍在升温，已有应聘者面试时询问对口部门是陆军还是海军。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2127649798941794599",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 164,
+      "reposts": 7,
+      "replies": 41,
+      "views": 203536,
+      "bookmarks": 58
+    },
+    "verify": "这是对腾讯内部管理传闻和职场讨论的观察，原帖未提供公司官方文件。陆军、海军的分法此前已有媒体报道，但最新待遇争议和面试问法未能从官方渠道核实。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国内形势",
+    "summary": "德国之声中文称，台湾“九合一”选举结束后，民进党立委沈伯洋竞选台北市长失利；竞选期间形成的“洋流”支持者自称“小水滴”，有人在包上挂“洋流”飘带。报道关注落选后这些支持者是否继续公开表达立场。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2127696613506478228",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 276,
+      "reposts": 41,
+      "replies": 30,
+      "views": 30548,
+      "bookmarks": 30
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "朝鲜领导人金正恩12月1日下午在北京人民大会堂与习近平举行会谈，这是其执政以来首次对华国事访问。新华社稿称，习近平表示中国对金正恩领导朝鲜社会主义事业的坚定支持不会改变，并提到推进跨境基础设施、便利人员和物资往来、推动中朝经贸关系健康稳定发展；金正恩称将把发展朝中关系作为对外关系的第一战略事业。会谈前，习近平和彭丽媛在人民大会堂北大厅为金正恩和李雪主举行欢迎仪式，天安门广场鸣放礼炮21响，金正恩在习近平陪同下检阅仪仗队；当晚举行欢迎宴会。晚报已报金正恩抵达北京，本条是会谈与欢迎仪式的实质进展。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2127740345584963927",
+    "extra_urls": [
+      "https://www.gov.cn/yaowen/liebiao/202612/content_7087749.htm",
+      "https://x.com/dw_chinese/status/2127779499429261509"
+    ],
+    "metrics": {
+      "likes": 247,
+      "reposts": 35,
+      "replies": 49,
+      "views": 129317,
+      "bookmarks": 46
+    },
+    "why": "这是金正恩执政后首次以国事访问规格访华，也是对习近平6月访朝的回访，直接关系到中朝高层交往和地区外交日程。",
+    "verify": "已对照中国政府网刊登的新华社稿，以及BBC中文、德国之声中文的转述：会谈时间、欢迎仪式、21响礼炮、检阅仪仗队和当晚宴会，均与官方通稿一致。德国之声并引路透社指出，国事访问规格与今年5月访华的普京、特朗普同級。访问的政策成果和后续行程，官方通稿未全部展开。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "@spectatorindex转述路透社称，加迪·艾森科特（Gadi Eisenkot）正接近达成组阁协议，有可能取代本雅明·内塔尼亚胡（Benjamin Netanyahu）出任以色列总理。多家后续报道更为具体：艾森科特所在政党已与纳夫塔利·贝内特（Naftali Bennett）的一同党等签署联盟协议，四党合计48个议会席位，仍不到61席多数；他表示将尽快向议会提交政府名单，组阁期限为12月6日（可能再延长两周）。尚未获得议会通过，并不等于已经取代内塔尼亚胡。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2127863342438207889",
+    "extra_urls": [
+      "https://apnews.com/article/mideast-israel-west-bank-iran-december-1-2026-cc674d27b102be4d9707105a774afc06",
+      "https://www.investing.com/news/world-news/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal-5058630"
+    ],
+    "metrics": {
+      "likes": 774,
+      "reposts": 89,
+      "replies": 15,
+      "views": 82192,
+      "bookmarks": 20
+    },
+    "why": "若组阁成功，这将是以色列政局的一次重大转换，也会影响与美国、伊朗和加沙相关的后续政策，但目前还没有跨过议会这一关。",
+    "verify": "已对照路透社稿件的转载（Investing.com等标明By Reuters）、美联社报道，以及《国土报》、半岛电视台的标题和要点：协议已签署、席位仍为48、期限约在12月6日。本轮未能打开路透社原文页面，故不以社交帖“即将推翻”的简写为准。超正统派入阁、以及依赖阿拉伯政党支持的少数派政府路径，仍是未完成的关键。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "美联社称，联合国认定有“合理理由相信”以色列可能在黎巴嫩实施了战争罪和危害人类罪。联合国人权高专办12月1日发布的报告覆盖2026年3月2日至6月15日的冲突及此后对南黎巴嫩的袭击，指针对平民、已标识救援人员、医务人员和记者的袭击，以及强迫迁移、摧毁村庄等，构成战争罪，并认为其中部分行为可能构成危害人类罪；同一报告也认定，真主党对以色列北部人口密集区的无差别或定向袭击构成战争罪。这是调查结论，不是法院判决。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2127692589222502876",
+    "extra_urls": [
+      "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
+      "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c"
+    ],
+    "metrics": {
+      "likes": 4329,
+      "reposts": 1364,
+      "replies": 370,
+      "views": 233822,
+      "bookmarks": 280
+    },
+    "verify": "已对照联合国人权高专办新闻稿和美联社报道。社交帖只强调了针对以色列的认定；官方报告同样写明真主党袭击构成战争罪。报告由人权高专办调查组作出，需与独立司法程序区分。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "彭博转述土耳其媒体称，国防部长亚沙尔·居勒尔（Yasar Guler）表示，土方希望放弃俄制S-400防空系统，以便为引进F-35铺路。路透社随后报道，特朗普称土耳其已同意拆除这些系统。美方官员还表示，转让或拆除须得到核实，特朗普才能批准F-35出售；系统最终去向尚未公布。",
+    "author": "@business",
+    "url": "https://x.com/business/status/2127692941602795680",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2127872916641464696",
+      "https://apnews.com/article/trump-turkey-erdogan-f35-sale-russia-ef36745fe53498fc8074f89cb4e6bbb6"
+    ],
+    "metrics": {
+      "likes": 715,
+      "reposts": 101,
+      "replies": 32,
+      "views": 83850,
+      "bookmarks": 66
+    },
+    "verify": "已对照彭博对土防长表态的转述，以及路透社、美联社对特朗普讲话的报道。目前是政治表态和原则同意，还不是已经完成的拆除或已签署的交付合同。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "@unusual_whales称，福特将结束在德国近一个世纪的整车生产，计划于2028年6月关闭科隆工厂的整车产出，并裁减约2300个岗位，理由是劳动力和能源成本高、以及更便宜的中国竞争对手。福特官方说明还提到，零部件生产将继续，默克尼希园区的工程、零部件配送和销售职能会保留，并按现有社会计划提供遣散安排。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2127852483187986646",
+    "extra_urls": [
+      "https://apnews.com/article/ford-model-a-china-competition-germany-jobs-31479c84ffe689ed84d930142045c568"
+    ],
+    "metrics": {
+      "likes": 360,
+      "reposts": 38,
+      "replies": 49,
+      "views": 92255,
+      "bookmarks": 18
+    },
+    "verify": "已对照福特欧洲2026年12月1日新闻稿，以及美联社、德国之声、德国电视一台报道：停产地点是科隆-尼尔工厂，时间是2028年6月，受影响岗位约2300个，主要在总装及相关行政；不是立即关停全部德国业务。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "@DeItaone转述路透社：在被问询后，亚马逊确认将在门店（零售）和人力资源相关部门裁员，消息人士称受影响的是数百名白领岗位。报道多将其放在AWS re:Invent亮相的同一背景下来写，并指出规模相对有限，一般不到1000人。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2127854796648468962",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 211,
+      "reposts": 29,
+      "replies": 29,
+      "views": 92502,
+      "bookmarks": 11
+    },
+    "verify": "已对照路透社报道的多家转载：亚马逊确认裁员发生在Stores/零售与People Experience and Technology（人力资源相关）部门，规模为数百人、通常描述为不到1000人。具体名单和各部门精确人数未公开。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "立场色彩较弱的市场账号@Polymarket称，美国参议院民主党人起草立法，旨在阻止为针对伊朗的进攻性军事行动提供资金。公开报道显示，由参议员塔米·达克沃斯（Tammy Duckworth）、蒂姆·凯恩（Tim Kaine）等人推动的修正案，拟禁止在国会授权使用武力之前，将国防部资金用于对伊朗的军事行动（包括海上封锁），但允许防御行动、已获授权的情报工作、人道主义支持和撤离美国公民。该案拟插入12月11日前到期的临时拨款草案，目前只是提案，尚未成为法律。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2127863396808745182",
+    "extra_urls": [
+      "https://www.politico.com/live-updates/2026/12/01/congress/senate-democrats-iran-war-funding-01186437"
+    ],
+    "metrics": {
+      "likes": 269,
+      "reposts": 26,
+      "replies": 34,
+      "views": 26720,
+      "bookmarks": 3
+    },
+    "verify": "已对照Politico报道和达克沃斯办公室公布的修正案说明。社交帖写成“阻止为进攻伊朗提供资金”方向正确，但目前仍是党内草案/修正案，是否写入最终拨款、能否在参议院通过，都还未发生。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "国际形势",
+    "summary": "@KobeissiLetter称，纳斯达克100指数当日收涨1.7%，较11月25日低点已反弹超过10%。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2127875804847816753",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 303,
+      "reposts": 22,
+      "replies": 22,
+      "views": 40461,
+      "bookmarks": 6
+    },
+    "verify": "这是对美股12月1日收盘的即时转述，方向与当日科技股反弹的多条市场报道一致。本轮未逐一复核指数收盘点位和11月25日低点的精确百分比，具体点位以交易所行情为准。"
+  }
+]
