@@ -639,5 +639,269 @@
     "tags": [
       "立场账号"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "路透社独家：新加坡公司Megaspeed的内部记录显示，2024至2025年与受美国对华出口管制的英伟达人工智能硬件相关的合同和交易约133亿美元，其中包括与阿里巴巴新加坡子公司Apex Enterprise Solutions等的往来；文件记录了110项合同审批，含约21.2亿美元定金和约15.2亿美元与Blackwell计算系统相关的订单。路透社称，这些记录未显示硬件运入中国，也未证明中国企业远程使用了这些算力；华盛顿已于11月23日将Megaspeed和Apex列入黑名单。同时，英国广播公司和《华尔街日报》报道，英伟达首席执行官黄仁勋将于本周到国会，就他与被美方怀疑为中国情报人员的Alice Huang的关系、以及芯片是否流入中国等问题作证：12月1日先向众议院外交事务委员会和中国问题特设委员会闭门说明，周四再出席参议院银行委员会公开听证。彭博社指出，众议院情报委员会周一宣布不再参加此次闭门问询。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2127676387167261118",
+    "extra_urls": [
+      "https://x.com/BBCWorld/status/2127666513632989488",
+      "https://www.bbc.com/news/articles/cv5y1l4k1gwdo",
+      "https://x.com/Cointelegraph/status/2127621430355349548",
+      "https://x.com/WSJ/status/2127717203990425849"
+    ],
+    "metrics": {
+      "likes": 503,
+      "reposts": 95,
+      "replies": 89,
+      "views": 121418,
+      "bookmarks": 76
+    },
+    "why": "这是本窗口最重要的英伟达相关进展：一边是国会就“间谍丑闻”和芯片流向问询，一边是路透首次披露Megaspeed相关交易规模，会直接影响出口管制和供应链解读。",
+    "verify": "已对照路透社关于Megaspeed内部文件的独家报道、BBC和《华尔街日报》对国会行程的说明，以及彭博社关于众议院情报委员会退出闭门会的报道。路透明确写了记录不证明硬件进入中国或被中方远程调用；Alice Huang与中国政府的关系，路透写明未能独立核实，中方否认相关指责。情报委员会不参加，不等于听证会取消。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "OpenAI Codex负责人@thsottiaux发帖称，“全球重置明天大约加州时间下午4点。We're so back。”按发帖时间（北京时间12月1日14:13，对应加州11月30日晚）理解，“明天”为加州时间12月1日16:00，即北京时间12月2日08:00。@dotey亦转发称“Codex也要重置了”。",
+    "author": "@thsottiaux",
+    "url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "extra_urls": [
+      "https://x.com/dotey/status/2127656101021896826"
+    ],
+    "metrics": {
+      "likes": 11440,
+      "reposts": 618,
+      "replies": 2267,
+      "views": 1153247,
+      "bookmarks": 748
+    },
+    "why": "这是Codex额度重置的官方账号预告，对正在使用该工具的人有直接时间意义。",
+    "verify": "以@thsottiaux原帖为准，只宣布了时间，未说明重置的是哪一类额度或是否全量恢复。“全球重置”的具体范围以OpenAI后续说明为准。@dotey为转述。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "立场账号转述Glassnode：目前约55%的比特币供应处于亏损状态，为上一轮熊市底部以来的最高比例，也是过去三次见底时出现过的水平。该账号另称，比特币11月下跌约23.12%，为2018年以来最差的11月。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127636527454793922",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2127643861816398202"
+    ],
+    "metrics": {
+      "likes": 333,
+      "reposts": 59,
+      "replies": 81,
+      "views": 39453,
+      "bookmarks": 32
+    },
+    "verify": "已对照@Cointelegraph原帖及其对Glassnode数据的转述；11月跌幅与多家行情统计一致。这是市场结构观察，不是对底部的确认。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，习近平在《求是》杂志发表文章，要求对网络暴力完善预警预防和应急响应机制，依法查处“开盒”等问题，形成有力震慑。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127638825468100906",
+    "extra_urls": [
+      "https://www.cac.gov.cn/2026-11/30/c_1797798387688488.htm",
+      "https://www.qstheory.cn/20261129/0d1d62b163854c30a83130ce6cb6bb6e/c.html"
+    ],
+    "metrics": {
+      "likes": 560,
+      "reposts": 31,
+      "replies": 107,
+      "views": 175874,
+      "bookmarks": 145
+    },
+    "verify": "已对照2026年12月1日出版的《求是》第23期文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》（为国家网信办等转载的习近平2025年11月28日讲话），其中确有依法查处“开盒”等问题的表述。主帖来自立场账号，事实部分与官方文本相符。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，深圳证券交易所突然停止发布用于追踪官方买入股票的实时ETF数据。彭博社等报道，深交所自11月30日起停止提供四项ETF申购赎回实时数据，相关数据改为T+1（次一交易日）发布，外界更难在盘中观察所谓“国家队”通过ETF的买入力度。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2127669527664287944",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 490,
+      "reposts": 54,
+      "replies": 36,
+      "views": 64204,
+      "bookmarks": 68
+    },
+    "verify": "已对照彭博社及联合早报英文等转述：停的是部分实时申购赎回数据，不是全部ETF行情，也不是“停止所有ETF数据”。@Polymarket原帖写成“CCP stock purchases”，口径比报道更满，正文已按媒体表述收窄。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "午报已报朝中社确认金正恩11月30日晚乘专列离开平壤。本窗口出现实质进展：新华社报道，应习近平邀请对中国进行国事访问的金正恩于12月1日抵达北京；新华社当天下午续发，习近平在北京同金正恩举行会谈。BBC中文亦报道其乘装甲列车抵京，并称这是1982年金日成访华之后，中方再次以国事访问规格邀请朝鲜领导人。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2127699548709831118",
+    "extra_urls": [
+      "https://www.news.cn/20261201/28b85b21d074483fa5c862b5db518edb/c.html",
+      "http://www.news.cn/20261201/68ae7f325d604080a9d4136271f84a1a/c.html",
+      "https://x.com/whyyoutouzhele/status/2127669024355930558"
+    ],
+    "metrics": {
+      "likes": 97,
+      "reposts": 7,
+      "replies": 13,
+      "views": 45014,
+      "bookmarks": 24
+    },
+    "why": "继午报确认已经启程之后，官方证实抵京并举行会谈，是此次访问的关键节点。",
+    "verify": "已对照新华社“抵达北京”电讯（12月1日14:13）和“举行会谈”电讯（16:46），以及BBC中文、韩联社报道。会谈具体内容和后续行程，以两国官方全文通报为准，本条只确认抵达与会谈已经举行。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "午报已报11月30日晚东京JR马喰町站一名女子被推下站台身亡、20岁中国籍日语学校学生被捕。本窗口出现侦办进展：共同通信等报道，嫌疑人张雨轩向警方承认将素不相识的19岁女大学生推下站台，并称“只要是女的，谁都行”；他还说过以为在日本杀人会被判死刑。警方已改按涉嫌杀人侦办，并调查其精神状态。读卖新闻等还转述其供称，以为在日本犯罪就能见到母亲。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127653924874154458",
+    "extra_urls": [
+      "https://china.kyodonews.net/articles/-/19027"
+    ],
+    "metrics": {
+      "likes": 1374,
+      "reposts": 159,
+      "replies": 168,
+      "views": 177875,
+      "bookmarks": 173
+    },
+    "verify": "已对照共同通信、读卖新闻、产经新闻和TBS等报道，核心事实一致。受害人被报道为千叶县19岁女大学生。关于“见到母亲”“想被判死刑”等说法，均为对供述的转述，警方仍在调查动机和精神状态。主帖来自立场账号，新进展部分与日媒报道相符。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基称，俄军对乌发动袭击，初步统计使用4枚弹道导弹、36枚巡航导弹和近100架各类无人机，部分被击落但仍有命中；基辅居民楼受损，目前报告5人死亡、数十人受伤；切尔卡瑟一座桥梁也被击中。他称此次袭击发生在美国代表团离开乌克兰之后，并呼吁伙伴继续提供防空支援。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2127723866503929991",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 456,
+      "reposts": 127,
+      "replies": 32,
+      "views": 35151,
+      "bookmarks": 6
+    },
+    "verify": "已对照@ZelenskyyUa原帖及美联社等报道。泽连斯基给出的是“目前报告”的初步伤亡；部分较早报道曾写4人死亡，后续美联社等亦报道5死、20余人受伤，数字仍可能随救援更新。"
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "路透社称，以色列定居者武装人员在约旦河西岸一座基督教村庄纵火焚烧教堂，并在墙上涂写“宗教战争”字样。路透社后续报道，定居者还袭击了西岸的天主教堂和一座东正教修道院。美联社、以色列时报等报道，遭纵火的包括Taybeh的圣乔治（Melkite希腊礼天主教）教堂，Aboud的一座天主教堂亦遭企图纵火，Wadi Prat的一座俄罗斯东正教修道院遇袭；以军称正在搜寻嫌疑人，当时未见逮捕消息。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2127669024238752226",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2127724409213325416"
+    ],
+    "metrics": {
+      "likes": 889,
+      "reposts": 454,
+      "replies": 148,
+      "views": 70737,
+      "bookmarks": 135
+    },
+    "verify": "已对照路透社两条报道及美联社、以色列时报。这是对宗教场所袭击的新闻报道，不是已定罪的法庭结论；袭击者身份的表述来自教会和军方官员的说法。"
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "立场账号称，爱沙尼亚关闭全部对俄陆路边境口岸，理由是国家安全，并称此前发生了由俄罗斯特工部门策划、针对爱沙尼亚防务企业Threod Systems的纵火未遂；仅保留纳尔瓦方向货运铁路，当局也不排除将来关闭。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2127719786129858861",
+    "extra_urls": [
+      "https://www.politsei.ee/en/news/the-road-border-crossings-between-estonia-and-russia-will-be-closed-from-1-december-13972",
+      "https://x.com/Polymarket/status/2127715077885411489"
+    ],
+    "metrics": {
+      "likes": 180,
+      "reposts": 32,
+      "replies": 6,
+      "views": 12804,
+      "bookmarks": 9
+    },
+    "verify": "已对照爱沙尼亚警察与边防局公告和外交部表态：自2026年12月1日起关闭纳尔瓦、Koidula、Luhamaa和Saatse等全部公路口岸，为期至少六个月，货运铁路在现有限制下仍可通行。多家媒体报道决策与针对Threod Systems等的破坏活动有关；主帖来自立场账号，关闭公路口岸本身有官方公告。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "立场账号称，韩国11月出口升至1210亿美元，同比翻倍。韩国产业通商资源部和韩联社数据为：11月出口1216.4亿美元，同比增100.2%，创单月历史新高；半导体出口629.8亿美元，同比增264.9%；进口730.3亿美元，贸易顺差486.1亿美元。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2127626147336970611",
+    "extra_urls": [
+      "https://en.yna.co.kr/view/AEN20261201002800320"
+    ],
+    "metrics": {
+      "likes": 540,
+      "reposts": 73,
+      "replies": 19,
+      "views": 87381,
+      "bookmarks": 22
+    },
+    "verify": "已对照韩国产业通商资源部12月1日发布的11月进出口动向和韩联社报道，数字一致。同比“翻倍”主要受半导体（尤其是HBM等）和人工智能相关需求拉动，基数和价格因素都在起作用，不宜简单外推到全年。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "立场账号称，澳大利亚住房市场出现至少40年来最深调整。Cotality房价指数和澳大利亚广播公司、彭博社、路透社报道显示，全国房价较2026年4月高点下跌约8.5%，11月再降约1.7%，为该机构有记录以来（可追溯至1980年代中期）最大一轮调整；布里斯班、珀斯和悉尼跌幅靠前。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2127640335249445230",
+    "extra_urls": [
+      "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+    ],
+    "metrics": {
+      "likes": 1488,
+      "reposts": 123,
+      "replies": 98,
+      "views": 86038,
+      "bookmarks": 97
+    },
+    "verify": "已对照ABC、彭博社和路透社对Cotality Home Value Index的报道。“40年来最深”是对“自1980年代中期有记录以来最大”的近似说法。这是房价指数观察，不是官方宣布进入危机。主帖来自立场账号。",
+    "tags": [
+      "立场账号"
+    ]
   }
 ]
