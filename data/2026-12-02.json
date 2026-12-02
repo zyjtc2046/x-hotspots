@@ -649,5 +649,239 @@
       "bookmarks": 85
     },
     "verify": "已对照路透社独家报道原帖：信息来自未具名消息人士，主题是巴西“着眼/考虑”（eyes）与加拿大单独谈贸易安排。尚未看到两国政府公布已启动正式谈判或签署文本，本条按独家消息源报道收录。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "午报已报黄仁勋结束近12小时闭门问询、司法部向英伟达发出协助调查传票，以及纽约时报对预警信号的调查，当时未采纳“他已承认芯片被转运到中国”这类未核实社交转述。本窗口出现实质进展：众议院外交委员会民主党首席议员格雷戈里·米克斯（Gregory W. Meeks）在问询后发表声明称，黄仁勋宣誓作证时承认，他现在认同部分英伟达芯片确实被转运到了中国，这与他此前否认转运的表态不同。共和党主导的同一委员会摘要写法则更窄：黄仁勋表示看到过芯片走私的报道、对此“并不否认”，并称之为“复杂问题”，这与他2025年在未宣誓场合所说“没有人工智能芯片转运的证据”形成对照。他在问询前的书面陈述仍称，英伟达没有向“它认为正在或将会把芯片转运到中国的客户”出售受限芯片，并称就他所知Megaspeed没有把芯片转运到中国。米克斯还称，政府曾向英伟达募捐用于白宫宴会厅修缮，英伟达捐款后不久，政府放行了H200对华销售；黄仁勋有定期删除短信的习惯，并已承诺今后保存与总统及政府高官的通讯；白宫曾提醒他回答时要“深思熟虑”。议员随后向记者提到捐款约2500万美元，至于是特朗普本人还是白宫官员提出要求，公开转述并不一致。这是议员对闭门证词的转述，不是已公布的逐字记录，英伟达对媒体问询尚未立即置评。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2128006113496838473",
+    "extra_urls": [
+      "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+      "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "https://x.com/unusual_whales/status/2127995454550053088",
+      "https://x.com/dotey/status/2127989283994661287",
+      "https://x.com/Polymarket/status/2127986032452747707"
+    ],
+    "metrics": {
+      "likes": 730,
+      "reposts": 128,
+      "replies": 118,
+      "views": 174859,
+      "bookmarks": 102
+    },
+    "why": "这是黄仁勋闭门作证之后，国会两党首次给出较完整的公开要点，直接关系到芯片转运、出口管制和英伟达与白宫关系，比午报时只知道“问询结束、调查在进行”更进了一步。",
+    "verify": "已对照米克斯2026年12月1日声明原文、众议院外交委员会共和党“五大要点”新闻稿，以及CNBC报道。社交帖中“宣誓承认芯片被转运到中国、推翻多年否认”是对米克斯表述的简化；共和党摘要并未写成他确认具体是英伟达芯片被走私，只写他不再否认存在走私报道。2500万美元这一数字出现在议员对记者的转述和后续报道中，米克斯书面声明只写政府曾募捐、英伟达随后捐款。在完整证词公开前，以上内容按议员转述收录。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "昨日晚报已报OpenAI Codex负责人@thsottiaux宣布全球额度将于加州时间12月1日16:00（北京时间12月2日08:00）重置。本窗口他跟进称，额度同步花了更长时间，但“都已经完成”；并宣布明天将再重置一次，只说会在当天结束前完成，不再给具体时刻，以便更灵活。@dotey亦转发“终于重置了，明天还有一次重置”。帖中未说明下一次重置所按的时区。",
+    "author": "@thsottiaux",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "extra_urls": [
+      "https://x.com/dotey/status/2127991876347375636"
+    ],
+    "metrics": {
+      "likes": 6584,
+      "reposts": 366,
+      "replies": 1455,
+      "views": 912068,
+      "bookmarks": 446
+    },
+    "verify": "以Codex负责人原帖为准：本次重置已经完成，并预告明天结束前再次重置、不再公布具体时刻。上次公告曾明确加州时间，这次没有写时区，本条不自行换算。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "@xiaohu称字节跳动发布Seedance Space VR三维空间模型，可生成三维可交互的360度环绕世界。官方和后续报道更为具体：12月2日在北京举行的PICO Space Pro发布会上，字节跳动推出基于Seedance的Seedance Space，生成的是180度三维沉浸式视频，并集成到当天发布、开售的PICO Space Pro头显中，而不是360度可交互世界。报道还称，官方计划在会上线约3000分钟相关视频，之后每天再更新约60分钟，并提到将把《黑镜》等剧集成VR内容。",
+    "author": "@xiaohu",
+    "url": "https://x.com/xiaohu/status/2128033764140044586",
+    "extra_urls": [
+      "https://tech.ifeng.com/c/8yWscKw8qPY",
+      "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkatrpa6937118.shtml"
+    ],
+    "metrics": {
+      "likes": 325,
+      "reposts": 32,
+      "replies": 44,
+      "views": 38813,
+      "bookmarks": 156
+    },
+    "verify": "已对照凤凰网科技、新浪科技等对PICO Space Pro发布会的报道：功能名称、180度三维沉浸视频、以及集成到新头显的表述一致。原帖写成“360度可交互环绕世界”与官方口径不符，本条按官方和媒体报道纠正。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "路透社称，亚马逊与人工智能初创公司Lila Sciences达成最高约1亿美元合作，用于寻找新材料。亚马逊官网介绍，公司在AWS re:Invent期间宣布设立Amazon Discovery Labs，承诺投入最多1亿美元，借助Lila的人工智能和机器人实验室，为数据中心冷却、更低碳燃料和可回收包装等场景寻找能在实际生产中用得上的材料；Lila的模型在AWS上训练，亚马逊也在为其他企业使用该平台做准备。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2128033963616707006",
+    "extra_urls": [
+      "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
+    ],
+    "metrics": {
+      "likes": 12,
+      "reposts": 6,
+      "replies": 11,
+      "views": 83426,
+      "bookmarks": 8
+    },
+    "verify": "已对照亚马逊2026年12月1日官网文章《Amazon launches Discovery Labs to find new materials faster》：最高1亿美元、与Lila合作、应用方向和AWS训练等表述来自官方。路透社原帖与官网一致。这是研究合作与预算上限，并不等于已经找到并量产了新材料。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "午报已报与特朗普家族关联的World Liberty Financial（WLFI）称抵押债务已还清。本窗口出现新进展：Cointelegraph转述彭博社称，其稳定币USD1在满足《GENIUS法案》储备要求方面落后于同行，大部分储备放在一只持有该法不允许资产的货币市场基金中。公开报道更为具体：约72%的储备位于一只富达基金，其中含有期限较长的联邦机构债券，不符合该法对储备的限制，须在2027年1月18日规则生效前完成调整。同时，美国货币监理署（OCC）署长乔纳森·古尔德（Jonathan Gould）表示，由于该机构监管USD1的发行方，计划了解上周末USD1短暂脱锚的情况；有报道称其价格一度低至约0.94美元。Cointelegraph另转述DefiLlama数据：USD1供应量已降至约24.2亿美元，一周减少约4.24亿美元（约15%），一个月减少约14.7亿美元（约38%）。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127983757017702824",
+    "extra_urls": [
+      "https://news.bloomberglaw.com/securities-law/trumps-stablecoin-slow-to-comply-with-the-presidents-own-law",
+      "https://x.com/Cointelegraph/status/2128013797315203221",
+      "https://x.com/Cointelegraph/status/2128059256444272826"
+    ],
+    "metrics": {
+      "likes": 274,
+      "reposts": 34,
+      "replies": 53,
+      "views": 43353,
+      "bookmarks": 18
+    },
+    "verify": "已对照彭博社相关报道、Cointelegraph对OCC署长表态和DefiLlama供应量的转述。储备结构、生效日期和脱锚幅度来自媒体报道，不是监管机构已认定违规的结论；OCC目前只是表示将了解脱锚情况。供应量随赎回和增发变化，数字以当时数据源为准。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "CoinDesk称，币安律师通过比特币链上的极小额转账，向与今年10月约63亿美元被盗事件相关的23444个地址送达法院通知，通知以英文、中文和韩文写明并链接到文书。报道称，阿布扎比法院此前发出最高约65亿美元的全球冻结令，要求收到通知后14日内归还被指被盗资产，除非当事人宣誓声明这些资产是善意购得。通知本身不能冻结比特币，只有掌握私钥的人才能转移资金。CoinDesk核查称，约94%的地址在收到通知前已无余额，但其追踪到的19个相关钱包仍持有约18270枚比特币，当时价值约11亿美元。报道将相关地址与朝鲜黑客联系起来。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2128067520397517229",
+    "extra_urls": [
+      "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+    ],
+    "metrics": {
+      "likes": 99,
+      "reposts": 12,
+      "replies": 40,
+      "views": 13911,
+      "bookmarks": 8
+    },
+    "verify": "已对照CoinDesk 12月2日报道：地址数量、冻结令额度、14日期限和链上核查方法来自该文。通知是送达手段，并不能自动冻结或追回比特币；“与朝鲜黑客相关”是报道的判断，本条按报道转述。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，12月1日上海地铁票价正式调整，多条线路通勤成本明显上涨，有网友按单程8元、一年工作日计算，称一年交通费约4608元，并在社交平台晒账单吐槽。官方方案是：起乘价仍为3元，0至4公里3元，之后按4、4、4、7、7、10、10公里各加1元，50公里以上每15公里加1元；同时推出计次票，以及月消费满90元后9折等优惠。新票价适用于全市常规轨道交通，不含磁浮线、金山铁路、市域机场线和后续开通的市域线。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128021347909390694",
+    "extra_urls": [
+      "https://www.shanghai.gov.cn/nw31406/20261130/dec99f58ac9949ad8f7a2544eebd8138.html",
+      "https://www.news.cn/20261123/a4ce9cbab7054903926812ab28ab3f0f/c.html"
+    ],
+    "metrics": {
+      "likes": 408,
+      "reposts": 17,
+      "replies": 56,
+      "views": 104636,
+      "bookmarks": 50
+    },
+    "verify": "已对照上海市交通委11月30日说明和新华社对调整方案的报道：12月1日起实施、起乘价不变和递远递减加价规则与官方一致。网友晒出的“单程8元、一年4608元”是个例测算，不同通勤距离和是否使用优惠后的实际支出并不相同。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，国家广播电视总局加强微短剧监管，要求大幅减少“霸总”“重生”等题材。新华社报道更为完整：广电总局12月1日召开微短剧专项治理推进会，部署八方面举措，针对流量至上、过度娱乐化、内容低俗同质化等问题。其中包括：大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，不得扎堆推荐套路雷同作品，推荐和搜索算法不得优先推送或刻意靠前展示，也不得设置同质化关键词；年底前全量取消“看剧送现金”；个人上传微短剧须走专门入口并纳入审核；坚持“凡播必审”“全量人审”，并加大通报批评、暂停更新等处罚。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128081761938911657",
+    "extra_urls": [
+      "https://www.news.cn/20261202/5f6ea4b0d229482c9df8e306875549b7/c.html"
+    ],
+    "metrics": {
+      "likes": 63,
+      "reposts": 1,
+      "replies": 26,
+      "views": 11976,
+      "bookmarks": 11
+    },
+    "verify": "已对照新华社12月1日电、12月2日刊发的报道：会议日期、八方面举措和“霸总”“重生”等表述来自官方通稿。社交帖只强调减少部分题材，未覆盖未成年人保护、取消送现和处罚等其他措施。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "早报已报台湾“九合一”选举中民进党方面的选情余波。本窗口出现国民党一侧的后续：BBC中文称，国民党主席郑丽文12月2日在选后首场中常会上，率领副主席等党务主管鞠躬约5秒，向党员、党工和支持者致歉。这是她选后首次正式道歉，但未宣布下台。她表示已启动“全台请益检讨之旅”，并着手拟定面向2028年总统选举的策略。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2128081647329554821",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2128076710801277195"
+    ],
+    "metrics": {
+      "likes": 5,
+      "reposts": 1,
+      "replies": 0,
+      "views": 4634,
+      "bookmarks": 3
+    },
+    "verify": "已对照BBC中文原帖：时间、中常会、鞠躬致歉、未宣布下台和“请益检讨之旅”等要点与报道一致。这是党务层面向支持者的致歉，并不等于党内已经完成改组或确定2028年人选。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "早报已报金正恩12月1日在人民大会堂与习近平举行会谈和欢迎仪式。本窗口出现行程新进展：12月2日，习近平和彭丽媛在中南海同金正恩和李雪主举行茶叙，这是两人连续第二天见面。新华社稿称，习近平表示前一天正式国事活动中的会谈富有成效，已就保持高层交往、深化务实合作和加强人文交流达成新的重要共识，愿共同指导各部门各地方落实；他还强调中朝关系的本质是社会主义国家之间的关系，要通过党际交流把各自的党建设好。金正恩感谢再次安排茶叙，并表示希望通过党际和地方等渠道加强交流。茶叙后，习近平和彭丽媛为金正恩夫妇举行午宴；蔡奇、王毅参加茶叙。",
+    "author": "@RFA_Chinese",
+    "url": "https://x.com/RFA_Chinese/status/2128082923320651841",
+    "extra_urls": [
+      "https://www.gov.cn/yaowen/liebiao/202612/content_7087807.htm",
+      "https://www.news.cn/politics/leaders/20261202/03e8012feda943319dad40112ab4ea98/c.html"
+    ],
+    "metrics": {
+      "likes": 2,
+      "reposts": 1,
+      "replies": 1,
+      "views": 1763,
+      "bookmarks": 1
+    },
+    "why": "这是金正恩国事访问的第二天安排，也是1日正式会谈之后的再一次高层见面，关系到双方如何把会谈共识落到部门和地方层面。",
+    "verify": "已对照中国政府网和新华社12月2日稿：茶叙地点、双方表述、午宴以及蔡奇、王毅参加等均来自官方电讯。自由亚洲电台原帖还加入了“为后特朗普时代布局”的分析，这是该台的判断，不是官方稿的内容，本条不以该分析作为事实。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，英国就中国驻伦敦使馆警卫涉嫌用非法电击武器威胁抗议者一事，召见中国大使。英国媒体报道更为具体：外交大臣埃德·米利班德（Ed Miliband）12月1日在议会表示，使馆警卫先后在拟建“超级使馆”的Royal Mint Court用地、以及波特兰街现有使馆外，被指用英国禁止的电击棍威胁抗议者；伦敦警察厅调查在中方拒绝放弃外交豁免后已结束。米利班德称这一做法完全不能接受，并说已离境的涉事人员不得再返回英国，所有外交官都应遵守英国法律。目前是外交交涉，不是已经完成的司法判决。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128045756808298542",
+    "extra_urls": [
+      "https://www.independent.co.uk/news/uk/politics/chinese-ambassador-electroshock-batons-miliband-b3094586.html",
+      "https://apnews.com/article/britain-china-embassy-protests-stun-weapons-ambassador-1d60e77399b2339b066fcde713a86575"
+    ],
+    "metrics": {
+      "likes": 186,
+      "reposts": 13,
+      "replies": 15,
+      "views": 26921,
+      "bookmarks": 16
+    },
+    "verify": "已对照《独立报》对米利班德12月1日议会答问的报道，以及美联社等对同一事件的转述：召见大使、两处事发地点、调查因外交豁免受阻后结束、以及涉事人员不得返英等要点一致。警卫使用电击武器仍是英方指称，中方拒绝放弃豁免，案件并未进入英方庭审。"
   }
 ]
