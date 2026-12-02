@@ -431,5 +431,223 @@
       "bookmarks": 6
     },
     "verify": "这是对美股12月1日收盘的即时转述，方向与当日科技股反弹的多条市场报道一致。本轮未逐一复核指数收盘点位和11月25日低点的精确百分比，具体点位以交易所行情为准。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "OpenAI在AWS re:Invent期间宣布推出面向网络安全的新模型GPT-6.2 Cyber，称其在网络攻防任务上能力更强、token使用更高效，并将很快登陆Amazon Bedrock。与此同时，符合条件的客户现在可通过Daybreak项目使用GPT-6 Cyber（Daybreak Red）以及GPT-6 Sol、GPT-6 Luna（Daybreak Blue），用于发现应用漏洞并测试防御。OpenAI还表示，将向关键服务行业的符合条件AWS客户提供总计最多2500万美元、由其出资的AWS积分，每家最多5万美元，须先参加网络安全研讨，积分有效期至2027年3月31日。官方举例称，摩根大通已在Bedrock上把Cyber模型用于红队和渗透测试。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2127923202923860274",
+    "extra_urls": [
+      "https://openai.com/index/openai-aws-reinvent-2026",
+      "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "https://x.com/OpenAI/status/2127922309256388620",
+      "https://x.com/Polymarket/status/2127926232264360355"
+    ],
+    "metrics": {
+      "likes": 2686,
+      "reposts": 260,
+      "replies": 330,
+      "views": 334703,
+      "bookmarks": 472
+    },
+    "why": "这是本窗口最重要的官方人工智能产品发布，把模型能力和云厂商积分直接绑到关键行业的网络安全场景，而不是只宣布基准分数。",
+    "verify": "已对照OpenAI 2026年12月1日官网文章《OpenAI and AWS expand partnership at re:Invent》及亚马逊相关说明：GPT-6.2 Cyber被写为即将登陆Bedrock的新模型；2500万美元积分、单户5万美元、须参加研讨、有效期至2027年3月31日，均来自官方。社交帖写成“我们的新模型”与官网“即将登陆Bedrock”的表述略有差别，本条以官网为准。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "早报已报黄仁勋当天将在众议院两个委员会作闭门陈述，以及路透社关于Megaspeed与英伟达相关交易的报道。本窗口出现实质进展：闭门问询持续近12小时后结束。美联社等报道称，黄仁勋坚称公司遵守出口管制、并不认为芯片被故意转运至中国，且不认为与他有过关系的Megaspeed前管理层人士爱丽丝·黄（Alice Huang）是间谍，也表示不认为自己向其分享过敏感信息；部分两党议员会后表示不满，有共和党议员指责其“故意视而不见”（willful blindness）。彭博社报道，美国司法部近期向英伟达发出传票，要求协助芯片走私相关刑事调查；英伟达在其中被当作证人而非调查对象，并已配合。纽约时报同日调查称，英伟达在2025年夏虽已将Megaspeed列入内部黑名单，但随后约八个月内仍有超过8亿美元含英伟达芯片的人工智能设备运往该公司。黄仁勋定于12月3日（周四）出席参议院银行委员会关于出口管制的公开听证。商务部长霍华德·拉特尼克（Howard Lutnick）一度拒绝出席相关听证，后在白宫要求下改期出席。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2127957401689063734",
+    "extra_urls": [
+      "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+      "https://x.com/unusual_whales/status/2127954901133304057",
+      "https://x.com/nytchinese/status/2127972858966270098",
+      "https://cn.nytimes.com/technology/20261202/nvidia-huang-china-warning-signs/dual/",
+      "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+    ],
+    "metrics": {
+      "likes": 2236,
+      "reposts": 163,
+      "replies": 159,
+      "views": 257556,
+      "bookmarks": 182
+    },
+    "why": "这是早报所报国会问询和Megaspeed调查的直接后续：问询已经结束并出现公开转述，司法部传票和时报调查把“芯片是否流入中国”从传闻推进到可核对的报道。",
+    "verify": "已对照美联社对近12小时闭门问询的报道、彭博社与路透社对司法部向英伟达发出协助调查传票的转述，以及纽约时报中文12月2日调查报道。社交帖中“超过11小时”或“8小时以上”是问询过程中的即时数字，完整报道多为近12小时。有账号称黄仁勋承认芯片被转运中国、从而“推翻多年否认”，与美联社所写“他坚称并未故意转运、公司遵守出口管制”不符，本条不采用该说法。拉特尼克“拒绝出席”是较早消息，后续报道称其已改口并将改期作证。周四参议院银行委员会听证此前已列入公开日程。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，马来西亚首只现货比特币ETF于12月2日在马来西亚交易所（Bursa Malaysia）上市。发行方Halogen Capital称，这是全球首只符合伊斯兰教法（Shariah）的比特币现货ETF，基金至少95%持有现货比特币，并同时提供林吉特和美元交易柜台；这也是该交易所的首只数字货币ETF。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2127915897679475001",
+    "extra_urls": [
+      "https://halogen.my/etf/halogen-shariah-bitcoin-etf",
+      "https://www.halogen.my/newsroom/press-release/halogen-capital-to-list-malaysias-first-shariah-spot-bitcoin-etf-on-main-market-bringing-digital-ff894f04bbcd",
+      "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
+    ],
+    "metrics": {
+      "likes": 273,
+      "reposts": 60,
+      "replies": 39,
+      "views": 28293,
+      "bookmarks": 23
+    },
+    "verify": "已对照Halogen Capital产品页和新闻稿，以及CoinDesk报道：该基金12月2日在主板上市，可通过参与券商以BTCETF-MYR（0840EA，林吉特）或BTCETF-USD（0840EB，美元）交易，跟踪FTSE比特币指数，并以持有现货比特币为主；伊斯兰教法顾问为Amanie Advisors。是否被其他市场承认为“全球首只”符合教法的同类产品，以各司法辖区认定为准。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "昨日午报、晚报已跟踪与特朗普家族关联的World Liberty Financial（WLFI）卖出ETH和SOL用于还款。本窗口@lookonchain给出新进展：过去5天合计卖出17787枚ETH（约2942万美元）、1378枚mETH（约248万美元）和18392.55枚SOL（约130万美元），并称由其代币抵押的债务已全部还清。这是链上观察，不构成对相关主体财务状况的审计结论。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2127939957155324409",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 129,
+      "reposts": 7,
+      "replies": 36,
+      "views": 35800,
+      "bookmarks": 5
+    },
+    "verify": "已对照@lookonchain原帖及其所附链上截图说明：数字是该账号根据公开链上转账所作汇总，美元金额随行情波动；“债务已全部还清”是其对抵押借款偿还情况的判断，未见独立审计或项目方同步公告，本条据此标注为链上观察。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号称，12月1日河北石家庄一名小学教师晒出“教师临时出校凭证”，吐槽教师外出必须像学生一样开具“出门条”。该帖引发多地教师跟帖：有河北网友称每天需打卡四次、不定期查岗，甚至“校长开始在门口抓人，抓没条出门的老师”；也有山西、山东网友反映出门条会计次扣绩效、请假需多级领导签字，还有人说心脏病发作仍需先签假条才能离校。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2127923202085323201",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 100,
+      "reposts": 5,
+      "replies": 14,
+      "views": 27592,
+      "bookmarks": 13
+    },
+    "verify": "主帖来自立场账号，核心事实是一名石家庄小学教师在社交媒体晒出“临时出校凭证”并引发讨论。多地“打卡、查岗、扣绩效、先签假条才能离校”等细节来自网友跟帖，并非已核对的官方文件或统一规定，本条按转述收录。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "伯克希尔·哈撒韦公司12月1日宣布，名誉董事长沃伦·巴菲特（Warren Buffett）于当天平静离世，享年96岁。公司现任董事长霍华德·巴菲特（Howard Buffett）在公告中表示，其父于2026年9月卸任董事长时曾说，公司已交到很好的人手中；现任首席执行官格雷格·阿贝尔（Greg Abel）附上了悼词。公司与巴菲特家族将在下一届年度股东大会上纪念他的一生。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
+    "extra_urls": [
+      "https://berkshirehathaway.com/news/dec0126.pdf",
+      "https://x.com/DeItaone/status/2127907225922572715",
+      "https://x.com/WSJ/status/2127919454088462353",
+      "https://x.com/FT/status/2127920532628656445",
+      "https://x.com/whyyoutouzhele/status/2127909754966327422"
+    ],
+    "metrics": {
+      "likes": 95816,
+      "reposts": 15060,
+      "replies": 2512,
+      "views": 4556286,
+      "bookmarks": 3917
+    },
+    "why": "这是本窗口热度最高的消息，也是全球投资史上标志性人物的正式讣告，由伯克希尔官方发布。",
+    "verify": "已对照伯克希尔2026年12月1日官方新闻稿：写明名誉董事长当天平静离世、享年96岁，并将在下一次年会上纪念。@DeItaone的电报式转述、华尔街日报、金融时报、美国之音中文和联合早报等均作了报道。社交平台上同步出现的迈克尔·凯恩（Michael Caine）去世消息与此事无关，未并入本条。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@unusual_whales称，美国国会通过一代人以来最大规模的环境法律改写，以便更容易建设管道、矿场、输电线路和数据中心。公开报道更为具体：众议院12月1日以249票对176票通过《两党美国可负担性与就业法》（Bipartisan American Affordability and Jobs Act，简称BAAJA），参议院已于11月通过，法案已送交总统特朗普签署。其核心是改革联邦许可和环评、诉讼规则，以加快能源、输电、数据中心等基础设施审批；支持者称有助于电网和能源成本，批评者则认为会削弱原有环保保护。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2127923015820439999",
+    "extra_urls": [
+      "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+      "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "https://x.com/Polymarket/status/2127923478154420671"
+    ],
+    "metrics": {
+      "likes": 10185,
+      "reposts": 878,
+      "replies": 153,
+      "views": 443794,
+      "bookmarks": 674
+    },
+    "verify": "已对照NPR、CNBC等对众议院249–176投票的报道：法案全称为Bipartisan American Affordability and Jobs Act，参议院已先行通过，现待总统签署，签署前尚未生效。社交帖写成“改写环境法律”是对许可与环评改革的概括，法案覆盖的项目类型包括化石能源和清洁能源，并不只针对数据中心。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，美国众议院以419票对4票通过《爱泼斯坦文件透明法II》（Epstein Files Transparency Act II），旨在迫使司法部公布更多仍被扣留的爱泼斯坦相关文件。公开报道称，该法案将允许受害者、州检察长和国会议员就司法部扣留或不当处理相关档案提起诉讼。目前只是众议院通过，尚待参议院审议，还不是法律。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2127907281450746296",
+    "extra_urls": [
+      "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+      "https://x.com/unusual_whales/status/2127925706055462972",
+      "https://www.congress.gov/votes/house/119-2/333"
+    ],
+    "metrics": {
+      "likes": 9827,
+      "reposts": 734,
+      "replies": 169,
+      "views": 579638,
+      "bookmarks": 356
+    },
+    "verify": "已对照NPR报道和众议院记名投票记录：12月1日以419–4通过。华盛顿审查者报称四张反对票均来自共和党众议员。参议院对应文本已提交司法委员会，能否成为法律仍取决于参议院审议和总统签署。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "昨日午报已报加拿大政府怀疑遭到人工智能辅助的大规模网络攻击，并曾关闭部分公共服务。本窗口出现实质进展：@Polymarket称，加方透露多达12.5万份政府文件在此次攻击中被泄露。美联社、加拿大广播公司等报道更为具体：黑客从全球事务加拿大（Global Affairs Canada）的出口许可系统NEXCOL中窃取约12.5万份文件，约4600名个人和组织受到影响；入侵约于11月25日被发现，该系统于11月28日恢复。官方称攻击看起来使用了人工智能工具，尚未公布攻击者身份，调查仍在进行。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2127976692144656411",
+    "extra_urls": [
+      "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
+      "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930",
+      "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
+    ],
+    "metrics": {
+      "likes": 307,
+      "reposts": 65,
+      "replies": 38,
+      "views": 20779,
+      "bookmarks": 41
+    },
+    "verify": "已对照美联社、CBC和加拿大外交部长相关声明的转述：约12.5万份文件、约4600名个人和组织、系统为NEXCOL、发现与恢复日期，各报道一致。社交帖写成“最多12.5万份政府文件被入侵”方向正确，但具体是出口许可系统中的文件，而非整个联邦政府档案。攻击者身份和完整影响范围仍未公布。"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "路透社独家称，消息人士透露，巴西正考虑与加拿大单独达成贸易协议，从而突破南方共同市场（Mercosur）通常需以集团名义对外谈判的做法。目前只是意向和内部讨论，还不是已经签署的协定。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2127920744373870771",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1176,
+      "reposts": 155,
+      "replies": 34,
+      "views": 99276,
+      "bookmarks": 85
+    },
+    "verify": "已对照路透社独家报道原帖：信息来自未具名消息人士，主题是巴西“着眼/考虑”（eyes）与加拿大单独谈贸易安排。尚未看到两国政府公布已启动正式谈判或签署文本，本条按独家消息源报道收录。"
   }
 ]
