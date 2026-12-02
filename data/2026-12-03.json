@@ -1,0 +1,466 @@
+[
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI宣布，客户现在可通过Amazon Bedrock，在AWS AI Factories中于自有数据中心运行其模型。AWS负责建设并运营专用基础设施，推理留在客户安全边界内，并沿用与AWS区域相同的Bedrock接口。AWS官方说明同时把Anthropic的Claude也纳入同一方案；模型供应因地区而异，定价需单独商谈。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2128193948124619259",
+    "extra_urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+    ],
+    "metrics": {
+      "likes": 2105,
+      "reposts": 116,
+      "replies": 179,
+      "views": 239671,
+      "bookmarks": 382
+    },
+    "why": "这是把一线闭源模型放到客户自有机房、又沿用云上同一套接口的关键一步，对有数据驻留和监管要求的机构影响最大。",
+    "verify": "已对照AWS 12月2日产品更新、About Amazon说明：AWS在客户数据中心部署并运维AI Factories，经Bedrock提供OpenAI和Claude，推理不出客户安全边界，并称Nitro对Trainium和NVIDIA GPU实行零运维人员访问、客户数据不用于训练。具体上线机型和地区、商务条款未在公开页面列全。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "Anthropic公布一项付费观察性研究：先调查约2000名Claude用户的生活满意度、能力感、人际关系和自我认知，约6个月后再回访约600人，并对照其AI使用数据。结论是：使用量本身与福祉关系不大，更关键的是使用方式，较有意识的使用往往伴随更高福祉；能力自我评价有小幅下降，在18至24岁、使用最不“有意识”的群体中更明显。研究是观察性的，不能建立因果关系。社交上有“25%的年轻人报告至少一项技能下降”的转述，与官方摘要并不一致。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1170,
+      "reposts": 102,
+      "replies": 273,
+      "views": 131926,
+      "bookmarks": 336
+    },
+    "verify": "已对照Anthropic官方帖。官方只写了能力自我评价的小幅下降及年龄差异，并未给出“25%报告至少一项技能下降”这一比例，故不以@Polymarket等转述为准。完整问卷、统计方法和效应量需看其研究报告原文。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "参议员伊丽莎白·沃伦（Elizabeth Warren）和罗恩·怀登（Ron Wyden）质疑英伟达是否通过变更收入披露口径，掩盖与新加坡等地相关的可疑芯片销售。帖文称，英伟达去年起按客户总部所在地而非开票地址披露收入，新加坡因此从地区收入表中消失；美国证券交易委员会（SEC）也在关注其会计处理。这是对近日芯片转运调查的新进展，不等于已经认定财务造假。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128209628328792475",
+    "extra_urls": [
+      "https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china/"
+    ],
+    "metrics": {
+      "likes": 1058,
+      "reposts": 145,
+      "replies": 61,
+      "views": 119281,
+      "bookmarks": 59
+    },
+    "verify": "已对照美国参议院财政委员会新闻稿和CNBC报道：两名参议员要求英伟达解释披露口径变更、与Megaspeed相关的销售及芯片最终流向。路透社此前已报道SEC在调查英伟达会计问题。目前是质询和调查，不是处罚或已证实的造假结论。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI宣布扩大与Salesforce的合作：增强版Salesforce插件把销售、营销和收入运营流程接入ChatGPT及其主动式智能体dots，并仍走现有权限与审批。Salesforce将向开发者和知识员工提供ChatGPT Enterprise和Codex；GPT-Live将用于Slack Voice，Salesforce也加入Daybreak安全项目。Salesforce方面将其产品化称为ChatGPTforce，Slack语音功能计划于2027年初向符合条件的工作区开放。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2128235894683648028",
+    "extra_urls": [
+      "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+    ],
+    "metrics": {
+      "likes": 367,
+      "reposts": 29,
+      "replies": 44,
+      "views": 48571,
+      "bookmarks": 59
+    },
+    "verify": "已对照OpenAI官网和Salesforce新闻稿。具体上线范围、席位价格和Slack Voice的准确开放时间以两家后续产品说明为准。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "美国联邦参议员伯尼·桑德斯（Bernie Sanders）在参议院称，人工智能已是“国家紧急状态”，对经济和可能失去的数百万岗位构成前所未有的威胁。他要求国会采取行动，包括暂停先进AI研发、禁止超级智能，并计划在明年再推立法，内容涉及新的联邦监管机构和出口管制。这是政治倡议，不是已经生效的禁令。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128222152969408881",
+    "extra_urls": [
+      "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"
+    ],
+    "metrics": {
+      "likes": 185,
+      "reposts": 22,
+      "replies": 37,
+      "views": 61996,
+      "bookmarks": 12
+    },
+    "verify": "已对照桑德斯办公室准备讲稿和《卫报》、Axios、TechCrunch报道。他在参议院发表了上述主张并预告立法，国会尚未就此通过新法。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "@DeItaone转述，Meta接近与Crux AI达成价值数十亿美元的芯片租赁协议。彭博等后续报道更为具体：Crux AI由黑石和Alphabet等支持，拟向Meta提供约375兆瓦、为期五年的谷歌TPU产能，约占其明年规划500兆瓦产能的75%。交易仍在谈判，尚未宣布成交。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2128204379610132755",
+    "extra_urls": [
+      "https://www.investing.com/news/stock-market-news/meta-nears-ai-chip-deals-worth-tens-of-billions-with-crux-ai-google--report-5062345"
+    ],
+    "metrics": {
+      "likes": 129,
+      "reposts": 23,
+      "replies": 20,
+      "views": 85215,
+      "bookmarks": 17
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "verify": "已对照彭博相关报道的多家转载：这是接近达成的租赁安排，不是已经签署并生效的采购合同；最终容量、价格和交割时间仍可能变化。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "《The Information》独家称，一名推理服务商高管表示，部分英伟达最先进服务器芯片的多年期租约价格在几周内下跌了30%至40%。报道认为，若跌势持续，可能挤压为购买硬件大量借贷的云厂商，并最终抑制芯片订单。这是单一消息来源的市场观察，不是官方价格指数。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2128195012630335885",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 7,
+      "reposts": 2,
+      "replies": 5,
+      "views": 3083,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "verify": "已对照《The Information》帖文摘要。详细样本、芯片型号和报价来源在付费文章中，本轮未能打开全文，故只转述其公开导语，并标明这是独家采访而非广泛统计。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "《The Information》独家称，从明年4月起，谷歌将向在Gmail等Workspace应用上运行大规模AI智能体的开发者收费，并计划把他们从长期使用的REST接口迁到谷歌自有的MCP服务器。有开发者担心，这将让谷歌更能控制外部智能体可做的事。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2128225207542223150",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 5,
+      "reposts": 0,
+      "replies": 6,
+      "views": 2123,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "verify": "已对照《The Information》公开导语。收费档位、适用开发者范围和迁移时间表在付费文章中，本轮未打开全文；也尚未看到谷歌官方同步公告。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，美国国家安全局（NSA）要求国家安全系统“立即”转向后量子加密。美国网络总监办公室、NSA和网络安全与基础设施安全局（CISA）12月2日发表联合声明：美国前沿AI公司已披露一些影响现有加密的发现，但当前评估认为尚不构成立即、大范围的现实威胁；同时敦促加快升级并具备算法替换能力。这与Anthropic此前公开的格密码理论攻击是同一背景，后者被独立密码学家认为远未达到可实用的破译水平。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128182066952954322",
+    "extra_urls": [
+      "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning"
+    ],
+    "metrics": {
+      "likes": 1072,
+      "reposts": 246,
+      "replies": 86,
+      "views": 75859,
+      "bookmarks": 158
+    },
+    "why": "官方罕见加快后量子迁移，说明AI辅助的密码学发现已进入国家安全议程，但还不能理解为“现有加密已被破解”。",
+    "verify": "已对照CISA联合声明和Axios、CNBC报道。声明没有点名具体公司或算法，也明确写了“不是立即、大范围威胁”。另有Cointelegraph称以太坊基金会将“全力”在2027年底前实现后量子安全；基金会11月23日博客仍写内部期限为2029年、2027方案仍在讨论，故不以该社交简写作为已确定的升级时间表。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "CoinDesk称，SBI集团旗下SBI VC Trade计划推出以比特币、以太坊和XRP作抵押的日元贷款，让持有人不必卖币即可借款，目标在2027年上线，仍须监管审核。SBI 12月1日公告显示，该公司已完成第四项牌照即贷金业登记；利率、抵押率和额度等产品细节尚未公布。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2128172369319485704",
+    "extra_urls": [
+      "https://www.sbigroup.co.jp/news/pdf/group/2026/1201_c.pdf"
+    ],
+    "metrics": {
+      "likes": 464,
+      "reposts": 85,
+      "replies": 32,
+      "views": 31400,
+      "bookmarks": 34
+    },
+    "verify": "已对照CoinDesk报道和SBI集团公告：目前是牌照到位后的产品计划，不是已经对客户开放的贷款。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Cointelegraph称，日本上市公司Metaplanet在美国设立比特币财库子公司Superplanet，账上持有2155枚比特币，并将于12月3日以代码$SUPA在纳斯达克开始交易。同一公司仍在东京市场保留既有上市主体，形成“同一比特币仓位、两个市场”的结构。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128176270135472128",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 140,
+      "reposts": 20,
+      "replies": 25,
+      "views": 29513,
+      "bookmarks": 6
+    },
+    "verify": "已对照Cointelegraph和CoinDesk相关报道。开盘表现、实际流通安排和美国上市文件细节需看纳斯达克及公司公告，本轮未逐页核对招股或上市文件。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "CoinDesk称，ApeCoin跨链桥疑似遭遇约1000万美元的攻击，apecoin:native在约30分钟内下跌约20%，并有涉嫌攻击者抛售的迹象。链上分析报道更为具体：攻击者疑似在ApeChain上用合约机制把代币供应量放大后，经官方LayerZero通道把约1.38亿枚APE桥到以太坊，估值约987万美元。这是安全事件报道，不是已完成的司法认定。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2128205682172391917",
+    "extra_urls": [
+      "https://cryptobriefing.com/apecoin-bridge-exploit-loss/"
+    ],
+    "metrics": {
+      "likes": 181,
+      "reposts": 36,
+      "replies": 38,
+      "views": 33830,
+      "bookmarks": 6
+    },
+    "tags": [
+      "待核实"
+    ],
+    "verify": "已对照CoinDesk快讯和多家链上分析转述，损失规模约在987万至1000万美元之间。官方最终确认、资金追回情况和精确技术细节仍待项目方或安全公司完整报告。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "@KobeissiLetter称，持有代币化股票的独立地址数年内增长约3800%，达到创纪录的630万个，仅过去一个月就增加约14%。这是链上地址数，不等于独立投资者人数，同一人可以拥有多个地址。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128208848460849199",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 713,
+      "reposts": 84,
+      "replies": 98,
+      "views": 121899,
+      "bookmarks": 129
+    },
+    "verify": "已对照该账号摘要及行业转载：数字指向的是持有代币化股票的地址数。原始数据提供方、统计口径和是否含测试或空地址，本轮未见更权威的原始数据表。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号转述《华尔街日报》11月底报道称，习近平对中国股市跑输印度感到不满；时任证监会主席易会满当面表示，股市下跌是因为经济疲弱。报道还写到，整肃令一些官员遇事不敢拍板，有人不敢报坏消息，也有人编造好消息。二次报道补充称，习近平原来把叙事问题视为需要纠正的“失败”，易会满后来被免职并因受贿遭到查处。这是外媒对内部会议的转述，不是官方公布的会议记录。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128138367430746161",
+    "extra_urls": [
+      "https://www.indiatoday.in/world/story/xi-jinping-frustrated-after-indian-stock-market-nifty-50-outshone-china-csi-300-3050631-2026-11-30"
+    ],
+    "metrics": {
+      "likes": 1185,
+      "reposts": 63,
+      "replies": 129,
+      "views": 275713,
+      "bookmarks": 287
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "why": "若属实，它把高层对股市、经济叙事和官员报喜不报忧的焦虑放到了明面上，也会影响对监管人事和市场政策的理解。",
+    "verify": "已对照India Today、Moneycontrol等对《华尔街日报》11月29日至30日报道的转述，核心情节（对标印度股市、易会满以经济疲弱作解释）一致。本轮未能打开华尔街日报原文付费页，细节仍以原报为准；中方官方尚未对这一转述作出对等说明。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，中国留学生在东京将一名女大学生推下站台致死一案中，《宁波晚报》《扬子晚报》等官媒报道的相关视频在微信上无法播放，其中一则提示要求作者提交“可信来源依据”。联合新闻网等也报道了微信下架或无法播放的情况。案件本身此前已有日媒和中国地方官媒报道，本条新进展是国内传播环节受到限制。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128131146005528999",
+    "extra_urls": [
+      "https://udn.com/news/story/6812/9916649"
+    ],
+    "metrics": {
+      "likes": 482,
+      "reposts": 58,
+      "replies": 41,
+      "views": 68180,
+      "bookmarks": 63
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "verify": "已对照立场账号截图说明和联合新闻网报道：微信端出现无法播放或被要求补充来源的情况。下架是平台审核结果还是作者自行处理、覆盖了多少条目，未见微信或官媒的正式说明。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@unusual_whales称，定于下周三表决的股票交易禁令将禁止美国三权分支买卖股票，并涵盖预测市场。公开报道更为审慎：共和党此前推动的较窄版本因党内反对受阻后，众议院预计下周就一项覆盖国会、行政部门和司法系统的更广泛禁令进行表决；预测市场限制更多被描述为民主党另行推动的内容，是否写入下周文本仍待核实。法案尚未通过。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128225429756784895",
+    "extra_urls": [
+      "https://thehill.com/homenews/house/6252976-jeffries-seeks-stock-trading-ban/",
+      "https://time.com/article/2026/12/02/congress-federal-government-stock-trading-prediction-market-betting-democrats/"
+    ],
+    "metrics": {
+      "likes": 4883,
+      "reposts": 302,
+      "replies": 134,
+      "views": 145281,
+      "bookmarks": 88
+    },
+    "tags": [
+      "待核实"
+    ],
+    "why": "若通过，这将是一代人以来对政府人员个人投资最严的限制之一，也会直接冲击国会议员、行政官员乃至司法系统与预测市场的关系。",
+    "verify": "已对照The Hill、Roll Call、Time等报道：较窄的共和党方案受阻、下周转向更广泛禁令（国会、白宫、最高法院）这一主线有多家报道支撑。社交帖把预测市场也写成即将付诸表决的同一文本，公开报道并未一致确认，故单独标出待核实。最终文本和表决日程仍可能变化。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基称，他与加拿大总理马克·卡尼（Mark Carney）通话，通报了当天俄罗斯的猛烈袭击，并感谢加方继续提供支持；他还提到35年前加拿大是最早承认乌克兰的国家之一。乌克兰官方和乌克兰国家通讯社称，俄军对基辅的巡航导弹袭击造成国家歌剧院81岁低音提琴演奏家奥列克桑德·梅尔尼克（Oleksandr Melnyk）死亡；BBC等还报道德国驻基辅使馆受损，全乌有数十人死亡。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2128197173820932187",
+    "extra_urls": [
+      "https://www.ukrinform.net/rubric-ato/4191101-russian-attack-on-kyiv-kills-national-opera-artist-oleksandr-melnyk-injures-several-staff-members.html",
+      "https://x.com/visegrad24/status/2128223584669602213"
+    ],
+    "metrics": {
+      "likes": 6089,
+      "reposts": 854,
+      "replies": 731,
+      "views": 151915,
+      "bookmarks": 60
+    },
+    "verify": "已对照泽连斯基官方帖、乌克兰国家通讯社对卡尼通话和梅尔尼克遇难的报道，以及BBC对基辅遇袭和人员伤亡的报道。全乌具体死亡人数在不同稿件中仍在更新。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，特朗普敦促国会立即批准1.5万亿美元的美国军费预算，并称中国军费（含补贴）超过4万亿美元。安纳多卢通讯社等确认了1.5万亿美元这一呼吁；特朗普本人也在社交平台提到中国“超过4万亿美元”的说法。独立估算通常把中国2026年国防预算放在约2800亿美元量级，更宽口径也远低于4万亿美元，后一数字仍待核实。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128213905830985916",
+    "extra_urls": [
+      "https://www.aa.com.tr/en/americas/trump-urges-congress-to-approve-15t-military-budget/4145984"
+    ],
+    "metrics": {
+      "likes": 419,
+      "reposts": 51,
+      "replies": 75,
+      "views": 35896,
+      "bookmarks": 9
+    },
+    "tags": [
+      "待核实"
+    ],
+    "verify": "已对照安纳多卢通讯社等对特朗普呼吁的报道，以及特朗普本人相关表述。1.5万亿美元是他向国会提出的目标，不是已经通过的拨款。关于中国军费“超过4万亿美元”的说法缺乏与独立估算相符的公开细账，已标待核实。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "立场账号称，美国最高法院在州政府能否禁止AR-15问题上显得分裂；被认为可能投下关键票的大法官埃米·科尼·巴雷特（Amy Coney Barrett）表示，政府仍可以“大力监管”这类步枪，包括对其课以重税。SCOTUSblog等庭审报道也写到，法庭对库克县和康涅狄格州的禁令态度偏严厉，但同时留下以许可、红旗法和税收等方式加强管制的空间。判决尚未作出。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2128215688800055503",
+    "extra_urls": [
+      "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/"
+    ],
+    "metrics": {
+      "likes": 706,
+      "reposts": 109,
+      "replies": 339,
+      "views": 126351,
+      "bookmarks": 155
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "verify": "已对照SCOTUSblog和Axios等庭审报道。巴雷特关于仍可严格管制、包括征税的表述有庭审记录支撑；案件结果要等正式意见书，不能把口头辩论当成已经推翻或维持禁令。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@KobeissiLetter称，美国10月职位空缺增加21.4万个，达到774万，为2024年5月以来最高，高于7.43万的预期；自2025年12月以来累计增加约119万，10月增量主要由金融和保险业贡献。这是劳工统计局JOLTS数据，不是新的非农就业报告。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128230879596364057",
+    "extra_urls": [
+      "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+    ],
+    "metrics": {
+      "likes": 363,
+      "reposts": 44,
+      "replies": 62,
+      "views": 69093,
+      "bookmarks": 30
+    },
+    "verify": "已对照CNBC及对JOLTS的转述：10月职位空缺约773.9万至774万，增加约21.4万，为2024年5月以来最高，金融保险业是主要贡献。招聘、辞职和裁员等分项以劳工统计局原表为准。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，富国银行（Wells Fargo）出现大范围故障，部分客户无法登录账户或转账。Downdetector等监测显示美国东部时间上午11时37分左右投诉上升，问题集中在登录和余额查询；银行官网仍可打开，并出现“网上银行暂时不可用”的提示页。截至稍后一些监测，网站恢复可访问。银行尚未就原因和影响范围发布完整说明，故障是否已经彻底排除仍待观察。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128203043338621249",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2592,
+      "reposts": 563,
+      "replies": 131,
+      "views": 179673,
+      "bookmarks": 256
+    },
+    "verify": "已对照故障监测转述和富国银行网上银行“暂时不可用”提示页。这是用户投诉高峰和功能异常，不是官方确认的“全系统停摆”；原因、持续时间和受影响客户数量未公布。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "@spectatorindex称，巴西2026年第三季度经济环比收缩0.4%。巴西国家地理统计局确认，这是2021年第二季度以来首次季度负增长，主要受服务业下滑带动；家庭消费和投资下降，农业和工业仍为正增长。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128203167586517352",
+    "extra_urls": [
+      "https://agenciadenoticias.ibge.gov.br/en/agency-news/2184-news-agency/news/48840-gdp-retreats-0-4-in-q3-driven-by-drop-in-services"
+    ],
+    "metrics": {
+      "likes": 1032,
+      "reposts": 75,
+      "replies": 22,
+      "views": 91716,
+      "bookmarks": 24
+    },
+    "verify": "已对照巴西国家地理统计局新闻稿和路透社转载：环比-0.4%的官方数字成立。是否构成技术性衰退要看后续季度，不能单凭一个季度下结论。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美联社称，地球11月平均气温升至前所未有的纪录，达到气候模型原本认为还要再过约八年才会出现的水平。哥白尼气候变化服务初步数据显示，2026年11月全球平均气温较工业化前高出约2.05°C，是有记录以来首个超过2°C阈值的日历月；强厄尔尼诺放大了这一纪录。这是单月记录，不等于《巴黎协定》所衡量的长期均温已经稳定越过2°C。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2128238920483672431",
+    "extra_urls": [
+      "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597"
+    ],
+    "metrics": {
+      "likes": 49,
+      "reposts": 31,
+      "replies": 11,
+      "views": 16613,
+      "bookmarks": 5
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "verify": "已对照美联社报道和哥白尼数据的多家转述（新华社、《卫报》等）。2.05°C是单月全球均温相对工业化前的距平，最终核定值仍可能有小幅修正。"
+  }
+]
