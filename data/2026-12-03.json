@@ -462,5 +462,257 @@
       "价值观察"
     ],
     "verify": "已对照美联社报道和哥白尼数据的多家转述（新华社、《卫报》等）。2.05°C是单月全球均温相对工业化前的距平，最终核定值仍可能有小幅修正。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "OpenAI宣布，已与SpaceX达成新协议：OpenAI模型将继续留在Grok Build（原Cursor）中，并将把Astra模型的使用范围扩大到更多开发者和企业。官网说明，协议为模型及其输出的使用增加了更严格的保护条款。这是对今年8月SpaceX收购Cursor后、OpenAI一度计划于11月12日切断模型供应、后又临时延期这一决定的正式扭转。商业条款未公开。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2128275305320399293",
+    "extra_urls": [
+      "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+      "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "https://x.com/sama/status/2128248766792618217"
+    ],
+    "metrics": {
+      "likes": 15024,
+      "reposts": 983,
+      "replies": 855,
+      "views": 1387330,
+      "bookmarks": 1471
+    },
+    "why": "这是本窗口最重要的官方产品消息：在与马斯克相关公司争执、并一度准备切断供应之后，OpenAI选择把包括旗舰模型Astra在内的模型留在这款已被广泛使用的编程工具里。",
+    "verify": "已对照OpenAI官网12月2日更新和TechCrunch报道：新协议保留Grok Build（原Cursor）中的OpenAI模型，并扩大Astra开放范围，同时强调更严格的使用保护。社交帖写成“@Build（原Cursor）”，官网统一称为Grok Build。财务与合同细节未披露。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "早报已报美国国家安全局等机构12月2日联合声明，要求加快转向后量子加密、同时评估认为尚不构成立即、大范围的现实威胁。本窗口出现实质进展：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和Oracle发表联合声明，明确支持美国政府关于尽快迁移到美国国家标准与技术研究院（NIST）后量子密码标准的指导，并表示将协助机构与政府在互联网上落实这一转换。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+    "extra_urls": [
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "https://x.com/OpenAI/status/2128337212819357795"
+    ],
+    "metrics": {
+      "likes": 7313,
+      "reposts": 1249,
+      "replies": 543,
+      "views": 663475,
+      "bookmarks": 2199
+    },
+    "why": "这是早报所报政府指导之后，八家关键云和人工智能公司的正式跟进，把“加快换锁”从政府倡议推进到行业公开表态。",
+    "verify": "已对照Anthropic和OpenAI官网12月2日联合声明原文，八家签署方和措辞与官方帖一致。声明本身是政策支持，不是新的算法标准或强制时间表；NIST关于联邦系统迁移截止年限的既有文件是另一份材料。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "@sama称，ChatGPT的主动式智能体dots已对Plus用户开放，并扩展到欧盟，同时ChatGPT应用进行了他更喜欢的改版。OpenAI官网更为具体：dots现已向全球Plus、Pro、Business Standard和Business Premium用户开放，并在ChatGPT Enterprise上默认开启；可用性还扩大到欧洲经济区、英国和瑞士。改版后的移动应用正逐步向Plus、Pro和Business用户推送。",
+    "author": "@sama",
+    "url": "https://x.com/sama/status/2128248766792618217",
+    "extra_urls": [
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    ],
+    "metrics": {
+      "likes": 3517,
+      "reposts": 178,
+      "replies": 536,
+      "views": 261748,
+      "bookmarks": 233
+    },
+    "verify": "已对照OpenAI 12月2日官网文章《Bringing dots to more people in ChatGPT》及帮助中心说明。社交帖写“Plus和欧盟”，官网范围更完整：全球Plus及以上多档套餐，并扩大到欧洲经济区、英国和瑞士。年龄限制等细则以产品说明为准。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "@Polymarket称，中国人工智能专家正式拒绝OpenAI和Anthropic关于放缓前沿人工智能研发的呼吁。《南华早报》报道更为具体：12月2日在香港举行的国际人工智能合作与治理论坛上，多名中方人士表示，中国不应不必要地放慢研究，可以走自己的安全和可信路径；高文等认为，限制应针对可能超出设计边界或改写自身目标的系统，而不是一般意义上的技术进步。这是专家在论坛上的表态，不是中国政府已公布的新禁令或新法规。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128304343371993288",
+    "extra_urls": [
+      "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+      "https://x.com/Cointelegraph/status/2128306448232857815"
+    ],
+    "metrics": {
+      "likes": 2003,
+      "reposts": 177,
+      "replies": 218,
+      "views": 126621,
+      "bookmarks": 160
+    },
+    "verify": "已对照《南华早报》12月3日报道：评论发表于香港论坛，对象是Altman和Amodei近日再次提出的“控制节奏”主张。社交帖写成“officially reject”易被理解为官方决策，本条以论坛上的专家表态为准。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "早报已报参议员质询英伟达收入披露口径，昨日午报也跟踪了黄仁勋近12小时众议院闭门问询。本窗口出现新进展：众议院情报委员会主席里克·克劳福德（Rick Crawford）要求黄仁勋于12月9日出席闭门、保密听证，讨论针对英伟达的外国间谍风险，以及情报界与该公司的接触。目前只是主席提出出席请求，并非已经举行的听证。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128259631210480019",
+    "extra_urls": [
+      "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-03/"
+    ],
+    "metrics": {
+      "likes": 898,
+      "reposts": 101,
+      "replies": 68,
+      "views": 152208,
+      "bookmarks": 41
+    },
+    "verify": "已对照路透社、The Hill等报道：克劳福德致函要求12月9日闭门保密听证。社交帖与路透社方向一致。美国之音等还报道，12月2日总法律顾问蒂姆·蒂特（Tim Teter）结束问询后，有议员称其证词与黄仁勋存在矛盾；这是另一次问询的转述，本条主线仍是情报委员会的新请求。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "早报已报ApeCoin跨链桥疑似遭遇约1000万美元攻击。本窗口出现实质进展：Yuga Labs区块链副总裁@0xQuit表示，攻击者利用ApeChain原生收益代码中的漏洞，把约1.38亿枚APE跨到以太坊；团队另冻结了约1.3亿枚APE，并暂停了该链。链上观察还称，攻击者随后把约1.368亿枚APE卖成4432枚ETH。代币价格曾大幅下跌，漏洞修补和链的重启安排仍在进行中。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128280601039929643",
+    "extra_urls": [
+      "https://x.com/lookonchain/status/2128299543922159725",
+      "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m"
+    ],
+    "metrics": {
+      "likes": 60,
+      "reposts": 11,
+      "replies": 26,
+      "views": 26205,
+      "bookmarks": 2
+    },
+    "verify": "已对照Cointelegraph对@0xQuit说明的转述，以及@lookonchain的链上观察：冻结约1.3亿枚、暂停ApeChain、跨链约1.38亿枚并抛售，各报道数量级一致。美元和ETH金额随行情波动；根因分析（如CREATE2/状态回滚）来自安全公司和研究人员，完整损失和重启时间以项目方后续公告为准。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号称，11月29日哈尔滨道里区冠圣泉洗浴中心多名顾客身体不适，有市民怀疑一氧化碳中毒、称上百人就医；有人转发相关图片后接到网信和公安部门电话。12月2日，政务账号将一张署名道里分局、声称员工报复并造成34人死亡的“警情通报”标为谣言。该账号也写明：官方辟谣针对的是这张伪造通报，并未公布实际就医人数和病因；澎湃新闻此前从医院方面确认接诊了一批人；截至12月2日下午，尚无可靠消息证实有人死亡。店方后称暂停营业是因为“水箱坏了”。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128262947961233461",
+    "extra_urls": [
+      "https://www.thepaper.cn/newsDetail_forward_34594189",
+      "https://news.cctv.com/2026/12/02/ARTIrgxB6r0yzoQJ9lVrXktN261202.shtml"
+    ],
+    "metrics": {
+      "likes": 315,
+      "reposts": 25,
+      "replies": 29,
+      "views": 89998,
+      "bookmarks": 62
+    },
+    "verify": "已对照澎湃新闻11月30日报道和央视网12月2日辟谣：医院确认接诊了一批人，但当时未确认病因；“34人死亡”及员工报复关闭换气阀的警情通报被官方认定为伪造。转发后被有关部门电话联系、具体就医人数和是否为一氧化碳中毒，仍无完整官方说明，本条按已核对部分收录，其余标为待核实。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号转述新华社报道称，中国首次被列入“极高人类发展水平”组。联合国开发计划署12月1日发布的《2026年人类发展报告》显示，中国2025年人类发展指数为0.813，位列全球第74位，首次进入该组别；署方还指出，在1990年处于“低人类发展水平”的国家中，中国是首个迈入这一组别的国家。同一份报告给出的“地球压力调整后人类发展指数”为0.652，比未调整前低19.8%。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128328368919851158",
+    "extra_urls": [
+      "https://www.undp.org/zh/china/press-releases/lianheguokaifajihuashubaogaozhongguoshoucimairujigaorenleifazhanshuiping"
+    ],
+    "metrics": {
+      "likes": 113,
+      "reposts": 2,
+      "replies": 38,
+      "views": 26532,
+      "bookmarks": 17
+    },
+    "verify": "已对照联合国开发计划署驻华代表处12月1日新闻稿：0.813、全球第74位、首次进入“极高人类发展水平”组（门槛为不低于0.800）均一致。原帖另写“计入健康、教育和收入差距后为0.685、低15.7%”，与新闻稿中的地球压力调整后指数0.652、低19.8%不是同一口径，本条以后者为准。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，白宫正考虑按通胀调整资本利得税税基，从而降低投资利润税负。《华盛顿审查者报》独家报道更为具体：国家经济委员会主任凯文·哈塞特（Kevin Hassett）透露，高级官员将于周五开会，讨论向总统提供以行政方式推进这一政策的选项。白宫官员表示，任何新政策将由总统本人宣布。这仍是内部讨论，不是已经出台的政策；该措施能否不经国会、仅凭行政命令实施，法律界存在争议。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128261083320197509",
+    "extra_urls": [
+      "https://www.washingtonexaminer.com/news/white-house/4820615/white-house-considers-indexing-capital-gains-inflation/"
+    ],
+    "metrics": {
+      "likes": 5227,
+      "reposts": 295,
+      "replies": 169,
+      "views": 251219,
+      "bookmarks": 205
+    },
+    "verify": "已对照《华盛顿审查者报》12月2日报道：哈塞特在美国人税收改革组织活动上提到周五开会，白宫官方回应并未确认将推出该政策。1992年司法部法律顾问办公室曾认为财政部不能仅靠规章实施这一调整。社交帖方向正确，但写成“正在考虑调整”不等于已经决定。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@spectatorindex称，据《华盛顿邮报》报道，特朗普已向盟友询问谁可以接替国防部长皮特·赫格塞斯（Pete Hegseth）。报道援引四名知情人士称，他在海湖庄园度过的五天感恩节假期期间向朋友和顾问征询人选，外界提到的名字包括中央情报局局长约翰·拉特克利夫（John Ratcliffe）和佛罗里达州州长罗恩·德桑蒂斯（Ron DeSantis）等。目前并不清楚他是否真的打算换人；白宫为赫格塞斯的表现作了辩护，五角大楼发言人则称其打算任满本届任期。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128294280301293747",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1267,
+      "reposts": 102,
+      "replies": 50,
+      "views": 156502,
+      "bookmarks": 54
+    },
+    "verify": "已对照《华盛顿邮报》报道的多家转述：核心是特朗普“询问过可能的继任者”，不是已经免职或提名新人。白宫和五角大楼的辩护、以及“尚不确定是否会换人”，各转述一致。原报全文部分细节在付费墙后。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@KobeissiLetter称，韩国11月出口同比增长100%，达到创纪录的1216亿美元，为1974年2月以来最强同比增幅；2026年前11个月出口合计约1.05万亿美元。韩国产业通商资源部数据显示，11月出口同比增长100.2%，至1216.4亿美元；半导体出口增长264.9%，至629.8亿美元，是本轮跳升的主要推动力。前11个月出口约1.0518万亿美元，亦为同期新高。这是单月贸易数据，不等于全年已经收官。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128267975392211056",
+    "extra_urls": [
+      "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view",
+      "https://en.yna.co.kr/view/AEN20261201002800320"
+    ],
+    "metrics": {
+      "likes": 643,
+      "reposts": 85,
+      "replies": 74,
+      "views": 113580,
+      "bookmarks": 58
+    },
+    "verify": "已对照韩国产业通商资源部新闻稿和韩联社报道：100.2%、1216.4亿美元、半导体629.8亿美元及前11个月约1.05万亿美元，与社交帖一致。1974年2月这一历史比较来自媒体转述，新闻稿重点强调的是创纪录和芯片拉动。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "@KobeissiLetter称，美国10月数据中心建设支出同比增长94%，折年率达到创纪录的1052亿美元，为2014年以来同比增幅第三高。美国人口普查局数据更为精确：10月经季节调整的折年率为1052亿美元，比9月高约8.0%，比2025年10月高约93.9%，并首次超过1000亿美元。这是建设支出的折年率，不是当月实际砸下的现金总额。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128288755643482138",
+    "extra_urls": [
+      "https://www.axios.com/2026/12/02/ai-data-center-construction"
+    ],
+    "metrics": {
+      "likes": 1312,
+      "reposts": 164,
+      "replies": 135,
+      "views": 145810,
+      "bookmarks": 154
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "verify": "已对照对人口普查局建设支出数据的多家转述（Axios、彭博等）：1052亿美元折年率和约94%的同比增幅一致。社交帖中“2014年以来第三高同比增幅”和累计增额，本轮未逐项核对历史序列，故只转述其公开说法。"
   }
 ]
