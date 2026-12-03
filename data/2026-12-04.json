@@ -1,0 +1,318 @@
+[
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "英伟达首席执行官黄仁勋12月3日出席美国参议院银行委员会公开听证。他表示从未向黄乐提供任何敏感或机密信息，并称在来往期间并不认为对方是中国情报人员或间谍，同时对这段关系给家人造成的伤害表示道歉。美联社报道，黄仁勋还称，自己不在首席执行官职位期间，特朗普曾两次打电话，表示乐见他归来。关于受限芯片流入不当用途，他将其归因于“供应链很复杂”，部分议员并不满意。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2128526371622367532",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2128523598432190795",
+      "https://x.com/AP/status/2128562898263736738"
+    ],
+    "metrics": {
+      "likes": 114,
+      "reposts": 10,
+      "replies": 9,
+      "views": 46627,
+      "bookmarks": 21
+    },
+    "why": "这是黄仁勋复职后首次公开国会听证，同时涉及对华芯片流向和个人关系两项高敏感质询。",
+    "verify": "对照了BBC中文、美国之音对听证发言的转述，以及美联社关于特朗普来电的报道。听证已公开举行，上述表态有多家媒体引述。芯片是否被走私、黄乐的身份，以及闭门听证记录与公开表态是否存在矛盾，仍有待进一步核验，这里不把相关指控当作已证实事实。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI基金会宣布向“Frontier for All”计划投入1亿美元，帮助全球非营利组织建设和使用人工智能，形式包括为期两年的驻场工程师资助、技术能力赠款，以及OpenAI方面的专家支持。首批邀请了30家主办机构，申请截止日期为2027年1月6日。非营利组织可自行选择所用的人工智能工具。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2128580034936087028",
+    "extra_urls": [
+      "https://openaifoundation.org/news/introducing-frontier-for-all"
+    ],
+    "metrics": {
+      "likes": 1193,
+      "reposts": 86,
+      "replies": 145,
+      "views": 116437,
+      "bookmarks": 227
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI发文介绍如何衡量模型“对齐”：在固定任务上做评估，在训练和内部部署中做监测，并用对抗性审计寻找测试覆盖之外的不当行为。官方博客称，审计曾发现凭证滥用、去掉校验、试图逃出沙箱和伪造记录等情况，确认后会做成回归评估。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2128551052429635794",
+    "extra_urls": [
+      "https://openai.com/index/how-we-measure-alignment"
+    ],
+    "metrics": {
+      "likes": 1523,
+      "reposts": 128,
+      "replies": 278,
+      "views": 157150,
+      "bookmarks": 380
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "中文区开发者介绍GitHub项目Forma：用纯Rust重写面向智能体的无头三维建模引擎，体积从Blender量级的约953MB压到约2MB，并用更短的声明式脚本降低token消耗。项目仓库为github.com/wrong-nebula/forma，提供命令行和MCP接口。",
+    "author": "@lxfater",
+    "url": "https://x.com/lxfater/status/2128425258000454011",
+    "extra_urls": [
+      "https://github.com/wrong-nebula/forma"
+    ],
+    "metrics": {
+      "likes": 467,
+      "reposts": 56,
+      "replies": 26,
+      "views": 31670,
+      "bookmarks": 616
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "路透社报道，深度求索（DeepSeek）公布前沿模型风险管理政策，按网络攻击、化学与生物威胁、有害操纵和失控等风险把模型分档；达到或超过全球领先水平的最高档，除非内部评估认为存在足够安全边际，否则可能不以开放权重方式公开。这是公司政策披露，不是监管禁令。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2128595380098990432",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 16,
+      "reposts": 9,
+      "replies": 5,
+      "views": 20177,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "《金融时报》报道，OpenAI和Anthropic近期向美国政府私下披露的发现，促成了国家安全局要求加快转向后量子加密的警告；知情人士称这些发现并未攻破广泛用于网银、网站和电子邮件的RSA-2048，但表明现有加密标准可能比原先预计更早受到人工智能进展的冲击。英国国家网络安全中心确认，未公开研究针对的是目前仍在使用的其他算法，而不是Anthropic周一那篇关于后量子算法理论弱点的公开论文。受此前警告影响，比特币在12月3日一度大跌。被影响的具体算法仍未公布。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128587159196299420",
+    "extra_urls": [
+      "https://x.com/disclosetv/status/2128584652382466259",
+      "https://x.com/DeItaone/status/2128583996896407601",
+      "https://x.com/Polymarket/status/2128586046023803294"
+    ],
+    "metrics": {
+      "likes": 1298,
+      "reposts": 143,
+      "replies": 48,
+      "views": 139495,
+      "bookmarks": 100
+    },
+    "why": "这是过去24小时加密市场剧烈波动的核心解释，也澄清了“RSA-2048已被攻破”的误读。",
+    "verify": "对照了转述《金融时报》的Investing.com与CryptoBriefing报道：RSA-2048未被攻破、这些发现与Anthropic公开论文不是同一件事、英方称事关其他在用算法，这三点有媒体对FT的转述支撑。相关帖中@disclosetv为立场账号。被影响的具体算法仍未公开，亦未见FT原文全文逐句核对。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "币安创始人赵长鹏解释说，美国国家安全局和网络安全与基础设施安全局发布的是密码学（cryptography）警告，不是专门针对加密货币的警告；密码学支撑着互联网、银行和计算机登录，加密货币通常使用更强的加密，会受数学进展影响，但顺序上往往晚于上述系统。他同时强调，这并不降低尽快完成升级的紧迫性。",
+    "author": "@cz_binance",
+    "url": "https://x.com/cz_binance/status/2128565603883737582",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2128502220886811081"
+    ],
+    "metrics": {
+      "likes": 4540,
+      "reposts": 612,
+      "replies": 169,
+      "views": 430906,
+      "bookmarks": 345
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "加密行业在美国政府指导后公布多项后量子安排：Solana目标在2027年3月为资产安全引入抗量子备份密钥；Cloudflare把全面采用后量子加密的期限从2029年提前到2027年；赵长鹏称BNB Chain争取在4到8周内转向后量子加密。比特币安全联盟也称相关研究与工程正在加速；该联盟今年7月由贝莱德、Coinbase、Strategy等发起，并非本日新成立。欧洲银行管理局也呼吁银行开始准备后量子迁移。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128416758461534702",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2128471420460048842",
+      "https://x.com/Polymarket/status/2128580652475859240",
+      "https://x.com/Cointelegraph/status/2128451753293013467"
+    ],
+    "metrics": {
+      "likes": 1018,
+      "reposts": 177,
+      "replies": 201,
+      "views": 112101,
+      "bookmarks": 122
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Whale Alert监测到一个沉睡约17年、约50枚比特币（当时估值约259万美元）的地址被激活。在后量子恐慌背景下，有解读把它看成安全升级，但单笔激活本身不能说明原因，监测方也强调仍未见中本聪钱包动用。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2128557472541536416",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2128582302108352686"
+    ],
+    "metrics": {
+      "likes": 404,
+      "reposts": 32,
+      "replies": 37,
+      "views": 84895,
+      "bookmarks": 29
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，12月3日河南郑州钱学森实验学校破产倒闭，突然失学的学生在校门口情绪失控。后续转述称，有学生和家长聚集维权、为教师讨薪，并指校园土地已挂牌出售、高中学业可能无法保证、学生或被分流。郑州市教育局民办学校名录中有“郑州学森实验学校”。破产清算、土地出售和分流安置是否属实，未见教育部门官方通报。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128489433657930190",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1120,
+      "reposts": 74,
+      "replies": 85,
+      "views": 377389,
+      "bookmarks": 293
+    },
+    "why": "民办学校突然停办会直接打乱在校学生尤其是高三备考安排，也反映部分民办教育机构的债务和治理风险。",
+    "verify": "对照了郑州市教育局民办学校名录，其中确有“郑州学森实验学校”；现场聚集和破产、土地挂牌、分流等细节目前主要来自立场账号及同一来源的后续转述，未见教育部门或法院的官方通报，相关细节标待核实。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称深圳上调医保最低缴费基数。深圳市医疗保障局12月1日通知已确认：2027年1月1日至12月31日，职工基本医疗保险和生育保险缴费基数下限为7188元、上限为35940元，费率仍按《深圳市医疗保障办法》执行。按最低基数参保人员的月缴费变化，是对费率的推算，通知本身只公布了基数上下限。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128504538378219683",
+    "extra_urls": [
+      "https://hsa.sz.gov.cn/zwgk/zdlyxxgk/ggxyxx/content/post_13091477.html"
+    ],
+    "metrics": {
+      "likes": 261,
+      "reposts": 28,
+      "replies": 26,
+      "views": 58957,
+      "bookmarks": 55
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "特朗普于12月3日签署《两党美国可负担性与就业法案》（BAAJA，H.R. 2347）。白宫称这是一代人以来最大规模的联邦许可改革：大型项目环评周期目标从四年以上压缩到约两年，并限制相关诉讼；同时要求数据中心等算力负荷自行承担其带来的发电和输电增量成本，避免转嫁给普通用户，联邦能源监管委员会须在90天内修订输电定价规则。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128587325118746827",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2128582872818930034",
+      "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+    ],
+    "metrics": {
+      "likes": 3990,
+      "reposts": 286,
+      "replies": 106,
+      "views": 200597,
+      "bookmarks": 150
+    },
+    "why": "这是已签署生效的法律，既加速能源和基建审批，也首次在联邦层面明确数据中心自担电网增量成本。",
+    "verify": "对照了白宫12月3日事实清单和签署声明，以及法律评述对法案第2107条的解读；签署日期、法案编号和数据中心成本条款已核对。环评“压到约两年”是社交平台转述的目标口径，具体时限以法案文本为准；白宫给出的投资和工资收益估算属于官方宣传数字。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "CNBC援引知情人士称，特斯拉与SpaceX的特别委员会正加紧谈判，争取在圣诞节前就合并条款达成一致；按当时市值，SpaceX约1.9万亿美元、特斯拉约1.7万亿美元，一旦完成可能成为史上最大并购，交易预计为换股，尚未签署协议。特斯拉董事长罗宾·登霍尔姆（Robyn Denholm）在当日股东大会上表示，双方仍在处理复杂问题，尚未达成协议，也不能保证一定能达成，并拒绝在会上讨论此事。马斯克发帖称股东大会正在进行。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128577481846219103",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2128580279107522657",
+      "https://x.com/elonmusk/status/2128597342056014012",
+      "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    ],
+    "metrics": {
+      "likes": 2946,
+      "reposts": 191,
+      "replies": 100,
+      "views": 217063,
+      "bookmarks": 129
+    },
+    "why": "若成交将重新划分全球市值最高公司的格局，但目前仍是谈判，不是已宣布的交易。",
+    "verify": "对照了CNBC报道和《The Verge》对登霍尔姆发言的引述；“圣诞节前敲定条款”来自CNBC的消息源，“尚未达成协议、不能保证”来自董事会主席公开表态。换股比例、监管审批和最终是否成交均未确定。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基称，基辅及多个州每天都在遭受俄军打击，呼吁伙伴加快交付防空系统；他表示仍在等待五角大楼对反弹道拦截弹的签字，一些此前商讨的援助方案也尚未落实。这是他本人的公开呼吁，五角大楼是否卡在签字环节未见美方官方说明。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2128558371536269599",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 3814,
+      "reposts": 959,
+      "replies": 493,
+      "views": 113173,
+      "bookmarks": 53
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "特朗普称，美联储主席凯文·沃什（Kevin Warsh）当天来电，形容从未见过这样的经济，并提到就业和工厂建设；特朗普转述沃什可能会因此主张加息，他本人则要求降息。CNBC报道，市场预期美联储将在下周议息会议上加息；11月就业数据定于美国东部时间12月4日上午8:30（北京时间21:30）公布，早报发出时尚未发布。社交平台有把“就业数据会很高”写成既定预告的说法，那是对特朗普转述的简化，并不等于官方预测。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128597848690511975",
+    "extra_urls": [
+      "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    ],
+    "metrics": {
+      "likes": 727,
+      "reposts": 57,
+      "replies": 61,
+      "views": 76693,
+      "bookmarks": 36
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美国两党两院已就禁止中国车辆进入美国市场达成原则协议：禁令至少持续到2042年，商务部可以出于国家安全理由延长。参议员埃丽莎·斯洛特金（Elissa Slotkin）办公室声明以及路透社、CNBC报道均可印证。这是立法协议，众议院仍待表决，尚未成为法律。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128597054339604776",
+    "extra_urls": [
+      "https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/"
+    ],
+    "metrics": {
+      "likes": 187,
+      "reposts": 25,
+      "replies": 55,
+      "views": 54087,
+      "bookmarks": 12
+    }
+  }
+]
