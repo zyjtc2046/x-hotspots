@@ -714,5 +714,226 @@
       "价值观察"
     ],
     "verify": "已对照对人口普查局建设支出数据的多家转述（Axios、彭博等）：1052亿美元折年率和约94%的同比增幅一致。社交帖中“2014年以来第三高同比增幅”和累计增额，本轮未逐项核对历史序列，故只转述其公开说法。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "午报已报亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和Oracle发表联合声明，支持美国政府关于尽快迁移到美国国家标准与技术研究院（NIST）后量子密码标准的指导。本窗口出现新进展：Cloudflare首席执行官马修·普林斯（Matthew Prince）在X上称，公司已被通报一项重大加密相关情况，并敦促尽快转向后量子（他也称之为“后AI”）标准。CNBC引述他的原话包括：“不要忽视，也不要低估。是的，我们被通报了一些事情。是的，这很重要。不，我们现在还不能公布全部细节。”以及“我们并未注定失败；研究人员是负责任的，在任何潜在技术被公开前我们还有时间，但这已经不再是演习。”社交转述还称，在被问及RSA-2048是否已被破解时，他回答“还有比那更糟的事”；被问及影响范围时称“假定任何使用RSA或椭圆曲线密码的系统”。美国网络安全与基础设施安全局（CISA）等机构仍强调，目前评估认为尚不构成对现有加密的立即、大范围现实威胁。网络安全和量子计算相关股票在盘前一度上涨约6%至10%，Cloudflare盘前约涨10%。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128364859750560071",
+    "extra_urls": [
+      "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "https://x.com/spectatorindex/status/2128355591160725527",
+      "https://x.com/Cointelegraph/status/2128374768596348974",
+      "https://x.com/emollick/status/2128365233479573748",
+      "https://x.com/DeItaone/status/2128424774632169520"
+    ],
+    "metrics": {
+      "likes": 9359,
+      "reposts": 850,
+      "replies": 287,
+      "views": 640804,
+      "bookmarks": 1744
+    },
+    "why": "这是午报所报八家公司联合声明之后，当事公司负责人首次公开强调“已被通报、事关重大、不再是演习”，直接关系到现有互联网加密是否需要加快替换；但官方同时仍排除“已被大范围攻破”的结论。",
+    "verify": "已对照CNBC 12月3日报道及CISA/NSA既有口径：普林斯“已被通报”“很大的事”“还不能公布全部细节”“不再是演习”等表述有媒体直接引用；关于RSA-2048是否已被破解、以及RSA和椭圆曲线适用范围的跟帖多为社交转述，本条单独标明。官方评估仍是“尚不构成立即、大范围威胁”，没有公开证据表明现有加密已被实际破解。",
+    "tags": [
+      "今日优先看",
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "受美国政府与科技公司呼吁加快转向后量子加密影响，比特币在12月3日大幅下跌。CNBC援引CoinMetrics数据称，美国东部时间上午5时35分左右比特币下跌约11%，报约53034美元，盘中最低约52077美元，为2024年8月以来最低；以太坊、XRP和Solana等主要币种同步下跌。Cointelegraph称比特币跌破53000美元，过去24小时加密货币爆仓约14.5亿美元（不同数据源和时间点的数字有出入）。马斯克随后转发称“你的比特币目前是安全的（暂时）”。链上观察还称，多枚沉睡约10至17年的比特币地址在数小时内被激活，其中有地址转移了约800枚比特币。Strategy（原MicroStrategy）股票盘前一度下跌约16%。美国机构仍强调尚无立即、大范围威胁，亦无公开证据表明比特币所用加密已被破解；此轮下跌主要是担忧和杠杆清算放大的结果。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128427392901509542",
+    "extra_urls": [
+      "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "https://x.com/spectatorindex/status/2128427967735017969",
+      "https://x.com/lookonchain/status/2128388690829594964",
+      "https://x.com/Cointelegraph/status/2128391383945740672",
+      "https://x.com/DeItaone/status/2128447360959475786"
+    ],
+    "metrics": {
+      "likes": 471,
+      "reposts": 60,
+      "replies": 63,
+      "views": 41921,
+      "bookmarks": 7
+    },
+    "why": "这是午报所报政策表态之后，加密市场给出的第一轮剧烈价格反应，也说明“尚未被破解”的官方口径并不能阻止市场对椭圆曲线签名长期风险的重新定价。",
+    "verify": "跌幅和低点已对照CNBC援引的CoinMetrics数据；社交帖中的“下跌12%”是近似说法。爆仓金额以Cointelegraph当时转述的约14.5亿美元为准，其他媒体有更高统计。沉睡地址激活来自@lookonchain等链上观察，无法据此推断持有人已知加密将被破解。马斯克“暂时安全”是公开转发，不是技术鉴定。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "OpenAI Codex负责人@thsottiaux发帖称：“我的dot刚刚确认，重置已经完成。”帖文未写明重置的是Codex额度还是dots本身。结合他此前多次宣布Codex全球额度重置，市场多按额度重置理解，但原文没有点明对象和时区。",
+    "author": "@thsottiaux",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 6704,
+      "reposts": 189,
+      "replies": 1398,
+      "views": 466294,
+      "bookmarks": 121
+    },
+    "verify": "以原帖为准。只确认“重置已经完成”这一句话，没有官方产品日志或额度页面的同步说明，也未写明时区。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "@DeItaone转述CNBC报道称，英伟达A800芯片曾被用于训练一家中国卫星网络的人工智能，该网络随后与伊朗对美军基地的袭击存在关联。CNBC更为具体：私营情报公司Tesari向其提供的文件显示，长光卫星技术公司（Chang Guang Satellite Technology）的吉林一号相关系统使用A800训练用于卫星图像目标识别的模型；该卫星后来被卖给伊朗伊斯兰革命卫队，并与对沙特和约旦境内美军基地的袭击有关。美国随后制裁了长光卫星。英伟达对CNBC表示，A800已是四代以前的产品，2023年出口管制后不再销售，当时对华交付符合当时适用的出口规定。芯片购于何时、英伟达是否知晓最终用途，报道并未确定。A800在2022至2023年部分时间可对华商用销售，但若最终用户为军事实体则被禁止。这是调查报道，不是已作出的违法认定。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2128445292974309629",
+    "extra_urls": [
+      "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    ],
+    "metrics": {
+      "likes": 137,
+      "reposts": 32,
+      "replies": 50,
+      "views": 52388,
+      "bookmarks": 13
+    },
+    "verify": "已对照CNBC 12月3日独家报道和英伟达回复。社交帖与报道方向一致。购买时间和军用最终用户是否在出售时可知，仍不清楚。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "CoinDesk称，Solana开发者计划在2027年3月为资产安全引入抗量子方案，让用户预先登记受抗量子签名保护的备份密钥，验证者相关安全则目标在2027年底。Solana官网更为具体：核心开发者的目标是2027年3月31日在主网落地资产侧后量子安全；共识层的Quantumglow升级目标在2027年底。官网同时写明，按已知攻击看，Solana上的资产目前是安全的，普通用户今天不必采取行动。这是开发时间表，不是已经上线的主网功能。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2128431886640816484",
+    "extra_urls": [
+      "https://solana.com/news/solana-is-going-post-quantum",
+      "https://x.com/Cointelegraph/status/2128394636381335645"
+    ],
+    "metrics": {
+      "likes": 75,
+      "reposts": 18,
+      "replies": 24,
+      "views": 19561,
+      "bookmarks": 4
+    },
+    "verify": "已对照Solana官网文章和CoinDesk原帖。资产安全与共识安全两阶段的时间目标与官网一致。最终能否按期上线取决于后续提案和部署。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，解放军宣布在东海开展空中战备巡航，作为对日本近期挑衅的必要回应；日本防卫省称中方说法“不可接受”。国防部转载的东部战区发言人徐承华12月2日谈话称，近日组织军机在东海相关空域开展战备巡航，是对“日方近期一系列侵权挑衅活动的必要回应”，但未说明具体时间、机型和日方行为。12月3日，日本防卫省统合幕僚监部回应称，自卫队始终依据国内法和国际法开展正当、专业的活动，中方指摘“不可接受”。共同社等还报道，日方曾因侦测到相关军机而紧急升空。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128378700790177860",
+    "extra_urls": [
+      "http://www.mod.gov.cn/gfbw/wzll/dbzq/16503443.html",
+      "https://english.kyodonews.net/articles/-/93379",
+      "https://www.zaobao.com.sg/news/china/story20261203-10097514"
+    ],
+    "metrics": {
+      "likes": 214,
+      "reposts": 11,
+      "replies": 33,
+      "views": 39700,
+      "bookmarks": 23
+    },
+    "verify": "已对照中国国防部/东部战区12月2日谈话原文，以及共同社、《联合早报》对12月3日日方回应的报道。中方未公布航线和具体针对的日方行动；日方“不可接受”是官方反驳，不是对巡航本身的否认。东部战区谈话发布于12月2日，今日早报、午报未收录；本窗口的新进展主要是日方回应。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，《求是》刊出习近平一年前的讲话，要求加强互联网管控，并称“过不了互联网这一关，就过不了长期执政这一关”。央视网等报道，2026年12月1日出版的第23期《求是》发表题为《使互联网成为思想引领、道德培育、文化传承的重要阵地》的文章，内容为他2025年11月28日在二十届中央政治局第二十三次集体学习时的讲话。文章谈网络生态治理、管网治网责任、依法治理网络乱象，以及规范人工智能、大数据等新技术新应用。这是已发表的讲话全文，不是当天新作出的决定。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128418966011871600",
+    "extra_urls": [
+      "https://news.cctv.cn/2026/12/01/ARTIhJx3CeJDqANHHHMoZYdc261201.shtml",
+      "https://www.zaobao.com.sg/news/china/story20261130-10081345"
+    ],
+    "metrics": {
+      "likes": 113,
+      "reposts": 9,
+      "replies": 24,
+      "views": 24338,
+      "bookmarks": 23
+    },
+    "verify": "已对照央视网12月1日报道和《联合早报》等转述。标题、刊期和集体学习时间一致。该文于12月1日见刊，早于本窗口，但今日早报、午报未收录，故补入。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "@spectatorindex称，印度尼西亚总统表示该国发现价值超过2000亿美元的稀土矿藏。印尼国家秘书处消息更为具体：总统普拉博沃·苏比延托（Prabowo Subianto）12月3日在巴厘岛新亚洲论坛上说，过去一个月里，印尼发现新的稀土储量，已探明储量价值超过2000亿美元。他同时提到金、铜、锑和天然气等其他新发现。讲话未说明矿藏位置，也未解释估值方法。这是总统对外宣示，不是已公布的储量评估报告。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128423377228685587",
+    "extra_urls": [
+      "https://www.setneg.go.id/baca/index/di_naf_2026_presiden_prabowo_paparkan_prospek_ekonomi_indonesia",
+      "https://www.miningweekly.com/article/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03"
+    ],
+    "metrics": {
+      "likes": 1864,
+      "reposts": 252,
+      "replies": 189,
+      "views": 227662,
+      "bookmarks": 135
+    },
+    "verify": "已对照印尼国家秘书处新闻稿和Mining Weekly等报道。2000亿美元是总统口头给出的“探明储量价值”，缺位置和估值口径，不能当作已审计的资源量。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "@spectatorindex称，以色列媒体报道，纳夫塔利·贝内特（Naftali Bennett）领导的议会团体中有六名成员与他决裂，并同意与加迪·艾森科特（Gadi Eisenkot）进行新的联合组阁谈判，组建新政府的可能性上升。《以色列时报》等报道更为具体：在贝内特拒绝支持依赖阿拉伯政党联合名单（Joint List）的少数派政府后，他所在B’Yachad党团的其余六名议员发表声明，将独立与亚沙尔党（Yashar）谈判，目标是组成由艾森科特领导的政府。目前只是党内分裂和继续谈判，政府尚未组成；艾森科特的组阁授权大约在12月6日到期。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128392257502060715",
+    "extra_urls": [
+      "https://www.timesofisrael.com/liveblog_entry/bennett-faction-mks-announce-independent-coalition-talks-with-eisenkot-breaking-away-from-leader/",
+      "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
+    ],
+    "metrics": {
+      "likes": 1564,
+      "reposts": 234,
+      "replies": 29,
+      "views": 176348,
+      "bookmarks": 96
+    },
+    "verify": "已对照《以色列时报》直播和半岛电视台报道。六名议员独立展开组阁谈判这一事实一致。社交帖写成“组阁可能性上升”是对谈判前景的判断，不是已经组阁成功。"
+  },
+  {
+    "date": "2026-12-03",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "@Polymarket称，英国政府将禁止医院、学校、发电厂和其他关键基础设施运营方向黑客支付赎金。英国政府新闻稿和BBC等报道更为具体：安全大臣丹·贾维斯（Dan Jarvis）将于本月晚些时候公布《国家网络行动计划》（National Cyber Action Plan），拟禁止医院、学校、地方议会和关键基础设施提供商支付勒索软件赎金，并对中大型私营企业规定在72小时内强制报告攻击。这是即将公布的政策计划，不是已经生效的法律。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128371402310910018",
+    "extra_urls": [
+      "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+      "https://www.bbc.com/news/articles/c804wv23dk5yo"
+    ],
+    "metrics": {
+      "likes": 422,
+      "reposts": 65,
+      "replies": 39,
+      "views": 39502,
+      "bookmarks": 39
+    },
+    "verify": "已对照英国政府官网新闻稿和BBC报道。社交帖方向正确，但写成“将禁止”容易理解成已经立法；目前仍是计划，细节以正式文本为准。"
   }
 ]
