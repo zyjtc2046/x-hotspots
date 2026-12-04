@@ -314,5 +314,201 @@
       "views": 54087,
       "bookmarks": 12
     }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "CNN援引多名消息源称，英伟达首席执行官黄仁勋2019年获美国能源部通过洛斯阿拉莫斯国家实验室发放的Q级许可，可在“需要知道”的前提下接触美国核计划高度机密信息；今年3月他被任命为特朗普科技顾问委员会成员时，该许可仍有效。一名消息源和另一名知情人士称，许可现已失效，其中一人称是近期被撤销，原因不明。黄仁勋12月3日在参议院听证会上称，自己“过去”拿过许可以便进入部分国家实验室，但“不确定”现在是否仍有效。CNN已向能源部和黄仁勋的律师求证。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128652654691979417",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2128669640532381707",
+      "https://x.com/disclosetv/status/2128655408428351808",
+      "https://kvia.com/politics/cnn-us-politics/2026/12/03/exclusive-huang-held-a-high-level-security-clearance-between-2019-and-earlier-this-year-sources-say/"
+    ],
+    "metrics": {
+      "likes": 2253,
+      "reposts": 213,
+      "replies": 120,
+      "views": 285925,
+      "bookmarks": 235
+    },
+    "why": "这是黄仁勋国会听证同一新闻周期里最重要的新事实：他曾长期持有可接触核机密的Q级许可，且到今年3月仍有效，目前状态则只得到“已失效、或已被撤销”的消息源说法。",
+    "verify": "已对照CNN独家报道的转载（KVIA等）：2019年获Q级许可、3月任职时仍有效、许可只按“需要知道”使用，这几点有多名消息源支撑。许可“现已失效”和“近期被撤销”来自其中的消息源，能源部和黄仁勋方面尚未见到公开回应，撤销原因也不清楚。相关转述帖中@disclosetv为立场账号。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "纳斯达克12月3日宣布，Anthropic（代码ANT）将按新上市公司快速纳入规则，于12月21日开盘前加入纳斯达克100指数，并与12月年度调整一并实施；完整的调入调出名单将在12月11日收盘后公布。CNBC报道，该股周四收涨约8%至121.04美元，高于上月上市首日开盘价111.50美元，并称其与SpaceX同属市值以万亿美元计的公司。有市场报道称市值已超过1.6万亿美元；摩根大通估计纳入指数可能带来超过120亿美元的被动买盘，这是投行估算，不是纳斯达克官方数字。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128660880120303865",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2128664325778747465",
+      "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+    ],
+    "metrics": {
+      "likes": 1642,
+      "reposts": 148,
+      "replies": 107,
+      "views": 174138,
+      "bookmarks": 99
+    },
+    "why": "上市约两周就进入被超过8000亿美元资金跟踪的核心指数，会直接带来被动买入，也说明这家公司在美股里的权重已经接近第一梯队。",
+    "verify": "已对照纳斯达克12月3日官方新闻稿和CNBC报道：纳入日期、快速纳入规则、与年度调整一并实施、12月11日公布其余调整，均可核对。收盘价121.04美元、涨约8%来自CNBC。市值“超过1.6万亿美元”和摩根大通对被动买盘的估算来自市场报道，不是交易所公告。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "DoorDash公布，11月发现未经授权者使用自动化人工智能工具获取用户信息，公司已切断访问并修补相关系统。官方说明称，绝大多数受影响的是联系方式，包括姓名、电子邮件、电话，以及送货地址或交付地点；密码、支付卡和完整银行账户信息未被访问。部分配送员（Dasher）还可能被访问配送单数、首次配送日期和部分推荐奖金信息。媒体报道称，对方探测系统的时间大约在10月22日至11月25日。公司已通知受影响用户、联系执法部门，并聘请独立网络安全公司协助处置。受影响人数和攻击者身份尚未公布。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128623815705907664",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2128623485224415527",
+      "https://x.com/Reuters/status/2128688290429587458",
+      "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    ],
+    "metrics": {
+      "likes": 5756,
+      "reposts": 686,
+      "replies": 334,
+      "views": 767163,
+      "bookmarks": 756
+    },
+    "verify": "已对照DoorDash官网事故说明、路透社报道和BleepingComputer对通知函的转述。联系方式被访问、支付和密码未在此事件中被获取，这几点有公司官方口径。受影响人数、具体漏洞和攻击者身份仍未披露。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Semafor等报道，白宫“超级智能协议”（Accord on Super Intelligence）工作组与签署方会面，为落实协议设定了首批时间表：六家签署方SpaceX、谷歌、Meta、英伟达、OpenAI和Anthropic同意在2026年12月31日前成立内部安全团队并聘请外部审计，并在2027年1月31日前设立独立委员会、制定内部控制最低标准。路透社亦报道，白宫发表声明确认此次会面，并讨论落实安排和部分管控时间点。原协议没有明确截止日期，也未见违约后果。社交平台有把SpaceX写成“SpaceXSI”的说法，与公开报道中的签署方名称不符。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128695286658670702",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2128694554719072275",
+      "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
+    ],
+    "metrics": {
+      "likes": 308,
+      "reposts": 30,
+      "replies": 36,
+      "views": 28922,
+      "bookmarks": 36
+    },
+    "verify": "已对照Semafor报道和路透社对白宫声明的转述：六家签署方、12月31日与1月31日两档时间点，以及工作组重申近期发现不构成对密码学的立即、大范围威胁，均有报道支撑。这是自愿落实安排，不是新的立法或强制处罚；“关键领域”的具体定义仍不清楚。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "人工智能编程公司Cognition宣布完成逾30亿美元融资，投后估值780亿美元，由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir领投。公司称，自9月上一轮融资以来，年化经常性收入已从近9亿美元增至逾14亿美元。路透社和TechCrunch均有报道。客户使用效果和投资回报等数字来自公司自述。",
+    "author": "@TechCrunch",
+    "url": "https://x.com/TechCrunch/status/2128606478713938179",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2128651813167513910",
+      "https://cognition.com/blog/cognition-at-78b",
+      "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    ],
+    "metrics": {
+      "likes": 44,
+      "reposts": 2,
+      "replies": 0,
+      "views": 19331,
+      "bookmarks": 0
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "早报已报美国政府要求加快转向后量子加密、且RSA-2048并未被攻破。本窗口出现行业跟进：包括彼得·维尔（Pieter Wuille）在内的九名比特币开发者12月3日发表联合声明，把后量子签名列为当前优先事项，计划在2027年1月底前公布草案，内容涉及后量子签名方案、与比特币脚本的整合，以及至少一种新的输出类型；他们表示目前不知存在具体攻击，方案仍需公开评审和用户接受。与此同时，Ripple首席执行官布拉德·加林豪斯（Brad Garlinghouse）称，将XRP抗量子目标从2028年提前到2027年，并称为优先事项。这是路线调整，主网迁移仍需修正案和验证者共识。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128614040217768334",
+    "extra_urls": [
+      "https://x.com/_FORAB/status/2128665047396393248",
+      "https://x.com/Polymarket/status/2128653388032160070",
+      "https://x.com/Cointelegraph/status/2128648076315271264"
+    ],
+    "metrics": {
+      "likes": 353,
+      "reposts": 41,
+      "replies": 34,
+      "views": 39749,
+      "bookmarks": 13
+    },
+    "verify": "比特币开发者联合声明有比特币媒体对Delving Bitcoin帖文的转述，九人、2027年1月底草案、目前不知具体攻击这几点一致。Ripple时间表前移有首席执行官公开表态和行业报道支撑，不等于主网已经完成迁移。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号称，两名军委副主席先后落马后，中央军委发文要求“恢复”优良传统，并把“铸忠诚”列在首位。新华社12月1日稿已确认：经中央军委批准，中央军委办公厅近日印发《关于恢复和弘扬人民军队优良传统的意见》，要求充分认清恢复和弘扬优良传统的紧迫性，把这项工作贯通融入政治建军和政治整训，聚焦铸忠诚、强组织、务打赢、正导向、葆本色、严法纪六个方面，并以崭新政治面貌迎接建军一百周年。这是12月1日已公布的文件，不是本日新印发。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128660558173933903",
+    "extra_urls": [
+      "https://www.news.cn/politics/20261201/a6d8539321924bb7958c9703a406cd30/c.html"
+    ],
+    "metrics": {
+      "likes": 83,
+      "reposts": 1,
+      "replies": 25,
+      "views": 33353,
+      "bookmarks": 12
+    },
+    "verify": "文件名称、印发机关、六个重点和纳入政治整训等表述，已对照新华社12月1日通稿。账号把文件与近期军委高层调整相联系，属于背景评论，不是文件正文。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美联社、BBC等报道，被许多国家视为2024年委内瑞拉总统选举胜选者的退役外交官埃德蒙多·冈萨雷斯（Edmundo González Urrutia）于12月3日结束两年多流亡，从西班牙回到委内瑞拉，在加拉加斯附近的迈克蒂亚机场降落。他表示，回国是为了帮助恢复民主制度。马杜罗政府此前未承认其胜选，后续政治安排仍待观察。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2128680779991458255",
+    "extra_urls": [
+      "https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6"
+    ],
+    "metrics": {
+      "likes": 273,
+      "reposts": 110,
+      "replies": 15,
+      "views": 60571,
+      "bookmarks": 11
+    },
+    "verify": "已对照美联社和BBC报道：12月3日返国、抵迈克蒂亚机场、结束在西班牙的流亡，这些事实有多家通讯社目击或官方行程报道。2024年选举结果的法律地位仍存在争议，这里采用美联社“被广泛视为胜选者”的表述，不把它写成已无争议的法律结论。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "加拿大总理马克·卡尼（Mark Carney）12月3日首次公开承认，加拿大无法达到2030年较2005年减排40%至45%的目标，按现有路径预计约减排25%。政府同时发布“净零行动议程”（Net-Zero Action Agenda），改以年度指标跟踪电网新增装机、家庭能源成本、热泵和电动车普及等，并称2030年目标仍然保留。社交平台把这说成“放弃2030年气候目标”并不准确。同一天，卡尼推动的重大项目审批加速法案已在下院通过，未获反对党支持，距成为法律还有后续步骤。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128629568143806747",
+    "extra_urls": [
+      "https://x.com/business/status/2128646748113424895",
+      "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239"
+    ],
+    "metrics": {
+      "likes": 2485,
+      "reposts": 181,
+      "replies": 130,
+      "views": 109034,
+      "bookmarks": 127
+    },
+    "verify": "已对照CBC和美联社报道：卡尼承认将达不到40%至45%的2030年目标、预计约减排25%，以及同日发布新议程，这些有总理办公室视频和政府文件支撑。目标在法律上仍在，并没有被宣布废止。重大项目法案下院通过见彭博社报道，参议院审议和王室批准仍未完成。"
   }
 ]
