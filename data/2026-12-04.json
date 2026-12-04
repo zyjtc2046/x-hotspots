@@ -510,5 +510,231 @@
       "bookmarks": 127
     },
     "verify": "已对照CBC和美联社报道：卡尼承认将达不到40%至45%的2030年目标、预计约减排25%，以及同日发布新议程，这些有总理办公室视频和政府文件支撑。目标在法律上仍在，并没有被宣布废止。重大项目法案下院通过见彭博社报道，参议院审议和王室批准仍未完成。"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "俄罗斯紧急情况部证实，12月3日晚俄联邦核中心（RFNC-VNIIEF，位于封闭城市萨罗夫）发生事故，造成5名员工死亡。该中心随后说明，事故发生在一处非核、生产常规弹药的工业场地，原因是推进剂或火药装药自发起爆并引发火灾，火势已被迅速扑灭；对含裂变材料的设施、周边人员和环境不构成威胁。萨罗夫方面还表示，此事与当日该州发生的无人机袭击无关。最终技术调查结论仍待官方完整报告。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2128775080650125602",
+    "extra_urls": [
+      "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+      "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html"
+    ],
+    "metrics": {
+      "likes": 2607,
+      "reposts": 474,
+      "replies": 62,
+      "views": 304727,
+      "bookmarks": 183
+    },
+    "why": "这里是俄罗斯主要的核武器研究中心，事故造成人员死亡后容易被解读成核安全事件，需要把已核实的官方口径说清楚。",
+    "verify": "对照了美联社、路透社和自由欧洲电台等报道。俄罗斯紧急情况部证实5名员工死亡；俄联邦核中心称事故发生在萨罗夫一处非核、生产常规弹药的场地，由推进剂或火药装药自发起爆引发火灾，火势已扑灭，对含裂变材料设施和环境不构成威胁。当地表示此事与当日该州无人机袭击无关。爆炸原因的最终调查结论仍待官方完整报告。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "比特币盘中跌至约50,050美元，为2024年8月以来最低，距离历史高点回撤约60%；同一转述称微策略（MSTR）两日跌幅接近20%。行业统计还显示，12月3日美国现货比特币ETF净流出约7.16亿美元、以太坊ETF净流出约1.55亿美元。本周后量子加密担忧仍在发酵，马斯克则称人工智能带来的密码学风险“对银行账户和加密货币没有即时危险”。上述价格为当时转述的盘中低点，盘面仍在波动。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128791297641312704",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2128785441755381839",
+      "https://x.com/Cointelegraph/status/2128742498080031116",
+      "https://x.com/KobeissiLetter/status/2128802730378449027"
+    ],
+    "metrics": {
+      "likes": 1534,
+      "reposts": 166,
+      "replies": 125,
+      "views": 135351,
+      "bookmarks": 82
+    },
+    "why": "这是这段时间加密市场最直接的价格信号，也叠加了本周后量子担忧和人工智能板块的风险偏好变化。",
+    "verify": "对照了@KobeissiLetter和@spectatorindex的行情转述，两者给出的盘中低点分别约为50,050美元和50,074美元，并都指这是2024年8月以来新低；微策略两日跌幅接近20%来自同一条行情帖，未见交易所对每一笔逐笔低点的官方复核。现货ETF资金流向来自@Cointelegraph对12月3日数据的转述。马斯克“没有即时危险”的表态有@KobeissiLetter和@Cointelegraph转述。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "《华尔街日报》援引知情人士称，OpenAI在11月底的年化经常性收入约为500亿美元，与9月底大致持平，比公司内部的第四季度目标低了近20%；报道将其主要归因于最新模型GPT-6.2发布后，订阅和用量增长放缓。该口径是把当前订阅收入加上按近期使用量推算的一年支出。CNBC称，消息传出后纳斯达克期货下跌约2.6%，部分云计算和芯片股盘前显著走低；彭博社还报道，软银集团股价回吐盘中最多约15%的涨幅。OpenAI尚未就此公开回应。这是对内部目标的媒体转述，不是正式财报。",
+    "author": "@business",
+    "url": "https://x.com/business/status/2128739864195600474",
+    "extra_urls": [
+      "https://x.com/business/status/2128738641740542208",
+      "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    ],
+    "metrics": {
+      "likes": 32,
+      "reposts": 7,
+      "replies": 13,
+      "views": 26815,
+      "bookmarks": 7
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "瑞典国家电网公司Svenska kraftnät宣布，暂停对单个用电户容量达到或超过50兆瓦的新接入预审和接入决定，以及已报价协议的重大变更，暂停期至2027年6月30日，主要背景是大型数据中心用电需求快速上升。已签署合同、已预留容量和现有排队位置不受影响；若申请方能在相应区域匹配新增发电，仍有可能获准接入。这不是全面停止所有电网接入。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128769777569026233",
+    "extra_urls": [
+      "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen"
+    ],
+    "metrics": {
+      "likes": 189,
+      "reposts": 32,
+      "replies": 29,
+      "views": 21457,
+      "bookmarks": 13
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "午报已报比特币开发者把后量子签名列为优先事项。本窗口出现以太坊跟进：行业转述称，第二套后量子开发测试网（pq-devnet-2）计划于12月8日启动，拟配置65,536个验证者和182个节点，并从头启用后量子机制；相较第一套约1万个验证者、20个节点的规模明显扩大。吴说区块链还提到将按ERC-8517从助记词派生后量子密钥，并采用ERC-8519密钥库格式。这是测试网安排，不是主网升级完成。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128788985665175749",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2128732484418576387"
+    ],
+    "metrics": {
+      "likes": 925,
+      "reposts": 140,
+      "replies": 50,
+      "views": 55132,
+      "bookmarks": 34
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "早报已报一笔沉睡约17年、约50枚比特币的地址被激活。本窗口链上监测显示规模明显扩大：@lookonchain称，过去约26小时有61个矿工钱包、合计约3,050枚比特币（当时估值约1.582亿美元）在沉睡16至17年后被唤醒；@whale_alert当天也连续监测到多笔约50枚比特币的同类激活。监测方强调仍未见中本聪钱包动用。单笔或批量激活本身不能说明原因，也不能证明密钥已被破解。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2128739156381913258",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2128780773314470169",
+      "https://x.com/Cointelegraph/status/2128794024035209520"
+    ],
+    "metrics": {
+      "likes": 336,
+      "reposts": 27,
+      "replies": 51,
+      "views": 52734,
+      "bookmarks": 21
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Chrome安全团队宣布，自2027年3月15日起，将停止默认信任使用ECDSA P-256（secp256r1）密钥的证书颁发机构：若网站证书链上存在这类CA密钥，用户会看到整页警告，需改用未使用P-256密钥的证书，并建议优先选择符合CNSA 1.0的方案。官方说明针对的是证书链中的CA密钥，网站自身使用P-256并不自动触发该规则；Chrome同时鼓励网站把服务器密钥迁离P-256，并启用混合ML-KEM密钥协商。这是浏览器策略预告，不是今天立即失效。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2128768883632857255",
+    "extra_urls": [
+      "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    ],
+    "metrics": {
+      "likes": 189,
+      "reposts": 33,
+      "replies": 40,
+      "views": 35756,
+      "bookmarks": 12
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号称，12月3日北京广播电视台官方账号“北京时间”发微博，指《侠盗猎车手VI》（GTA 6）一处汽修店场景出现青天白日旗，指责游戏“公然挑衅一个中国原则”，并称即使未在中国大陆发售也不能例外；该微博后被多次编辑，评论区随后被清空。彭博社稍后证实，游戏中出现台湾旗帜的画面引发部分玩家和中国官方媒体反弹，并要求开发商“纠正错误”。环球时报等亦有类似批评。开发商是否回应、微博原文是否仍可完整查看，仍以官方账号和报道为准。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128761224347459812",
+    "extra_urls": [
+      "https://x.com/business/status/2128752444611981644"
+    ],
+    "metrics": {
+      "likes": 955,
+      "reposts": 54,
+      "replies": 136,
+      "views": 149884,
+      "bookmarks": 130
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "埃塞俄比亚议会周四通过宪法修正案，将把现任总理阿比·艾哈迈德（Abiy Ahmed）转为拥有行政权的总统：他计划于2027年4月9日宣誓就职，任期六年，并可再任一次，因此若连任可能执政至2039年。路透社、美联社报道，修正案还涉及部分放开土地所有权和增加官方工作语言等；提格雷州未参与审议。社交平台把这简单写成“可留任至2039年”，忽略了他将改任总统、且第二个六年并非自动获得。这是已通过的修宪，后续就职仪式仍待明年4月举行。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128740333349482775",
+    "extra_urls": [
+      "https://apnews.com/article/ethiopia-constitution-abiy-ahmed-prime-minister-president-430d99d185189bd593d13a4e4a0fae25"
+    ],
+    "metrics": {
+      "likes": 532,
+      "reposts": 73,
+      "replies": 85,
+      "views": 48468,
+      "bookmarks": 64
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "乌克兰空降突击军周五通报，为期约10个月的亚历山大里夫卡方向作战（称“鲸鱼行动”）第二阶段结束，称在第聂伯罗彼得罗夫斯克、顿涅茨克和扎波罗热三州交界收复37个居民点、恢复控制超过800平方公里；指挥官阿波斯托尔给出的面积为875平方公里，另称清理约300平方公里，俄军损失超过1.6万人。泽连斯基12月2日已公布相近数字，当时口径是约875平方公里、近1.2万人被击毙、约5,000人受伤。独立地图项目DeepState对照后认为实际线位变化明显更小。上述数字均为乌方战报，尚未被独立核实。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2128792659300958591",
+    "extra_urls": [
+      "https://x.com/ZelenskyyUa/status/2128812478125551964",
+      "https://en.interfax.com.ua/news/general/1247097.html"
+    ],
+    "metrics": {
+      "likes": 740,
+      "reposts": 91,
+      "replies": 15,
+      "views": 23068,
+      "bookmarks": 17
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "SpaceX旗下星链（Starlink）发表说明称，已满足印度政府针对卫星通信提出的安全条件，包括在境内落地网关、用户数据留在印度，以及向安全部门演示合法监听和地理围栏等能力。公司同时表示，仍在等待最终批准和频谱分配，商用开通时间和资费要等批文齐备后再公布。BBC等把这写成“已通过安全要求、准备在印度启动”，比公司声明更进一步。印度电信部门是否已经完成最终放行，未见官方确认。",
+    "author": "@BBCWorld",
+    "url": "https://x.com/BBCWorld/status/2128741663015145709",
+    "extra_urls": [
+      "https://www.hindustantimes.com/india-news/starlink-pushes-back-on-india-myths-says-it-met-all-security-conditions-101796382658374.html"
+    ],
+    "metrics": {
+      "likes": 289,
+      "reposts": 51,
+      "replies": 25,
+      "views": 71632,
+      "bookmarks": 22
+    }
   }
 ]
