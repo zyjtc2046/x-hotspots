@@ -638,5 +638,233 @@
       "bookmarks": 29
     },
     "verify": "营地遇袭并发生劫持，已对照Barrick公司声明和路透社、彭博社报道。外籍人质、至少两名澳大利亚人等细节来自后续媒体报道，救援进展和完整名单仍待官方更新。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "巴基斯坦俾路支省恰盖地区的Reko Diq铜金矿营地遇袭后，当地给出了更具体的伤亡和救援数字。俾路支省首席部长Sarfraz Bugti通报，袭击及随后交火中有4名平民和1名安全人员死亡，另有约14人受伤，3名袭击者被击毙；安全部队已救出950人（含外籍人员），并清理了营地大部分区域。仍有约20多人被扣为人质，其中包含外籍人员。澳大利亚政府确认至少两名澳大利亚人在内，南非驻伊斯兰堡高级委员会也对BBC表示，相信至少两名南非人被扣押。巴方最初有官员提到俾路支解放军（BLA），随后俾路支解放阵线（BLF）声称负责。救援行动仍在进行。这是午报所报营地遇袭之后的实质进展。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2129120220828537084",
+    "extra_urls": [
+      "https://x.com/BBCWorld/status/2129112590416576721",
+      "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b",
+      "https://www.bbc.com/news/articles/cm782xw1dw56o",
+      "https://www.dawn.com/news/2049174"
+    ],
+    "metrics": {
+      "likes": 341,
+      "reposts": 112,
+      "replies": 29,
+      "views": 54875,
+      "bookmarks": 24
+    },
+    "why": "遇袭后首次给出较完整的伤亡、救援和仍被扣押人数，并出现至少两名澳大利亚人和两名南非人被扣的官方或外交口径。",
+    "verify": "对照了美联社、BBC和《黎明报》对俾路支省首席部长通报的报道。5人死亡（4名平民、1名安全人员）、约14人受伤、950人获救、约20多名人质仍被扣押、3名袭击者被击毙，以及至少两名澳大利亚人质，均可核对。南非人质人数来自南非外交机构对BBC的表态。BLF声称负责来自BBC等后续报道。完整人质名单和救援最终结果仍待官方更新。巴基斯坦官方将袭击归咎于“Fitna-al-Hindustan”，这是巴方表述，不是已获独立证实的结论。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "伊朗军方改口，不再称击落了美军F-16。半官方的Mehr通讯社撤回先前“伊朗防空系统击落该机”的报道，称信息不准确。伊朗军事总部发言人随后说，根据伊方防空系统掌握的信息，这架F-16是被另一架美军F-16误射击落，并把原因归为美军中央司令部的操作失误和目标误认。美国中央司令部当时没有立即回应置评请求。美方此前的公开口径仍是：飞行员已获救、状况良好，原因仍在调查；《华盛顿邮报》、CBS和CNN援引美国官员称，五角大楼倾向于将其视为伊朗防空导弹击落。双方说法并不一致。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129143799179882545",
+    "extra_urls": [
+      "https://x.com/zaobaosg/status/2129129152183689500",
+      "https://www.dawn.com/news/2049211/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-news-retracts-claim-iran-downed-jet"
+    ],
+    "metrics": {
+      "likes": 98,
+      "reposts": 31,
+      "replies": 10,
+      "views": 103569,
+      "bookmarks": 14
+    },
+    "why": "这直接修正了午报时段流传的“伊朗击落F-16”说法，也和美国官员此前“倾向视为伊朗导弹击落”的评估形成对照，是过去半天最关键的战况口径变化。",
+    "verify": "对照了路透社报道：Mehr撤回先前报道，伊朗军事总部发言人把事故归因于另一架美军F-16误射。美国中央司令部未立即回应。五角大楼“倾向视为伊朗防空导弹击落”仍来自午报已核对的《华盛顿邮报》、CBS和CNN转述，特朗普此前也表示原因尚未确定。目前没有公开的美方最终调查结论。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基称，俄罗斯昨夜对乌克兰多地发动大规模袭击，动用123架攻击无人机、25枚巡航导弹以及弹道导弹。乌方称已击落全部巡航导弹和大部分无人机，但弹道导弹仍难以拦截，基辅和卡尼夫遭到打击，袭击造成4人死亡。他呼吁伙伴继续提供爱国者系统拦截弹。这是总统本人的战报，具体拦截和伤亡数字仍应以乌方后续通报为准。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2129143881702765022",
+    "extra_urls": [
+      "https://www.investing.com/news/world-news/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says-5068777"
+    ],
+    "metrics": {
+      "likes": 2656,
+      "reposts": 761,
+      "replies": 256,
+      "views": 102654,
+      "bookmarks": 42
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "特朗普宣布，任命现任美国驻联合国大使迈克尔·沃尔兹（Michael Waltz）为下一任白宫新闻秘书，自2027年1月1日起任职。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2129076500125090087",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2129107575996399826",
+      "https://x.com/VOAChinese/status/2129094327594815583"
+    ],
+    "metrics": {
+      "likes": 707,
+      "reposts": 65,
+      "replies": 51,
+      "views": 150455,
+      "bookmarks": 24
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "英伟达周五监管文件中的后续细节继续发酵：公司称正重新评估部分运往台湾的受控产品出货，是否符合美国法律。路透社报道，首席执行官黄仁勋定于12月10日出席美国众议院情报委员会听证会。众议院日程显示，这场名为“外国对美国先进科技公司的反间谍威胁”的听证会为闭门举行，黄仁勋是公布的证人，时间曾被调整至12月10日下午2点。这是午报所报10-Q推迟、董事会调查和内部控制重大缺陷之后的新进展，不是新的立案结论。",
+    "author": "@business",
+    "url": "https://x.com/business/status/2129118612732404209",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2129106028457246791",
+      "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+      "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/"
+    ],
+    "metrics": {
+      "likes": 67,
+      "reposts": 14,
+      "replies": 10,
+      "views": 31415,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "英国军情六处（MI6）长官Blaise Metreweli 12月5日在卡塔尔多哈论坛发表讲话。她警告，俄罗斯可能加大“认知战”投入，并借助人工智能放大个性化虚假信息；她同时呼吁西方与中国建立人工智能危机热线和事件通报机制，并坚持由人类而不是算法保持控制。这是情报负责人的政策呼吁，不是已经达成的双边安排。",
+    "author": "@FT",
+    "url": "https://x.com/FT/status/2129155611262660804",
+    "extra_urls": [
+      "https://x.com/business/status/2129139998154793352",
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    ],
+    "metrics": {
+      "likes": 49,
+      "reposts": 25,
+      "replies": 17,
+      "views": 17010,
+      "bookmarks": 9
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "Anthropic工程师Felix Rieseberg（负责Claude桌面版等产品的工程团队，专业背景为德国文学）撰文《垃圾内容制造机也可以是绝佳的文字编辑》，中文区@dotey做了详细整理。文章主张不要把大模型当作者，而应自己写初稿、让人工智能当编辑和思考陪练，并给出理清思路、设计结构和以读者视角追问的提示词。这是方法论分享，不是模型评测或官方发布。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2129078824780378514",
+    "extra_urls": [
+      "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+    ],
+    "metrics": {
+      "likes": 359,
+      "reposts": 43,
+      "replies": 77,
+      "views": 31275,
+      "bookmarks": 560
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "市场上出现“中本聪钱包转移50枚比特币”、以及“Arkham标注系统被入侵并被加上假中本聪标签”的说法。链上数据显示，相关地址在沉睡约17年后转出50枚比特币，但并没有证据证明它属于中本聪。Arkham随后声明：该地址具有类似Patoshi的早期矿工特征，但自12月3日以来另有约130笔2009年至2010年的50枚比特币区块奖励被转移，其中124笔交易行为相同，因此更可能属于同一早期矿工，而不是中本聪；并明确否认标注系统被入侵或篡改，称相关说法是虚假信息，提醒只相信其官方账号和网站。比特币浏览器开发者mononaut也指出，被误标的转出来自区块30178的区块奖励，与近几日另一名早期矿工的迁移模式相符。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2129170063932666051",
+    "extra_urls": [
+      "https://x.com/lookonchain/status/2129170964240064563",
+      "https://x.com/WuBlockchain/status/2129175574237298861"
+    ],
+    "metrics": {
+      "likes": 499,
+      "reposts": 78,
+      "replies": 67,
+      "views": 32610,
+      "bookmarks": 14
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "有行情统计称，加密货币市场过去两日蒸发超过4000亿美元；比特币从2026年10月20日的约8.2万美元跌至约4.43万美元，盘中一度更低。市场账号根据持仓估算，Strategy持有的约85.25万枚比特币浮亏约268亿美元，BitMine持有的约609万枚以太坊浮亏约118亿美元。这些是按市价估算的未实现亏损，不是公司已经卖出或正式计提的公告。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2129131757337493631",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2129094866647056722",
+      "https://x.com/Cointelegraph/status/2129116153175785968"
+    ],
+    "metrics": {
+      "likes": 1371,
+      "reposts": 214,
+      "replies": 65,
+      "views": 102111,
+      "bookmarks": 60
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "币安宣布启动抗量子行动：公司称目前量子计算机还无法破解比特币，不必因恐慌而转移资产；同时计划把冷钱包资产分批转到从未在链上暴露过公钥的新地址，并在完成后更新储备金证明。币安还表示，将拿出至少1000万美元，资助公链开发者和密码学研究，支持抗量子迁移工具和试点。这是交易所层面的准备，不是比特币协议已经完成升级。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129148817958150542",
+    "extra_urls": [
+      "https://x.com/_FORAB/status/2129163727945838919",
+      "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"
+    ],
+    "metrics": {
+      "likes": 21,
+      "reposts": 4,
+      "replies": 8,
+      "views": 31268,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "立场账号转发三联生活实验室12月3日的调查视频：一名211高校翻译专业本科生称，临近毕业时被告知专业被砍，老师给出的理由是“AI时代来了，没有必要再为翻译单独开设专业”。被采访学生表达了对前途的担忧。这是媒体个案采访，不是教育部的全国性政策通报，具体院校和调整范围仍待官方确认。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129158841266995296",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 180,
+      "reposts": 12,
+      "replies": 21,
+      "views": 28628,
+      "bookmarks": 53
+    },
+    "tags": [
+      "立场账号",
+      "价值观察",
+      "待核实"
+    ]
   }
 ]
