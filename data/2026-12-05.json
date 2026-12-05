@@ -367,5 +367,276 @@
       "views": 66820,
       "bookmarks": 21
     }
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "比特币在美东时间12月4日傍晚急速下跌，有行情统计称一度跌破4.2万美元，当日跌幅接近20%。市场账号称，约在5:35至6:10 PM ET（北京时间6:35至7:10）从约4.8万美元跌至约4.2万美元，约35分钟内加密货币总市值蒸发约2200亿美元；同时出现纪录级连环清算，有分析称短时约10亿至20亿美元杠杆仓位被平仓。Cointelegraph转述称，过去24小时约36.5亿美元仓位被清算，其中多头约31亿美元。加密货币恐惧与贪婪指数有统计称跌至2（极度恐惧）。跌势过程中，Martin Shkreli传播OpenAI已证明P=BQP、并已向美国情报部门披露的说法，OpenAI科学家Dan Roberts公开回应“可以确认我们没有这一结果”。这是早报所报跌至4.8万美元之后的进一步急跌，不是单独的新危机源。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2128990749308162437",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2128991500428284022",
+      "https://x.com/spectatorindex/status/2128990800055062621",
+      "https://x.com/KobeissiLetter/status/2129002357438710157",
+      "https://x.com/Cointelegraph/status/2129005444106502577",
+      "https://x.com/KobeissiLetter/status/2129019335100477683",
+      "https://x.com/_FORAB/status/2129005545340411970",
+      "https://x.com/WuBlockchain/status/2129011667082330165"
+    ],
+    "metrics": {
+      "likes": 10308,
+      "reposts": 1174,
+      "replies": 469,
+      "views": 874357,
+      "bookmarks": 692
+    },
+    "why": "早报还在4.8万美元和贷款平仓区间附近，本窗口出现从约4.8万快速跌至约4.2万美元的急跌和纪录级清算，并夹杂已被当事人否认的技术谣言。",
+    "verify": "对照了@KobeissiLetter、@spectatorindex、@unusual_whales的实时报价帖，以及Cointelegraph对24小时约36.5亿美元清算（多头约31亿美元）的转述。从约4.8万跌至约4.2万、约35分钟内市值蒸发约2200亿美元、短时10亿至20亿美元仓位被清算，来自KobeissiLetter对清算数据的分析，不是交易所官方报表。恐惧贪婪指数跌至2来自同一批市场账号，未见指数编制方页面逐条核对。OpenAI科学家Dan Roberts否认P=BQP谣言，有其公开回复及吴说区块链、@_FORAB等转述；该说法由Martin Shkreli传播，不是OpenAI或学术发表。后续价格是否站稳、清算总额的最终口径，仍以行情和平台数据为准。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美国官员称，一架空军F-16战斗机12月4日在霍尔木兹海峡附近坠落，飞行员弹射后由一艘无人艇救出。特朗普说，飞行员状况良好，目前尚不清楚是被击落还是机械故障。事发时美国与伊朗的冲突已持续九个多月。《华盛顿邮报》、CBS和CNN援引匿名美国官员称，五角大楼倾向于将其视为伊朗防空导弹击落，但正式原因仍在调查。",
+    "author": "@nytimes",
+    "url": "https://x.com/nytimes/status/2129008852435714233",
+    "extra_urls": [
+      "https://x.com/KobeissiLetter/status/2129005329593913698",
+      "https://x.com/Reuters/status/2129048303933313239",
+      "https://x.com/FT/status/2129010747669692881",
+      "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
+      "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/"
+    ],
+    "metrics": {
+      "likes": 408,
+      "reposts": 95,
+      "replies": 89,
+      "views": 181416,
+      "bookmarks": 21
+    },
+    "why": "这是本窗口最重要的军事事件：美国战机在霍尔木兹海峡附近坠落，正值与伊朗的冲突仍在持续。",
+    "verify": "对照了《纽约时报》、美联社、《金融时报》和《华盛顿邮报》的报道。战机为F-16、飞行员获救、救援动用无人艇、特朗普称飞行员状况良好，这些有官方表态和多家通讯社支撑。坠机原因仍在调查：特朗普称尚不清楚是被击落还是机械故障；《华盛顿邮报》、CBS和CNN援引匿名官员称，五角大楼倾向于视为伊朗防空导弹击落。社交平台上把“伊朗击落”写成已确认事实，与目前公开口径不完全相符。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "英伟达周五表示，将错过提交季度报告（10-Q）的期限。公司在文件中称，董事会已于11月8日启动对首席执行官黄仁勋的独立调查，内容包括他与前Megaspeed高管的关系是否违反美国法律或公司行为准则及利益冲突政策，同时也在审查他与公司员工的关系、前销售主管Ajay Puri与超微电脑前销售负责人的关系，以及是否存在违反出口管制的情况。英伟达还称，财务报告内部控制存在重大缺陷，管理层未能树立恰当的“高层基调”（tone at the top）。同日，众议院公布黄仁勋12月1日闭门问询实录，美联社统计他有200多次表示不知道或记不清相关细节。路透社还报道，他定于12月10日再出席众议院情报委员会会议。调查尚未得出结论，推迟提交不等于已经认定违规。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2129011715249492452",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2129015445701157360",
+      "https://x.com/Reuters/status/2129050677162692762",
+      "https://x.com/BBCWorld/status/2129059971207774617",
+      "https://x.com/TechCrunch/status/2129026237905445015",
+      "https://x.com/Reuters/status/2129043148223484122",
+      "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+      "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    ],
+    "metrics": {
+      "likes": 174,
+      "reposts": 73,
+      "replies": 24,
+      "views": 60289,
+      "bookmarks": 13
+    },
+    "verify": "对照了英伟达推迟10-Q的相关报道（CNBC、美联社、TechCrunch）和众议院公布闭门实录后的美联社、BBC、路透社报道。调查自11月8日启动、周五在文件中披露，以及“高层基调”和内部控制重大缺陷等表述，有对SEC文件的报道支撑。社交平台有把调查写成“今日才启动”的说法，与文件中的11月8日起点不符。“200多次不知道或记不清”是美联社对实录的统计。调查结果和出口管制问题是否成立，仍待公司后续披露。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "YouTube在12月4日的官方博客中宣布，正在把完全由人工智能生成的曲目排除出订阅分成，使YouTube Premium和YouTube Music的订阅收入更多留给人类艺人；部分使用人工智能的作品不在此列，仍可能按原有规则获得广告收入。公司同时推出面向艺人的歌声相似检测工具，用于发现模拟其歌声的人工智能内容，并由艺人决定是否申请删除。YouTube还表示，将在推荐中减少低质量人工智能曲目，并给显著使用人工智能的歌曲加注标识。这是正在推出的平台规则，不是已经完成的全站清理。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2128989978520854811",
+    "extra_urls": [
+      "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    ],
+    "metrics": {
+      "likes": 4201,
+      "reposts": 396,
+      "replies": 282,
+      "views": 170738,
+      "bookmarks": 286
+    },
+    "verify": "已对照YouTube 12月4日官方博客：完全由人工智能生成的曲目不再获得订阅分成、部分使用人工智能者不在排除之列、新增歌声相似检测，以及推荐和标识方面的调整，均可核对。相关转述帖中也有立场账号。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "路透社援引知情人士报道，特朗普媒体公司（Trump Media）已接到加密借贷平台Blockchain.com的追加保证金通知，并转去2500万美元补缴。该公司本周早些时候以比特币为抵押，向Blockchain.com关联机构和Coinbase子公司合计借款约4.5亿美元，其中Blockchain.com方面约2亿美元、Coinbase方面约2.5亿美元。Blockchain.com拒绝置评。这是对保证金催缴和补缴的转述，不是看到抵押品已被强制平仓的公司公告。链上还有监测称，该公司在价格跌破约4.8万美元前后数小时内转移了数百枚比特币，其中部分进入币安充值地址。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2128997324198441452",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2129045640587984980",
+      "https://x.com/business/status/2129012936769261780",
+      "https://x.com/Cointelegraph/status/2129002953973403872",
+      "https://www.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-5068307"
+    ],
+    "metrics": {
+      "likes": 6428,
+      "reposts": 694,
+      "replies": 245,
+      "views": 642262,
+      "bookmarks": 498
+    },
+    "verify": "对照了路透社报道：接到Blockchain.com追加保证金通知并转去2500万美元、本周合计约4.5亿美元比特币抵押贷款的结构，有知情人士对路透的转述和此前向美国证交会提交的文件支撑。Blockchain.com拒绝置评。早报只写到价格落入估算的平仓区间、当时未见正式说明；本窗口的新进展是保证金催缴和补缴，仍不等于已经公告强制平仓。链上转移细节来自Cointelegraph等监测，不能单独证明这些币已被贷方出售。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "日本上市公司Metaplanet 12月4日公告，撤回年底持有10万枚比特币的目标，并修订资本配置政策，允许在需要时出售部分比特币，以增强流动性和财务灵活性，包括在mNAV低于1倍时用于回购股票。有市场报道称，可出售比例的参考约为持股的15%，这是媒体对指引的概括，不是已经宣布的确定卖单或完成交易。Lookonchain同时监测到，该公司在过去约5小时转出1.9041万枚比特币（按当时价格约9.12亿美元）。转出不等于已经卖出。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2129011732043673680",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2129048203047698571",
+      "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+      "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+    ],
+    "metrics": {
+      "likes": 380,
+      "reposts": 50,
+      "replies": 49,
+      "views": 74737,
+      "bookmarks": 32
+    },
+    "verify": "撤回10万枚目标、写明可出售部分比特币并用于增强流动性，已对照公司12月4日公告。约15%的说法来自Cointelegraph、CoinDesk等市场报道，公告本身强调尚未决定出售时点和数量。1.9041万枚比特币转出来自Lookonchain链上监测，去向和是否成交仍需另核。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "在美国国家安全局日前发出加快转向后量子加密的警告之后，路透社报道，谷歌和Mozilla正着手减少对目前广泛使用的一种密码标准的依赖。公开说明显示，Chrome计划自2027年3月15日起停止信任使用ECDSA P-256的证书颁发机构证书，并推动转向X25519MLKEM768等混合密钥交换；Mozilla也在加快后量子迁移，在无法使用上述混合方案时更倾向P-384而非P-256。国家安全局并未点名被影响的具体算法，把P-256视为需要替换的对象仍是业界推断，不等于已经证实该算法被攻破。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129053201919848606",
+    "extra_urls": [
+      "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+    ],
+    "metrics": {
+      "likes": 45,
+      "reposts": 22,
+      "replies": 9,
+      "views": 58248,
+      "bookmarks": 11
+    },
+    "verify": "对照了路透社报道，以及谷歌和Mozilla的公开说明：Chrome对P-256证书的时间表、混合密钥交换，以及Mozilla加快后量子迁移的方向，有官方页面支撑。这是早报后量子议题的行业跟进，不是新的破译公告。国家安全局警告未公开点名算法。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "新华社转载福鼎市应急管理局通报：2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火，并产生大量浓烟，导致途经车辆人员被困。经搜救，共发现现场26人被困，其中22人确认已无生命体征，4人被送往医院救治。通报称火情已扑灭，事故路段仍实行交通管制，善后和调查工作还在进行。随后新京报、环球时报等报道称，死亡人数升至26人。最终伤亡和起火原因，以官方后续通报为准。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2129053100342210814",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2129048113495363803",
+      "https://www.news.cn/20261205/8df099866ea246d0832529e66d07485b/c.html"
+    ],
+    "metrics": {
+      "likes": 77,
+      "reposts": 5,
+      "replies": 4,
+      "views": 16783,
+      "bookmarks": 6
+    },
+    "verify": "对照了新华社12月5日10:27转载的福鼎市应急管理局通报：时间、地点、货车起火产生浓烟、现场26人被困、22人已无生命体征、4人送医、火情已扑灭，这些与通报一致。BBC中文等写“26人死亡”，与上午这则通报的22人现场遇难、4人送医并不完全相同；新京报、环球时报后续报道称死亡人数升至26人。条目按通报原文写明首个官方口径，并注明后续报道。相关转述帖中@whyyoutouzhele为立场账号。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号称，中央军委出台军队干部选拔新规，强调把枪杆子掌握在对党忠诚者手中。人民日报12月4日报道，中央军委印发《关于加强和改进选人用人工作的若干措施》。国防部网站转载的《解放军报》评论员文章称，措施旨在强化党管干部、组织选人，提高选人用人的科学性和公信力，内容涉及优化考核、健全晋升任用、规范交流和加强权力运行监督等，并要求对干部考核、推荐、任用全程从严把关。这是12月4日已公布的文件，不是本日新印发。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2128987725197902243",
+    "extra_urls": [
+      "http://paper.people.com.cn/rmrb/pc/content/202612/04/content_30194565.html",
+      "http://www.mod.gov.cn/gfbw/jmsd/16503701.html"
+    ],
+    "metrics": {
+      "likes": 107,
+      "reposts": 3,
+      "replies": 33,
+      "views": 35586,
+      "bookmarks": 20
+    },
+    "verify": "文件名称和中央军委印发，已对照人民日报12月4日报道；评论员文章关于提高选人用人科学性和公信力、考核任用全程把关等表述，已对照国防部网站转载的解放军报评论。账号强调“枪杆子掌握在对党忠诚可靠的人手中”，属于对文件精神的概括，需与正式文本对照。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "五角大楼确认，中国在2026年10月下旬进行了一次天基武器试验。路透社此前援引消息源报道，试验涉及“试验卫星33号”（Shiyan-33）向一枚从地面发射的导弹射出拦截物，试图在太空实施拦截；拦截是否成功仍不清楚。这是对10月试验的公开确认和细节报道，不是12月5日新进行的试验。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2129011070261948859",
+    "extra_urls": [
+      "https://apnews.com/article/china-space-weapon-test-pentagon-trump-80d82579181b38883e91b1d1ccf3b3fa",
+      "https://www.bbc.com/news/articles/cqzjr0mk9g1do"
+    ],
+    "metrics": {
+      "likes": 17,
+      "reposts": 4,
+      "replies": 9,
+      "views": 25123,
+      "bookmarks": 2
+    },
+    "verify": "五角大楼确认10月下旬进行了天基武器试验，有美联社、BBC和CBS等报道支撑。试验卫星向地面发射导弹射出拦截物、以及成败尚不清楚，来自路透社对消息源的报道，不是中方或五角大楼逐项细节的完整公开说明。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "布鲁克林区检察长办公室确认，42岁厨师Jacky Jie Cai Liang（中文报道多译为梁杰才）已于12月4日因伤势去世。他在11月25日感恩节前夜，于布鲁克林地铁站遭到三名青少年袭击，其中一人12岁。《纽约时报》亦报道，上周在布鲁克林地铁遇袭的男子已不治。检方表示，在法医报告完成后，计划寻求将相关指控升级为二级谋杀罪。这是死亡结果的官方确认，案件仍在司法程序中。",
+    "author": "@nytimes",
+    "url": "https://x.com/nytimes/status/2129048169946235225",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2129012947334902147",
+      "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+      "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+    ],
+    "metrics": {
+      "likes": 688,
+      "reposts": 107,
+      "replies": 479,
+      "views": 213202,
+      "bookmarks": 70
+    },
+    "verify": "遇害者英文姓名、42岁厨师身份、12月4日去世，以及检方后续指控安排，已对照布鲁克林区检察长Eric Gonzalez的声明和CBS、ABC等当地报道。《纽约时报》确认了地铁遇袭男子不治的消息。中文报道中的“梁杰才”是音译，正式英文名为Jacky Jie Cai Liang。相关中文转述帖来自立场账号。"
+  },
+  {
+    "date": "2026-12-05",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "加拿大矿业公司Barrick确认，其在巴基斯坦俾路支省恰盖地区的Reko Diq铜金矿项目营地遭袭，并发生劫持人质。路透社、彭博社和当地媒体报道，武装人员冲入营地，人质中包括外籍人员，有报道称至少两名澳大利亚人被扣押；巴基斯坦安全部队随后展开救援。Barrick称正与当地当局协调。截至公司确认时，公开报道尚未给出完整的人质名单和伤亡的最终数字。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129014204208214021",
+    "extra_urls": [
+      "https://x.com/business/status/2129014178635567504",
+      "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-security-incident-at-reko-diq-project-in-pakistan/default.aspx"
+    ],
+    "metrics": {
+      "likes": 525,
+      "reposts": 150,
+      "replies": 75,
+      "views": 52458,
+      "bookmarks": 29
+    },
+    "verify": "营地遇袭并发生劫持，已对照Barrick公司声明和路透社、彭博社报道。外籍人质、至少两名澳大利亚人等细节来自后续媒体报道，救援进展和完整名单仍待官方更新。"
   }
 ]
