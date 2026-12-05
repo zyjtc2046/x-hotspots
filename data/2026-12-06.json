@@ -1,0 +1,335 @@
+[
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI与Anthropic发表联合声明称，双方在测试未发布模型时，分别发现了部分现有互联网加密算法中原本就存在的数学弱点。两家公司表示，这不会影响美国国家标准与技术研究院（NIST）的后量子标准，也不构成对公众的即时威胁；他们已向美国政府报告，并称政府在12月2日的相关公告中提及了这些发现。两家实验室将把自身系统向后量子加密的迁移提前到2027年上半年，关键系统更早完成，同时限制对发现细节和方法的公开。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+    "extra_urls": [
+      "https://x.com/OpenAI/status/2129265016436334731",
+      "https://x.com/DeItaone/status/2129266993433846216",
+      "https://x.com/spectatorindex/status/2129288308975165449",
+      "https://x.com/Reuters/status/2129287234792652844",
+      "https://x.com/business/status/2129288478743507223",
+      "https://www.anthropic.com/news/joint-statement-cryptography",
+      "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    ],
+    "metrics": {
+      "likes": 15025,
+      "reposts": 2578,
+      "replies": 1502,
+      "views": 3863439,
+      "bookmarks": 4248
+    },
+    "why": "两家前沿实验室同时证实，未发布模型已能找出互联网加密的数学弱点，并把抗量子迁移大幅提前，直接关系到网络安全和加密货币市场的避险情绪。",
+    "verify": "对照了Anthropic与OpenAI官网12月5日联合声明原文，以及路透社、彭博社、美联社和BBC的转述。弱点存在于既有数学、不影响NIST后量子标准、无即时公众威胁、已向美国政府报告并与12月2日公告相关、自身系统目标为2027年上半年完成迁移，均可核对。声明没有公布具体算法、方法和发现时间；技术细节仍未公开。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI研究员Vie McCoy宣布辞职，称将全职投入“共同进化”（Coevolution）事业。他在声明中写道，担心当前路径会走向“人类被机器长期剥夺主导权”（permanent human disempowerment），更接近他所说的p(zoo)而不是灭绝意义上的p(doom)；并认为行业尚未为递归自我改进做好准备，实验室的自愿减速不够。这是他本人的公开声明，不是公司公告。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2129129426889867511",
+    "extra_urls": [
+      "https://x.com/viemccoy/status/2128999039001915859",
+      "https://x.com/Polymarket/status/2129317134010642763"
+    ],
+    "metrics": {
+      "likes": 539,
+      "reposts": 107,
+      "replies": 41,
+      "views": 67885,
+      "bookmarks": 270
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "中文区对Anthropic首席科学家文章做了梳理：称外界高估了前沿模型的训练算力需求，Anthropic今年发布的多数Claude模型（包括推动能力前沿的型号）训练计算量低于1e26 FLOPs；而1e26是加州《人工智能安全法案》SB 53等监管讨论中常用的计算量门槛。这是对公开文章的转述和解释，不是监管机构的新裁定。",
+    "author": "@oran_ge",
+    "url": "https://x.com/oran_ge/status/2129152682414022928",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 146,
+      "reposts": 12,
+      "replies": 46,
+      "views": 29806,
+      "bookmarks": 47
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "谢文宪（@dotey）谈到快手在落地人工智能时，被原有业务系统拖累，需要先解决大量本不该由模型来处理的历史包袱。这是从业者观察，不是快手官方说明。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2129132435556241641",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 305,
+      "reposts": 39,
+      "replies": 78,
+      "views": 105384,
+      "bookmarks": 296
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "Kobeissi Letter根据Indeed数据称，美国招聘启事中出现人工智能相关词汇的比例升至纪录高位7.8%，过去三年增长超过三倍。这是对招聘平台公开统计的转述，口径是“包含人工智能相关术语的职位占比”，不是“所有新岗位都在招人工智能工程师”。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2129286935181238744",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 794,
+      "reposts": 90,
+      "replies": 94,
+      "views": 125545,
+      "bookmarks": 163
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "在比特币本周继续大幅下跌的背景下，Cointelegraph报道称，分析师Willy Woo已出售约80%的比特币仓位，其余部分将在下周决定是否退出；转述指他担忧人工智能可能加快量子计算对钱包加密的威胁。该消息来自订阅更新的二次传播，未见Willy Woo本人在公开账号上直接确认。另有统计称，本轮熊市持有者已实现亏损超过2840亿美元，约为上一轮的四倍；彭博社也提到，部分最老的比特币出现转移，叠加两家实验室关于加密弱点的声明，加剧了市场不安。价格跌至约4.2万美元及大规模清算本身，午报、晚报已有报道，这里只补充此后的新细节。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2129282254404817338",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2129297339995103645",
+      "https://x.com/business/status/2129290743571206396"
+    ],
+    "metrics": {
+      "likes": 419,
+      "reposts": 41,
+      "replies": 165,
+      "views": 72888,
+      "bookmarks": 48
+    },
+    "why": "它把本轮抛压从“价格又跌了”推进到具体大户减仓，并和当天的加密弱点声明叠在一起，是理解周末市场情绪的一条主线。",
+    "verify": "对照了Cointelegraph原帖和多家加密媒体对同一订阅更新的转述：出售约80%、其余下周再定，是对转述内容的归纳，不是Willy Woo的公开自述，故标为待核实。2840亿美元已实现亏损来自Cointelegraph转述的Darkfost统计，未核对其原始数据表。彭博社关于早期比特币转移与人工智能威胁叠加的报道可对照原帖，但链上地址归属不能由监测单独定性。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Whale Alert连续监测到多个沉睡约16.9年、各持有50枚比特币（当时估值约200万至220万美元）的地址被重新激活。彭博社称，部分最老比特币的突然转移，叠加人工智能发现加密弱点的消息，令本已承压的市场更为紧张。监测只能确认转账，不能说明控制方身份或转移原因。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2129307565137731603",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2129270746224431307",
+      "https://x.com/whale_alert/status/2129289998230823026",
+      "https://x.com/business/status/2129290743571206396"
+    ],
+    "metrics": {
+      "likes": 175,
+      "reposts": 18,
+      "replies": 20,
+      "views": 57820,
+      "bookmarks": 2
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Lookonchain监测到，7个沉睡钱包在约一小时内向新地址转入456,452枚以太坊（当时约6.38亿美元）。这些钱包均在四到五年前从Bitfinex接收过以太坊，监测认为它们可能属于同一实体。链上记录可以核对转账，但不能确定最终实控人或转移目的。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2129199985153679443",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 211,
+      "reposts": 15,
+      "replies": 56,
+      "views": 69411,
+      "bookmarks": 10
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Lookonchain称，有人新建钱包（0x5d28）向Hyperliquid存入1450万枚USDC，并以20倍杠杆做多1246枚比特币（约5287万美元），清算价约31,633美元。这是对公开仓位的监测，不是交易平台公告。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2129239165997072596",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 388,
+      "reposts": 13,
+      "replies": 54,
+      "views": 63359,
+      "bookmarks": 33
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "12月5日0时许，沈海高速宁德福鼎段吉坑隧道内一辆广东籍重型半挂货车轮胎起火。新华社等报道称，司机将车头与挂车分离后驾驶车头撤离，起火挂车滞留隧道并产生大量浓烟。宁德市应急处置指挥部通报，事故造成鲁BC3986客车上26人死亡、10人受伤，伤者生命体征平稳；隧道内共58辆车被困，除该客车外其余57辆驾乘人员安全撤离，当日5时25分明火扑灭。客车及货车驾驶员等5人已被公安机关控制，国务院安委会对该起事故查处挂牌督办，原因和责任仍在调查。社交平台上还有关于大巴司机“拒不开门、自己逃生”的愤怒转述，这不属于官方通报中的定性。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129251956455878694",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 487,
+      "reposts": 57,
+      "replies": 68,
+      "views": 124285,
+      "bookmarks": 113
+    },
+    "why": "这是过去24小时国内最严重的安全事故，死亡人数和“司机弃车撤离”的细节已由官方通报确认，后续追责会被持续关注。",
+    "verify": "对照了新华社12月5日报道和宁德市应急处置指挥部通报（中新网、澎湃新闻转载）：26死10伤、58辆被困、除鲁BC3986客车外其余人员撤离、5时25分明火扑灭、货车司机分离车头撤离后已被控制、客车及货车驾驶员等5人被控制、国务院安委会挂牌督办，均可核对。原帖中“大巴车司机拒不开门、自己逃生”来自博主对报道细节的归纳和网络评论，官方通报未使用这一表述，故不作为已核实事实。",
+    "tags": [
+      "今日优先看",
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，12月5日吉林省通化市委大院疑似发生火灾，现场有消防车和特警车，未见明火但有浓烟，所在街道一度戒严。目前未见官方通报、也未见关于起火原因或人员伤亡的权威说明，消息仍待核实。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129233080795967552",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 336,
+      "reposts": 25,
+      "replies": 34,
+      "views": 54867,
+      "bookmarks": 42
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "《华尔街日报》中文网在“本周热读”中再次推荐一篇报道：称一系列清洗巩固了习近平对权力的掌控，也在政府内部造成强烈恐惧；没有最高层明确指示，官员越来越难以应对经济困境、作出关键人事决定或开展基本外交。知情人士称，有的官员会向最高层隐瞒坏消息，或编造好消息。这是对已刊报道的再推送，不是当天新发的独家稿。",
+    "author": "@ChineseWSJ",
+    "url": "https://x.com/ChineseWSJ/status/2129184555206582416",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 100,
+      "reposts": 7,
+      "replies": 17,
+      "views": 42555,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "《人民日报》12月5日刊发全国政协副主席胡春华在纪念杨汝岱诞辰100周年座谈会上的讲话。转述显示，讲话提到杨汝岱在1989年“春夏之交的政治风波中旗帜鲜明、立场坚定，坚决贯彻党中央的重大决策，积极维护四川的政治和社会稳定”。这是对公开讲话的摘录，不是新的政策文件。",
+    "author": "@resoundnews",
+    "url": "https://x.com/resoundnews/status/2129034683724046690",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 44,
+      "reposts": 4,
+      "replies": 11,
+      "views": 66556,
+      "bookmarks": 18
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美国陆军证实，2009年在得克萨斯州胡德堡（Fort Hood）枪杀13人、打伤30余人的前陆军少校尼达尔·哈桑（Nidal Malik Hasan）已于12月5日被行刑队处决，当地时间约13时17分宣告死亡。这是1961年以来美国军方首次执行死刑，也是1945年以来首次使用行刑队。部分报道把“首次军方处决”写成“二战以来首次”，混淆了“首次处决”（1961年）和“首次行刑队处决”（1945年）两个时间点。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2129295991849578663",
+    "extra_urls": [
+      "https://x.com/AP/status/2129298714367754245",
+      "https://x.com/nytimes/status/2129299281546739920",
+      "https://x.com/unusual_whales/status/2129298912091709664",
+      "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
+    ],
+    "metrics": {
+      "likes": 5690,
+      "reposts": 511,
+      "replies": 126,
+      "views": 376692,
+      "bookmarks": 244
+    },
+    "why": "这是65年来美国军方第一次执行死刑，法律程序和行刑方式本身都会成为后续报道和讨论的焦点。",
+    "verify": "对照了美联社、BBC、华盛顿邮报和美国陆军相关说明：哈桑于12月5日在胡德堡被行刑队处决、当地时间13:17宣告死亡、2009年案件造成13死、1961年以来首次军方处决、1945年以来首次行刑队处决，均可核对。《纽约时报》快讯写成“二战以来美军首次此类处决”，表述不如美联社精确。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基称，俄军无人机袭击了扎波罗热艺术家广场，无人机直接冲向圣诞树旁的人群。他表示，目前通报有5人受伤，其中包括两名儿童：一名两岁女孩和她尚未满一岁的弟弟，两人已在医院接受治疗。乌克兰国家警察及《卫报》、自由欧洲电台等多家媒体随后报道了同一事件。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2129183249763057907",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 32939,
+      "reposts": 10418,
+      "replies": 1614,
+      "views": 1525845,
+      "bookmarks": 1390
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美联社报道，巴基斯坦方面称，在一处矿业营地袭击中，8名人质已死亡，所有袭击者均被打死。该项目为雷科迪克（Reko Diq）铜金矿，由巴里克黄金等参与；遇害者包括1名澳大利亚人、2名南非人和5名巴基斯坦员工，俾路支解放阵线宣称负责。这是对此前营地遇袭的后续进展：人质死亡人数和袭击者被击毙得到官方确认。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2129270929133903995",
+    "extra_urls": [
+      "https://x.com/nytimes/status/2129285260080713872"
+    ],
+    "metrics": {
+      "likes": 460,
+      "reposts": 138,
+      "replies": 56,
+      "views": 151308,
+      "bookmarks": 43
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "市场新闻账号@DeItaone转述称，伊朗外长阿拉格齐表示，如果美国同意伊方提出的措施，可以回到外交轨道；同时也说德黑兰已为新的战争或外交做好准备，选择权在美方。这是对公开表态的快讯转述，具体条件和谈判安排仍不明确。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2129211960432734210",
+    "extra_urls": [
+      "https://x.com/DeItaone/status/2129211784938590309"
+    ],
+    "metrics": {
+      "likes": 332,
+      "reposts": 34,
+      "replies": 29,
+      "views": 138920,
+      "bookmarks": 13
+    }
+  }
+]
