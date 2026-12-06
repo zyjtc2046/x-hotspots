@@ -1,7 +1,16 @@
 {
-  "window": "北京时间 2026-12-05 05:30 — 2026-12-06 05:28（UTC 2026-12-04T21:30Z — 2026-12-05T21:28Z）",
-  "queries": 18,
-  "ok": 18,
-  "failed": [],
-  "note": "早报；大号组合8次（AI中英文账号各1、Crypto两组、国内形势两组、国际形势两组）+中英文关键词各方向各1共8次+机动2次（补未出现的WuBlockchain/lookonchain/VitalikButerin/cz_binance/DeItaone/realDonaldTrump/ZelenskyyUa/AP/NewsCaixin/RFA_Chinese/GoogleDeepMind/karpathy等账号，以及国际媒体在19:37Z之前的时段），search_posts_all×18（按相关性排序，排除回复和转发，每次最多25条、不翻页）全部成功，无重试、无限流。另用search_news和公开网页核验OpenAI/Anthropic联合声明原文、美联社/BBC对哈桑处决的报道、新华社与宁德市通报对吉坑隧道事故的说明、乌克兰国家警察及《卫报》等对扎波罗热遇袭的报道、美联社对雷科迪克营地人质死亡的报道，以及加密媒体对Willy Woo减仓转述的来源说明，不计入18次上限。因每次最多25条且不翻页，覆盖存在缺口：国际媒体两组结果高度集中在窗口末段（约18:37—21:20 UTC），更早时段的路透社/美联社/纽时等稿件覆盖不足；Crypto第一组也偏窗口后段。名单内未搜到帖的账号包括GoogleDeepMind、karpathy、_akhaliq、AlchainHust、op7418、FinanceYF5、VitalikButerin、realDonaldTrump、NewsCaixin、RFA_Chinese、bbcchinese、KELMAND1、nytchinese、disclosetv。机动查询补回了WuBlockchain、lookonchain、cz_binance、DeItaone、ZelenskyyUa、AP。中英文关键词结果多为低互动账号。已和昨日早报去重：11月非农、中国关联黑客入侵美国政府系统、英伟达芯片转运与黄仁勋安全许可的早报表述、Anthropic损失曲线原文、OpenAI收入北极星指标、欧盟调查、谷歌模型蒸馏、比特币跌至4.8万美元及贷款平仓区间本身、后量子初步澄清、沉睡以太坊0xC033地址、中央经济工作会议预估、深圳高尔夫停业、香港人脸识别、泽连斯基加薪等不重复；OpenAI与Anthropic联合声明、哈桑处决、吉坑隧道后续官方通报、扎波罗热圣诞树遇袭、雷科迪克人质死亡确认、Willy Woo减仓转述和早期比特币转移，作为昨日早报之后或本日窗口内的实质新进展收入。同作者最多2条（@lookonchain、@whyyoutouzhele 各2条）。"
+ "window": "北京时间 2026-12-05 05:30 — 2026-12-06 05:28（UTC 2026-12-04T21:30Z — 2026-12-05T21:28Z）",
+ "queries": 18,
+ "ok": 18,
+ "failed": [],
+ "note": "早报；大号组合8次（AI中英文账号各1、Crypto两组、国内形势两组、国际形势两组）+中英文关键词各方向各1共8次+机动2次（补未出现的WuBlockchain/lookonchain/VitalikButerin/cz_binance/DeItaone/realDonaldTrump/ZelenskyyUa/AP/NewsCaixin/RFA_Chinese/GoogleDeepMind/karpathy等账号，以及国际媒体在19:37Z之前的时段），search_posts_all×18（按相关性排序，排除回复和转发，每次最多25条、不翻页）全部成功，无重试、无限流。另用search_news和公开网页核验OpenAI/Anthropic联合声明原文、美联社/BBC对哈桑处决的报道、新华社与宁德市通报对吉坑隧道事故的说明、乌克兰国家警察及《卫报》等对扎波罗热遇袭的报道、美联社对雷科迪克营地人质死亡的报道，以及加密媒体对Willy Woo减仓转述的来源说明，不计入18次上限。因每次最多25条且不翻页，覆盖存在缺口：国际媒体两组结果高度集中在窗口末段（约18:37—21:20 UTC），更早时段的路透社/美联社/纽时等稿件覆盖不足；Crypto第一组也偏窗口后段。名单内未搜到帖的账号包括GoogleDeepMind、karpathy、_akhaliq、AlchainHust、op7418、FinanceYF5、VitalikButerin、realDonaldTrump、NewsCaixin、RFA_Chinese、bbcchinese、KELMAND1、nytchinese、disclosetv。机动查询补回了WuBlockchain、lookonchain、cz_binance、DeItaone、ZelenskyyUa、AP。中英文关键词结果多为低互动账号。已和昨日早报去重：11月非农、中国关联黑客入侵美国政府系统、英伟达芯片转运与黄仁勋安全许可的早报表述、Anthropic损失曲线原文、OpenAI收入北极星指标、欧盟调查、谷歌模型蒸馏、比特币跌至4.8万美元及贷款平仓区间本身、后量子初步澄清、沉睡以太坊0xC033地址、中央经济工作会议预估、深圳高尔夫停业、香港人脸识别、泽连斯基加薪等不重复；OpenAI与Anthropic联合声明、哈桑处决、吉坑隧道后续官方通报、扎波罗热圣诞树遇袭、雷科迪克人质死亡确认、Willy Woo减仓转述和早期比特币转移，作为昨日早报之后或本日窗口内的实质新进展收入。同作者最多2条（@lookonchain、@whyyoutouzhele 各2条）。",
+ "editions": {
+  "午报": {
+   "window": "北京时间 2026-12-06 05:30 — 2026-12-06 12:30（UTC 2026-12-05T21:30Z — 2026-12-06T04:30Z）",
+   "queries": 12,
+   "ok": 12,
+   "failed": [],
+   "note": "轻量午报；英文AI大号1+中文AI大号1（全窗口）+币圈按前后半段（05:30—09:00、09:00—12:30）各1次+市场大号1（全窗口）+国际媒体前段（05:30—09:00）、中段（09:00—11:30）、后段（11:30—12:30）共3次+国内大号按前后半段各1次+中英文关键词各1，search_posts_all×12（账号查询按时间倒序，关键词按相关性，排除回复和转发，每次最多25条、不翻页）全部成功，无重试、无限流（首轮因本地参数字段名错误未发出请求，修正后一次成功，不计失败）。另用getPostsById读取@cameron与@cz_binance全文，用公开网页核验CBS/NBC关于哈桑处决录像、美联社/ABC7关于布鲁克林大桥游行、FBI IC3公告、NBC关于拉特克利夫讲话、世界黄金协会10月央行购金、Lookonchain矿工钱包、央视CR450设计定型、特斯拉与Airstream互动报道，不计入12次上限。覆盖缺口：各组均有下一页未翻；英文AI组仅8条（约05:30—11:18，作者以emollick、dotey为主）；中文AI组约09:01—12:19，05:30—09:01不足；币圈前段约06:30—08:57、后段约09:16—12:17；国际媒体前段约07:05—08:50、中段约09:10—11:20；国内前段约05:52—08:56。周末窗口，国际媒体多体育软新闻。热度公式同早报（赞+2×转+3×引用+1.5×回复+收藏+浏览/200），门槛约早报一半。已和今日早报去重：OpenAI/Anthropic联合声明（@dotey等中文转述不再收）、哈桑处决本身、Willy Woo减仓、50枚比特币老地址单笔转移等；哈桑处决录像、布鲁克林游行、216个矿工钱包汇总、FBI正式预警作为实质新进展收入。未收入：ChineseWSJ“本周热读”中提及黄仁勋辞职的说法（窗口内无独立核验）、新闻周刊所称共和党人不反对弹劾等未核实转述、巴菲特告别信等不属四个方向的内容。同作者最多2条（@Polymarket、@whyyoutouzhele 各2条）。"
+  }
+ }
 }
