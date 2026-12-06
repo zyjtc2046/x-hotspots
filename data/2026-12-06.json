@@ -565,5 +565,255 @@
   "tags": [
    "立场账号"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "美联社快讯：美国参议院民主党领袖查克·舒默（Chuck Schumer）将不再寻求2028年连任；此前他刚挺过一次党内撤换其领袖职务的尝试。路透社和彭博社均援引《纽约时报》报道跟进。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2129531922409799704",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2129521279904456780",
+   "https://x.com/business/status/2129525042367074321"
+  ],
+  "metrics": {
+   "likes": 184,
+   "reposts": 50,
+   "replies": 40,
+   "views": 24453,
+   "bookmarks": 10
+  },
+  "why": "舒默是参院民主党最高领导人，宣布不再连任意味着民主党领导层将提前进入换代和接班博弈，影响2026年后国会两党力量布局和2028年选举格局。",
+  "verify": "美联社、路透社、彭博社三家账号均在窗口内发布；路透和彭博注明消息来自《纽约时报》。舒默本人正式声明尚未在本轮检索中看到。",
+  "tags": [
+   "今日优先看"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Cointelegraph称，耶鲁和纽约大学研究人员完成了一笔抗量子攻击的比特币交易，在普通笔记本电脑上约20秒完成签名，且不需要修改比特币协议。公开报道显示，这是Espresso Systems研究人员（含耶鲁的Ben Fisch、纽约大学的Benedikt Bünz）提出的PQSB方案，已在比特币主网演示。赵长鹏同时发帖称“用AI来寻找更好的加密算法”。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2129477066760314955",
+  "extra_urls": [
+   "https://x.com/cz_binance/status/2129476360980898209",
+   "https://cryptobriefing.com/yale-nyu-quantum-safe-bitcoin-transaction/",
+   "https://github.com/EspressoSystems/PQSB"
+  ],
+  "metrics": {
+   "likes": 2033,
+   "reposts": 334,
+   "replies": 133,
+   "views": 134747,
+   "bookmarks": 212
+  },
+  "why": "本周量子恐慌是比特币大跌的重要情绪来源；“无需分叉即可做抗量子交易”如果成立，等于给出了不必改协议的过渡路径，直接回应市场最担心的问题。",
+  "verify": "已对照Crypto Briefing报道和Espresso的GitHub资料：主网演示、无需改协议属实；“约20秒”是特定方案和安全参数、特定硬件配置下的数字，并非所有情况。这是研究演示，不代表比特币已完成抗量子升级。",
+  "tags": [
+   "今日优先看",
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "午报所报的早期矿工钱包集中苏醒有新进展：Galaxy Research称，正在转移约1万枚2009年挖出的比特币（约4.4亿美元）的早期矿工，其密钥曾在2020年签署一份消息，称自称中本聪的Craig Wright是“骗子和欺诈者”。研究者认为该矿工不是中本聪本人。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2129508647076049068",
+  "extra_urls": [
+   "https://cryptobriefing.com/galaxy-research-og-miner-10000-btc-craig-wright/"
+  ],
+  "metrics": {
+   "likes": 354,
+   "reposts": 24,
+   "replies": 60,
+   "views": 47779,
+   "bookmarks": 23
+  },
+  "verify": "多家加密媒体转述Galaxy Research，内容一致；Whale Alert在窗口内仍持续播报单笔50枚、沉睡约17年的地址被激活。",
+  "tags": []
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "余烬（EmberCN）监测：Hyperliquid上最大的多头账户两个月内做多亏损1.337亿美元，从10月初盈利1.167亿美元变为倒亏1700万美元；目前仍持有约1.107亿美元多仓，浮亏约8825万美元。",
+  "author": "@EmberCN",
+  "url": "https://x.com/EmberCN/status/2129488477830140040",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 23,
+   "reposts": 2,
+   "replies": 18,
+   "views": 10221,
+   "bookmarks": 4
+  },
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "沃顿商学院教授Ethan Mollick称，数学领域的发现速度已经超过“Dario线”（Anthropic CEO达里奥·阿莫代伊预测的“5到10年完成50到100年科学进步”）；他引用的估算显示，过去6个月数学进展相当于25年的进步，约合10亿到30亿美元的数学家工时。",
+  "author": "@emollick",
+  "url": "https://x.com/emollick/status/2129448409635406039",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 727,
+   "reposts": 83,
+   "replies": 104,
+   "views": 46550,
+   "bookmarks": 194
+  },
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "彭博社报道：中国警方检查的企业中，超过60%在人工智能训练数据的来源、标注或使用上存在问题。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2129462123356999823",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 55,
+   "reposts": 13,
+   "replies": 17,
+   "views": 33314,
+   "bookmarks": 13
+  },
+  "tags": []
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "路透社12月5日独家报道（立场账号转述）：援引三名知情人士称，中国今年10月进行了一项前所未有的太空武器试验，利用在轨卫星“试验三十三号”发射拦截物，尝试拦截地面发射的导弹，目前尚不清楚是否成功，此事引发美国官员担忧。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2129516198983340145",
+  "extra_urls": [
+   "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+   "https://theaviationist.com/2026/12/06/chinas-shiyan-33-reportedly-fired-an-interceptor-at-a-missile/"
+  ],
+  "metrics": {
+   "likes": 75,
+   "reposts": 6,
+   "replies": 16,
+   "views": 19655,
+   "bookmarks": 8
+  },
+  "verify": "路透社独家报道经StreetInsider转载，Axios、India Today、联合早报等跟进；均为匿名消息源，中方未见回应。",
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "立场账号称，12月5日微信公众号“饶议科学”发文批评院士群体中的学术与利益乱象（如贿选、垃圾论文、抢学生第一作者等），阅读量10万+。这是舆情转述。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2129470901242429515",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 156,
+   "reposts": 11,
+   "replies": 26,
+   "views": 35655,
+   "bookmarks": 22
+  },
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "以色列称在夜间对加沙城的打击中击中哈马斯军事领导人；以军随后宣布其加沙军事领导人纳菲德·齐贝（Nafid Zibeh，美联社译为Sobaih）已被打死。巴勒斯坦方面称一栋公寓遇袭，6人死亡、约10人受伤。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2129477702440698118",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/cmkgk17zkgqeo",
+   "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25"
+  ],
+  "metrics": {
+   "likes": 175,
+   "reposts": 27,
+   "replies": 106,
+   "views": 84837,
+   "bookmarks": 10
+  },
+  "verify": "BBC、美联社、以军新闻稿、新华社均有报道；伤亡数字来自巴方。",
+  "tags": []
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "美国中情局局长拉特克利夫称，伊朗在美国封锁区以外剩余的石油将在年底前耗尽，届时伊朗将47年来首次完全失去石油收入（Polymarket转述）。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2129496314723311817",
+  "extra_urls": [
+   "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046"
+  ],
+  "metrics": {
+   "likes": 757,
+   "reposts": 66,
+   "replies": 35,
+   "views": 38586,
+   "bookmarks": 33
+  },
+  "verify": "NBC、伊朗国际电视台等有报道，这是拉特克利夫的预测，不是已发生的事实。",
+  "tags": []
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "希腊在国家信息系统总秘书处遭网络攻击后，临时下线全国税务门户myAADE（据报道12月5日中午到下午下线）。希腊媒体称调查中，怀疑与朝鲜黑客有关。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2129481466900058422",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/c615ex72kw9ko",
+   "https://en.protothema.gr/2026/12/04/north-korean-hackers-suspected-in-cyberattack-on-general-secretariat-for-information-systems-investigation-ongoing/"
+  ],
+  "metrics": {
+   "likes": 1256,
+   "reposts": 249,
+   "replies": 54,
+   "views": 67189,
+   "bookmarks": 84
+  },
+  "verify": "BBC、Arab News报道了门户因网络攻击下线；“朝鲜黑客”仅为希腊媒体所称的怀疑方向，未经官方确认。",
+  "tags": []
+ },
+ {
+  "date": "2026-12-06",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "马斯克发帖称“美国国际开发署（USAID）是比尔·盖茨的小金库”，是本时段全网热度最高的帖子之一（约250万浏览）。这是个人指控，帖中未给出证据。",
+  "author": "@elonmusk",
+  "url": "https://x.com/elonmusk/status/2129474006092832830",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 52409,
+   "reposts": 8499,
+   "replies": 2279,
+   "views": 2509064,
+   "bookmarks": 1678
+  },
+  "tags": [
+   "价值观察",
+   "待核实"
+  ]
  }
 ]
