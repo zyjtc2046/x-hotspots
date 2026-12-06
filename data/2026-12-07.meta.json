@@ -1,0 +1,7 @@
+{
+ "window": "北京时间 2026-12-06 05:25 — 2026-12-07 05:25（UTC 2026-12-05T21:25Z — 2026-12-06T21:25Z）",
+ "queries": 18,
+ "ok": 18,
+ "failed": [],
+ "note": "早报；search_posts_all×18（大号组合8次：四个方向各2组；中英文关键词8次；机动2次：国际大号组按相关性补12-06 02:00前时段、AI/币圈英文大号组按相关性补全窗口），全部一次成功，无重试、无限流。另用网页搜索核验艾森科特组阁、路透社NSA独家、美股23/5交易、奥特曼a16z播客、山姆虾皮说法，不计入18次。覆盖缺口：8次关键词查询默认按时间倒序返回，结果只覆盖窗口最后几分钟，且多为低互动账号，基本没有可用条目；大号组合查询各组未翻页，国际媒体组只覆盖约04:15—05:25，币圈第一组约00:51—05:03，国内第一组约19:00—01:26（均为北京时间）。名单内未搜到帖的账号包括sama以外的OpenAI/AnthropicAI/GoogleDeepMind/karpathy/_akhaliq官方号、realDonaldTrump、NewsCaixin、RFA_Chinese、bbcchinese、KELMAND1、nytchinese、disclosetv等。已和昨天的早午晚报去重：哈桑处决、纽约华人游行、OpenAI/Anthropic联合声明本身、216个矿工钱包汇总、吉坑隧道事故（今天的遇难者后续未收）。同作者最多2条（@whyyoutouzhele、@spectatorindex、@unusual_whales、@Polymarket各≤2）。"
+}
