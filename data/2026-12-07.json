@@ -1,481 +1,716 @@
 [
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "AI",
-  "summary": "OpenAI CEO萨姆·奥特曼在a16z播客中称人类正处于“奇点前夜”：模型能力进步太快，人们对“什么可能”的直觉已不再可靠；他同时呼吁对AI相对人类能聪明多少设定共同上限，让社会有时间适应、加固密码学等系统。",
-  "author": "@Polymarket",
-  "url": "https://x.com/Polymarket/status/2129657350013530223",
-  "extra_urls": [
-   "https://x.com/Polymarket/status/2129671972091245052"
-  ],
-  "metrics": {
-   "likes": 4261,
-   "reposts": 347,
-   "replies": 343,
-   "views": 510276,
-   "bookmarks": 441
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "OpenAI CEO萨姆·奥特曼在a16z播客中称人类正处于“奇点前夜”：模型能力进步太快，人们对“什么可能”的直觉已不再可靠；他同时呼吁对AI相对人类能聪明多少设定共同上限，让社会有时间适应、加固密码学等系统。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129657350013530223",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2129671972091245052"
+    ],
+    "metrics": {
+      "likes": 4261,
+      "reposts": 347,
+      "replies": 343,
+      "views": 510276,
+      "bookmarks": 441
+    },
+    "why": "OpenAI掌门公开主张给AI能力设上限，是头部公司态度的明显转向，会影响监管讨论。",
+    "verify": "对照a16z播客节目页（Apple Podcasts等）标题“We're on the Eve of the Singularity”及节目摘要，核实了“奇点前夜”和呼吁设共同上限的说法；Polymarket对“限制AI比人类聪明多少”的概括较简化，具体措辞以节目原文为准，未逐字核对。"
   },
-  "why": "OpenAI掌门公开主张给AI能力设上限，是头部公司态度的明显转向，会影响监管讨论。",
-  "verify": "对照a16z播客节目页（Apple Podcasts等）标题“We're on the Eve of the Singularity”及节目摘要，核实了“奇点前夜”和呼吁设共同上限的说法；Polymarket对“限制AI比人类聪明多少”的概括较简化，具体措辞以节目原文为准，未逐字核对。"
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "AI",
-  "summary": "奥特曼发帖称，开通ChatGPT Plus后让“dot”帮你找省钱办法（取消没用的订阅、找可退款项、谈更低费率等），省下的钱很可能超过订阅费。“dot”的具体功能形态帖中未说明。",
-  "author": "@sama",
-  "url": "https://x.com/sama/status/2129644484980085159",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 11703,
-   "reposts": 341,
-   "replies": 1221,
-   "views": 943565,
-   "bookmarks": 2194
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "奥特曼发帖称，开通ChatGPT Plus后让“dot”帮你找省钱办法（取消没用的订阅、找可退款项、谈更低费率等），省下的钱很可能超过订阅费。“dot”的具体功能形态帖中未说明。",
+    "author": "@sama",
+    "url": "https://x.com/sama/status/2129644484980085159",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 11703,
+      "reposts": 341,
+      "replies": 1221,
+      "views": 943565,
+      "bookmarks": 2194
+    },
+    "tags": [
+      "待核实"
+    ]
   },
-  "tags": [
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "AI",
-  "summary": "英伟达/黄仁勋风波继续：特朗普称“英伟达全靠黄仁勋”“没看到任何犯罪”，希望听证会结束；美国司法部长托德·布兰奇称司法部“完全”没有英伟达或黄仁勋犯罪的证据；POLITICO报道白宫在本周作证前给黄仁勋及其律师团队提供了“指导”。",
-  "author": "@unusual_whales",
-  "url": "https://x.com/unusual_whales/status/2129667442544705814",
-  "extra_urls": [
-   "https://x.com/Cointelegraph/status/2129644785249997208",
-   "https://x.com/unusual_whales/status/2129648576557142252"
-  ],
-  "metrics": {
-   "likes": 670,
-   "reposts": 53,
-   "replies": 92,
-   "views": 120211,
-   "bookmarks": 29
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "英伟达/黄仁勋风波继续：特朗普称“英伟达全靠黄仁勋”“没看到任何犯罪”，希望听证会结束；美国司法部长托德·布兰奇称司法部“完全”没有英伟达或黄仁勋犯罪的证据；POLITICO报道白宫在本周作证前给黄仁勋及其律师团队提供了“指导”。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2129667442544705814",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2129644785249997208",
+      "https://x.com/unusual_whales/status/2129648576557142252"
+    ],
+    "metrics": {
+      "likes": 670,
+      "reposts": 53,
+      "replies": 92,
+      "views": 120211,
+      "bookmarks": 29
+    },
+    "tags": [
+      "待核实"
+    ]
   },
-  "tags": [
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "AI",
-  "summary": "沃顿商学院教授Ethan Mollick称，每当看到“用能完成任务的最便宜模型做窄场景方案”的论调，他都会想到两条曲线：更强的智能不只是答案更聪明，还能显著降低出错率（引用相关论文配图）。",
-  "author": "@emollick",
-  "url": "https://x.com/emollick/status/2129636554201022496",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 269,
-   "reposts": 27,
-   "replies": 138,
-   "views": 20420,
-   "bookmarks": 133
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "沃顿商学院教授Ethan Mollick称，每当看到“用能完成任务的最便宜模型做窄场景方案”的论调，他都会想到两条曲线：更强的智能不只是答案更聪明，还能显著降低出错率（引用相关论文配图）。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2129636554201022496",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 269,
+      "reposts": 27,
+      "replies": 138,
+      "views": 20420,
+      "bookmarks": 133
+    },
+    "tags": [
+      "值得收藏"
+    ]
   },
-  "tags": [
-   "值得收藏"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "AI",
-  "summary": "宝玉（@dotey）重提两句软件工程名言：“过早优化是万恶之源”（Knuth）、“先跑起来，再跑对，再跑快”（Kent Beck），认为在AI时代同样适用。",
-  "author": "@dotey",
-  "url": "https://x.com/dotey/status/2129614288151290064",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 425,
-   "reposts": 34,
-   "replies": 38,
-   "views": 18955,
-   "bookmarks": 242
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "宝玉（@dotey）重提两句软件工程名言：“过早优化是万恶之源”（Knuth）、“先跑起来，再跑对，再跑快”（Kent Beck），认为在AI时代同样适用。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2129614288151290064",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 425,
+      "reposts": 34,
+      "replies": 38,
+      "views": 18955,
+      "bookmarks": 242
+    },
+    "tags": [
+      "值得收藏"
+    ]
   },
-  "tags": [
-   "值得收藏"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "AI",
-  "summary": "歸藏（@op7418）重做个人网站，称主要用了Fable 5.2、Google Neon和Opus 5.5等模型，素材用即梦CLI和Tripo CLI生成，内容来自他的个人Agent记忆项目，是当下AI建站工作流的一手样例。",
-  "author": "@op7418",
-  "url": "https://x.com/op7418/status/2129473465493471252",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 277,
-   "reposts": 22,
-   "replies": 82,
-   "views": 66617,
-   "bookmarks": 299
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "歸藏（@op7418）重做个人网站，称主要用了Fable 5.2、Google Neon和Opus 5.5等模型，素材用即梦CLI和Tripo CLI生成，内容来自他的个人Agent记忆项目，是当下AI建站工作流的一手样例。",
+    "author": "@op7418",
+    "url": "https://x.com/op7418/status/2129473465493471252",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 277,
+      "reposts": 22,
+      "replies": 82,
+      "views": 66617,
+      "bookmarks": 299
+    },
+    "tags": [
+      "值得收藏"
+    ]
   },
-  "tags": [
-   "值得收藏"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "量子/AI破解加密的担忧延烧到具体曲线：Vitalik称即使没有新攻击，bn254也只剩约78位安全强度，这正是以太坊转向bls12-381的原因；余弦（@evilcos）指出依赖bn254的Tornado Cash理论上风险更高，并提到Chrome将于2027年3月15日起不再信任P-256类CA证书，但secp256k1受威胁目前仅是推测；马斯克则回复称比特币“非常安全”。",
-  "author": "@VitalikButerin",
-  "url": "https://x.com/VitalikButerin/status/2129619575419617493",
-  "extra_urls": [
-   "https://x.com/evilcos/status/2129591633377362348",
-   "https://x.com/evilcos/status/2129424213903847700",
-   "https://x.com/WuBlockchain/status/2129548639286739138"
-  ],
-  "metrics": {
-   "likes": 3472,
-   "reposts": 413,
-   "replies": 251,
-   "views": 372680,
-   "bookmarks": 549
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "量子/AI破解加密的担忧延烧到具体曲线：Vitalik称即使没有新攻击，bn254也只剩约78位安全强度，这正是以太坊转向bls12-381的原因；余弦（@evilcos）指出依赖bn254的Tornado Cash理论上风险更高，并提到Chrome将于2027年3月15日起不再信任P-256类CA证书，但secp256k1受威胁目前仅是推测；马斯克则回复称比特币“非常安全”。",
+    "author": "@VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+    "extra_urls": [
+      "https://x.com/evilcos/status/2129591633377362348",
+      "https://x.com/evilcos/status/2129424213903847700",
+      "https://x.com/WuBlockchain/status/2129548639286739138"
+    ],
+    "metrics": {
+      "likes": 3472,
+      "reposts": 413,
+      "replies": 251,
+      "views": 372680,
+      "bookmarks": 549
+    },
+    "why": "继OpenAI与Anthropic联合声明后，讨论从“比特币会不会被破”细化到哪些曲线、哪些协议最先暴露，直接关系到隐私协议和ZK系统的安全。",
+    "verify": "读了Vitalik与余弦原帖全文；bn254约78位安全强度是Vitalik本人说法，未查阅独立密码学文献；Chrome停止信任P-256证书的日期为余弦转述，未找到谷歌官方公告核实；马斯克回复来自吴说转述。"
   },
-  "why": "继OpenAI与Anthropic联合声明后，讨论从“比特币会不会被破”细化到哪些曲线、哪些协议最先暴露，直接关系到隐私协议和ZK系统的安全。",
-  "verify": "读了Vitalik与余弦原帖全文；bn254约78位安全强度是Vitalik本人说法，未查阅独立密码学文献；Chrome停止信任P-256证书的日期为余弦转述，未找到谷歌官方公告核实；马斯克回复来自吴说转述。"
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "Lookonchain：两个可能属于同一巨鲸的比特币OG钱包，在沉睡9年多后转出全部3,955枚BTC（约1.76亿美元），当年买入价约4,165美元，账面获利约1.59亿美元；同期Whale Alert仍在连续播报沉睡约17年的50枚BTC老地址被激活。",
-  "author": "@lookonchain",
-  "url": "https://x.com/lookonchain/status/2129540832697172323",
-  "extra_urls": [
-   "https://x.com/whale_alert/status/2129648067829719304"
-  ],
-  "metrics": {
-   "likes": 269,
-   "reposts": 23,
-   "replies": 62,
-   "views": 60037,
-   "bookmarks": 10
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Lookonchain：两个可能属于同一巨鲸的比特币OG钱包，在沉睡9年多后转出全部3,955枚BTC（约1.76亿美元），当年买入价约4,165美元，账面获利约1.59亿美元；同期Whale Alert仍在连续播报沉睡约17年的50枚BTC老地址被激活。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2129540832697172323",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2129648067829719304"
+    ],
+    "metrics": {
+      "likes": 269,
+      "reposts": 23,
+      "replies": 62,
+      "views": 60037,
+      "bookmarks": 10
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Whale Alert监测到23,016枚BTC（约10.7亿美元）从币安转入未知钱包。去向和用途未知，可能是交易所内部调拨或机构提币。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2129628838749507805",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 136,
+      "reposts": 12,
+      "replies": 18,
+      "views": 56141,
+      "bookmarks": 9
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "比特币出现反弹，大宇（@BTCdayu）称BTC当时已涨4.84%；Cointelegraph援引Glassnode称这轮反弹由现货买盘主导，期货交易者才刚开始跟进。",
+    "author": "@BTCdayu",
+    "url": "https://x.com/BTCdayu/status/2129535934861611213",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2129674991813718034"
+    ],
+    "metrics": {
+      "likes": 45,
+      "reposts": 3,
+      "replies": 26,
+      "views": 21152,
+      "bookmarks": 0
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "昨天早报提到的新钱包0x5d28（向Hyperliquid存入1450万USDC、20倍做多BTC）时机踩得准，不到24小时已浮盈超600万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2129558828492665293",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 307,
+      "reposts": 12,
+      "replies": 38,
+      "views": 59414,
+      "bookmarks": 23
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Phyrex（@PhyrexNi）评论特朗普发文把美国高利率归咎于美联储，认为加息恰恰发生在特朗普提名的新主席上任后，且通胀主因是对伊朗动武推高油价。特朗普原帖本次未直接核对。",
+    "author": "@PhyrexNi",
+    "url": "https://x.com/PhyrexNi/status/2129606636906172698",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 48,
+      "reposts": 2,
+      "replies": 27,
+      "views": 16331,
+      "bookmarks": 2
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，一名小红书网友11月11日在山姆购买的Member's Mark精选虾皮，经第三方检测检出金刚烷胺120微克/公斤，联系客服半个月未获回访。金刚烷胺早已被列为水产养殖禁用药。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129576600387932451",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 552,
+      "reposts": 82,
+      "replies": 119,
+      "views": 132439,
+      "bookmarks": 138
+    },
+    "why": "山姆是中产消费的代表性渠道，禁用兽药检出若属实将引发食品安全追责和退货潮。",
+    "verify": "网页搜索只找到Telegram频道与聚合站对同一说法的转载，未找到山姆官方回应或监管部门通报；检测报告真伪、送检批次均未核实。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "立场账号称，一名中国博主在布拉格旅游时，上前要求披着青天白日旗的台湾学生收起旗帜；视频传到Threads后当事台湾学生认领，引发两岸网友热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129592198198866294",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1231,
+      "reposts": 85,
+      "replies": 76,
+      "views": 160018,
+      "bookmarks": 132
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "美国之音：中情局局长拉特克利夫大体证实黄仁勋的中国籍情人黄乐与中国情报机构有关联，称已向国会高层简报，并说中国获取英伟达芯片的努力受到公众关注是好事。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2129607972284502248",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 88,
+      "reposts": 15,
+      "replies": 20,
+      "views": 20608,
+      "bookmarks": 17
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "德国之声：台湾九合一选举后，国民党守住双北，但丢掉台中、彰化、云林等六个县市；有评论认为北京借国共高层会晤影响选情的老办法已失灵，甚至产生反效果。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2129543878458134707",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 55,
+      "reposts": 7,
+      "replies": 19,
+      "views": 23935,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "AI博主转发的视频称，中国海军新舷号183舰亮相，与另外两艘舰组成远洋打击群，展示共112个垂发单元。原帖语气夸张，舰型和数据均未经官方核实。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2129483129585054178",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 489,
+      "reposts": 53,
+      "replies": 64,
+      "views": 88171,
+      "bookmarks": 90
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "联合早报：中国网络流行“弱者喝饮料，强者喝‘大水’（大瓶饮用水）”的段子，并拿马斯克调侃，反映年轻人控糖、省钱的消费心态。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2129584568495755602",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 48,
+      "reposts": 7,
+      "replies": 11,
+      "views": 38934,
+      "bookmarks": 20
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "以色列前总参谋长加迪·艾森科特宣布已组成新政府，并告知总统赫尔佐格；若获议会批准，在任时间最长的总理内塔尼亚胡将下台。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2129659185826808154",
+    "extra_urls": [
+      "https://x.com/KobeissiLetter/status/2129665027141480476",
+      "https://x.com/BBCWorld/status/2129680246400070081",
+      "https://x.com/Polymarket/status/2129666482762334510"
+    ],
+    "metrics": {
+      "likes": 4634,
+      "reposts": 655,
+      "replies": 140,
+      "views": 315660,
+      "bookmarks": 228
+    },
+    "why": "以色列政坛可能迎来近二十年最大更替，直接牵动加沙、伊朗和美以关系走向。",
+    "verify": "对照NBC、美联社、《卫报》直播和《华盛顿邮报》报道，核实艾森科特已宣布组阁、要提交议会表决；据NBC，其联盟约47席，需要阿拉伯政党从外部支持，所以“将取代内塔尼亚胡”这件事尚未完成，议会表决时间也未核实。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "路透社独家：美国国家安全局（NSA）正考虑全面限制AI公司用AI做密码学研究，包括要求从事敏感密码工作的人员持有安全许可、限制商业AI用户寻找加密漏洞，并让NSA优先获知相关发现。据Axios报道，OpenAI、Anthropic和谷歌认为只要投入足够算力就可能破解加密。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129672287645270101",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2129679954761982288",
+      "https://x.com/Polymarket/status/2129655111152746753"
+    ],
+    "metrics": {
+      "likes": 66,
+      "reposts": 30,
+      "replies": 12,
+      "views": 36952,
+      "bookmarks": 13
+    },
+    "why": "AI破解加密从企业声明升级为国家安全监管议题，可能限制AI公司的安全研究，也影响加密资产对量子/AI风险的定价。",
+    "verify": "对照路透社独家原文转载（Investing.com、雅虎、StreetInsider）及Hindustan Times，核实了“正在考虑”安全许可、限制商业用户找漏洞、NSA优先获知等内容；属于考虑中的方案，尚未出台；Axios关于三家公司认为能破解加密的说法只看到Polymarket转述，未读到Axios原文。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美股从北京时间周一上午10点（美东周日晚9点）起实行23/5交易：纳斯达克和NYSE Arca在美东晚9点到次日凌晨4点增设夜盘，每天只休市1小时。Cointelegraph调侃加密市场已经24/7交易了17年。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2129649886153085051",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2129659865937195159"
+    ],
+    "metrics": {
+      "likes": 3373,
+      "reposts": 353,
+      "replies": 73,
+      "views": 353266,
+      "bookmarks": 177
+    },
+    "why": "美股向全天候交易迈出一大步，亚洲时段可以直接交易美股，流动性和波动结构都会变化。",
+    "verify": "对照CNBC报道和纳斯达克23/5信息页，核实了美东12月6日（周日）晚9点开始、夜盘为晚9点到凌晨4点、晚8点到9点暂停1小时、NYSE主板本身不延长时段（NYSE上市股票在NYSE Arca夜盘交易）。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "据《纽约邮报》，为应付纽约市长曼达尼的“第二居所税”（pied-à-terre tax），富裕房主开始出租或出售房产，一位西村业主被征6.3万美元后，把价值2300万美元的联排别墅以每月6万美元出租。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2129652342983422426",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 3476,
+      "reposts": 147,
+      "replies": 238,
+      "views": 454130,
+      "bookmarks": 209
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "立场账号称，西班牙周日议会选举后，极右翼Vox领袖阿瓦斯卡尔把“再移民”（遣返非法移民等）作为与人民党费霍组阁的条件。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2129660396563001499",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1495,
+      "reposts": 243,
+      "replies": 21,
+      "views": 38212,
+      "bookmarks": 63
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "路透社：尼日利亚中部高原州一连串袭击的死亡人数升至80人（地方官员说法）；BBC称当地团体通报数十人遇难。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129619417772261701",
+    "extra_urls": [
+      "https://x.com/BBCWorld/status/2129627084884423113"
+    ],
+    "metrics": {
+      "likes": 155,
+      "reposts": 79,
+      "replies": 186,
+      "views": 197528,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "泽连斯基与英国防务大臣会见在英国Interflex项目受训的乌克兰飞行员，并讨论加强乌克兰防空；德国之声报道，泽连斯基另在采访中质问特朗普为何邀请普京而不邀请他出席在佛罗里达举行的G20峰会。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2129620476037128224",
+    "extra_urls": [
+      "https://x.com/dw_chinese/status/2129579239707947182",
+      "https://x.com/ZelenskyyUa/status/2129626545660764620"
+    ],
+    "metrics": {
+      "likes": 3178,
+      "reposts": 518,
+      "replies": 139,
+      "views": 102499,
+      "bookmarks": 51
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "台股周一早盘暴跌，加权指数盘中一度跌超2000点（约5%），最低约38,906点，台积电跌超4%，华硕、仁宝等AI服务器供应链股重挫。直接诱因是英伟达审查经台湾出货的芯片服务器是否违反美国出口管制，叠加上周五英伟达推迟提交季报。台湾经济部周日深夜称正与美方合作调查AI服务器经第三国非法转运至中国的情况。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129778886150119661",
+    "extra_urls": [
+      "https://focustaiwan.tw/business/202612070006",
+      "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+      "https://x.com/dmjk001/status/2129723032042389898"
+    ],
+    "metrics": {
+      "likes": 419,
+      "reposts": 48,
+      "replies": 29,
+      "views": 33753,
+      "bookmarks": 16
+    },
+    "why": "英伟达风波首次大规模传导到台湾供应链和亚洲股市，出口管制审查若扩大，会直接影响AI服务器出货节奏。",
+    "verify": "已对照中央社Focus Taiwan、Yahoo财经报道：盘中跌超2000点、最低38,905.65点、台积电跌超4%可核对；华硕、仁宝否认暂停出货。台湾经济部与美方联合调查的说法来自路透社转述（X上为低互动账号转发），未直接打开路透社原文。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "韩国电池巨头LG新能源（特斯拉、通用汽车的重要供应商）12月6日凌晨检测到外部网络攻击，疑似勒索软件，随即关闭系统，旗下全球11家生产子公司全部停产，正做安全检查后分阶段复工，复产时间未定。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129787895326367805",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2129761038296113209",
+      "https://en.yna.co.kr/view/AEN20261207004051320",
+      "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+    ],
+    "metrics": {
+      "likes": 273,
+      "reposts": 42,
+      "replies": 20,
+      "views": 24634,
+      "bookmarks": 28
+    },
+    "why": "全球主要动力电池厂整体停产，可能波及电动车供应链；也是近期AI辅助网络攻击、加密安全担忧背景下又一起重大工业网络事件。",
+    "verify": "已对照韩联社、美联社报道：全球11家生产子公司停产、疑似勒索软件、复工时间未定均可核对。攻击者身份和是否与AI工具有关，报道中没有说法。",
+    "tags": [
+      "今日优先看"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "黄仁勋风波新进展：据CBS新闻，FBI/司法部正调查黄乐（Alice Huang）是否违反《外国代理人登记法》或相关联邦法律，为外国政府行事而未登记或通报；该调查独立于此前涉及Megaspeed、AI芯片走私到中国的出口管制调查。她目前未被起诉。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129748487998984312",
+    "extra_urls": [
+      "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+      "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+    ],
+    "metrics": {
+      "likes": 231,
+      "reposts": 32,
+      "replies": 27,
+      "views": 37412,
+      "bookmarks": 14
+    },
+    "verify": "已对照CBS、CNBC报道，调查内容和“未被起诉”可核对。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Anthropic CEO达里奥·阿莫迪发文称，美国AI行业不应单方面暂停，但如果暂停是真正全球性、可核查且中国参与，他会支持，尽管他认为这不太可能；他更倾向用监管、芯片出口管制和反蒸馏等手段换取一到两年的安全研究时间。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129790160925585891",
+    "extra_urls": [
+      "https://darioamodei.com/post/we-must-pace-the-frontier"
+    ],
+    "metrics": {
+      "likes": 187,
+      "reposts": 21,
+      "replies": 82,
+      "views": 27586,
+      "bookmarks": 26
+    },
+    "verify": "已对照阿莫迪个人网站文章《We Must Pace the Frontier》及相关报道；Polymarket的概括省略了“不主张单方面暂停”的前提。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "上周声称AI已证明可攻破密码学、被指引发软件股和比特币抛售的Martin Shkreli改口：称那个结果来自一位与OpenAI有关联的数学家而非OpenAI员工，离实际破解“极其遥远”，大家可以无视。OpenAI研究员此前已否认OpenAI证明了P=BQP。有投资者在收集他的帖子，打算向SEC、CFTC等举报操纵市场。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2129757477470376075",
+    "extra_urls": [
+      "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+    ],
+    "metrics": {
+      "likes": 119,
+      "reposts": 10,
+      "replies": 34,
+      "views": 26293,
+      "bookmarks": 18
+    },
+    "verify": "Shkreli澄清和OpenAI否认有媒体报道可对照；原帖说他“道歉”、投资者准备举报，未独立核实。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Strategy的迈克尔·塞勒称“比特币今天是安全的”，所谓“量子迁移”是给持有者新的保护手段，不是强制迁移。这是本轮量子/AI破解加密担忧下的又一次大户表态。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2129750479697576399",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 379,
+      "reposts": 32,
+      "replies": 60,
+      "views": 30566,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Lookonchain：Forward Industries董事长、Solana早期投资人Kyle Samani关联的两个钱包（dogeftw.sol、kylesamani.sol）过去10天共向FalconX和Wintermute转入811,719枚SOL（约5310万美元），部分转账后提走约2545万USDC，疑似在卖出。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2129761631244836870",
+    "extra_urls": [
+      "https://cryptobriefing.com/kyle-samani-wallets-move-sol-falconx-wintermute/"
+    ],
+    "metrics": {
+      "likes": 137,
+      "reposts": 10,
+      "replies": 47,
+      "views": 40983,
+      "bookmarks": 17
+    },
+    "verify": "多家加密媒体引用同一链上数据；这些SOL是Samani个人还是Forward公司金库持有，尚未确认。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "立场账号称，12月6日广州一名小象超市配送员疑似精神崩溃，在路上随机拦截车辆、求司机撞他。视频引发对骑手劳动压力的讨论。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129758794767106128",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 191,
+      "reposts": 7,
+      "replies": 20,
+      "views": 33116,
+      "bookmarks": 17
+    },
+    "tags": [
+      "待核实"
+    ],
+    "verify": "仅有该账号视频，未见媒体报道，当事人身份和原因未核实。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "路透社：台湾陆委会主委邱垂正警告，若习近平在2027年底党代会取得第四个任期，北京可能加大对台施压，包括扩大海警巡逻、在护照和航线问题上向他国施压、扩大管辖权主张。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2129775459835519401",
+    "extra_urls": [
+      "https://theprint.in/world/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term/3119436/"
+    ],
+    "metrics": {
+      "likes": 22,
+      "reposts": 7,
+      "replies": 3,
+      "views": 32540,
+      "bookmarks": 1
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美军中央司令部初步评估：12月4日在霍尔木兹海峡附近坠毁的F-16战机，是被另一架美军飞机“错误瞄准”击落，属友军误击。事发时正面临伊朗革命卫队无人机和导弹威胁，飞行员弹射获救、状况良好，全面调查进行中。",
+    "author": "@BBCWorld",
+    "url": "https://x.com/BBCWorld/status/2129739574695866640",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2129736578775785979",
+      "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+    ],
+    "metrics": {
+      "likes": 210,
+      "reposts": 42,
+      "replies": 37,
+      "views": 77481,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "日本外汇储备降至15年来最低。据日本财务省数据，截至11月底约1.168万亿美元，延续9月以来创2011年以来新低的走势。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2129777046775804003",
+    "extra_urls": [
+      "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html"
+    ],
+    "metrics": {
+      "likes": 801,
+      "reposts": 144,
+      "replies": 28,
+      "views": 130073,
+      "bookmarks": 45
+    },
+    "verify": "财务省11月底数据和9月“2011年以来最低”的说法有公开数据对照。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "彭博社：知情人士称，美国拒绝了日本提出的在本土增产“爱国者”导弹的请求。",
+    "author": "@business",
+    "url": "https://x.com/business/status/2129723861423833316",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 265,
+      "reposts": 123,
+      "replies": 10,
+      "views": 75473,
+      "bookmarks": 56
+    }
   }
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "Whale Alert监测到23,016枚BTC（约10.7亿美元）从币安转入未知钱包。去向和用途未知，可能是交易所内部调拨或机构提币。",
-  "author": "@whale_alert",
-  "url": "https://x.com/whale_alert/status/2129628838749507805",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 136,
-   "reposts": 12,
-   "replies": 18,
-   "views": 56141,
-   "bookmarks": 9
-  },
-  "tags": [
-   "价值观察"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "比特币出现反弹，大宇（@BTCdayu）称BTC当时已涨4.84%；Cointelegraph援引Glassnode称这轮反弹由现货买盘主导，期货交易者才刚开始跟进。",
-  "author": "@BTCdayu",
-  "url": "https://x.com/BTCdayu/status/2129535934861611213",
-  "extra_urls": [
-   "https://x.com/Cointelegraph/status/2129674991813718034"
-  ],
-  "metrics": {
-   "likes": 45,
-   "reposts": 3,
-   "replies": 26,
-   "views": 21152,
-   "bookmarks": 0
-  }
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "昨天早报提到的新钱包0x5d28（向Hyperliquid存入1450万USDC、20倍做多BTC）时机踩得准，不到24小时已浮盈超600万美元。",
-  "author": "@lookonchain",
-  "url": "https://x.com/lookonchain/status/2129558828492665293",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 307,
-   "reposts": 12,
-   "replies": 38,
-   "views": 59414,
-   "bookmarks": 23
-  }
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "Phyrex（@PhyrexNi）评论特朗普发文把美国高利率归咎于美联储，认为加息恰恰发生在特朗普提名的新主席上任后，且通胀主因是对伊朗动武推高油价。特朗普原帖本次未直接核对。",
-  "author": "@PhyrexNi",
-  "url": "https://x.com/PhyrexNi/status/2129606636906172698",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 48,
-   "reposts": 2,
-   "replies": 27,
-   "views": 16331,
-   "bookmarks": 2
-  },
-  "tags": [
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国内形势",
-  "summary": "立场账号称，一名小红书网友11月11日在山姆购买的Member's Mark精选虾皮，经第三方检测检出金刚烷胺120微克/公斤，联系客服半个月未获回访。金刚烷胺早已被列为水产养殖禁用药。",
-  "author": "@whyyoutouzhele",
-  "url": "https://x.com/whyyoutouzhele/status/2129576600387932451",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 552,
-   "reposts": 82,
-   "replies": 119,
-   "views": 132439,
-   "bookmarks": 138
-  },
-  "why": "山姆是中产消费的代表性渠道，禁用兽药检出若属实将引发食品安全追责和退货潮。",
-  "verify": "网页搜索只找到Telegram频道与聚合站对同一说法的转载，未找到山姆官方回应或监管部门通报；检测报告真伪、送检批次均未核实。",
-  "tags": [
-   "立场账号",
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国内形势",
-  "summary": "立场账号称，一名中国博主在布拉格旅游时，上前要求披着青天白日旗的台湾学生收起旗帜；视频传到Threads后当事台湾学生认领，引发两岸网友热议。",
-  "author": "@whyyoutouzhele",
-  "url": "https://x.com/whyyoutouzhele/status/2129592198198866294",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 1231,
-   "reposts": 85,
-   "replies": 76,
-   "views": 160018,
-   "bookmarks": 132
-  },
-  "tags": [
-   "立场账号"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国内形势",
-  "summary": "美国之音：中情局局长拉特克利夫大体证实黄仁勋的中国籍情人黄乐与中国情报机构有关联，称已向国会高层简报，并说中国获取英伟达芯片的努力受到公众关注是好事。",
-  "author": "@VOAChinese",
-  "url": "https://x.com/VOAChinese/status/2129607972284502248",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 88,
-   "reposts": 15,
-   "replies": 20,
-   "views": 20608,
-   "bookmarks": 17
-  },
-  "tags": [
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国内形势",
-  "summary": "德国之声：台湾九合一选举后，国民党守住双北，但丢掉台中、彰化、云林等六个县市；有评论认为北京借国共高层会晤影响选情的老办法已失灵，甚至产生反效果。",
-  "author": "@dw_chinese",
-  "url": "https://x.com/dw_chinese/status/2129543878458134707",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 55,
-   "reposts": 7,
-   "replies": 19,
-   "views": 23935,
-   "bookmarks": 8
-  }
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国内形势",
-  "summary": "AI博主转发的视频称，中国海军新舷号183舰亮相，与另外两艘舰组成远洋打击群，展示共112个垂发单元。原帖语气夸张，舰型和数据均未经官方核实。",
-  "author": "@AYi_AInotes",
-  "url": "https://x.com/AYi_AInotes/status/2129483129585054178",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 489,
-   "reposts": 53,
-   "replies": 64,
-   "views": 88171,
-   "bookmarks": 90
-  },
-  "tags": [
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国内形势",
-  "summary": "联合早报：中国网络流行“弱者喝饮料，强者喝‘大水’（大瓶饮用水）”的段子，并拿马斯克调侃，反映年轻人控糖、省钱的消费心态。",
-  "author": "@zaobaosg",
-  "url": "https://x.com/zaobaosg/status/2129584568495755602",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 48,
-   "reposts": 7,
-   "replies": 11,
-   "views": 38934,
-   "bookmarks": 20
-  }
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "以色列前总参谋长加迪·艾森科特宣布已组成新政府，并告知总统赫尔佐格；若获议会批准，在任时间最长的总理内塔尼亚胡将下台。",
-  "author": "@spectatorindex",
-  "url": "https://x.com/spectatorindex/status/2129659185826808154",
-  "extra_urls": [
-   "https://x.com/KobeissiLetter/status/2129665027141480476",
-   "https://x.com/BBCWorld/status/2129680246400070081",
-   "https://x.com/Polymarket/status/2129666482762334510"
-  ],
-  "metrics": {
-   "likes": 4634,
-   "reposts": 655,
-   "replies": 140,
-   "views": 315660,
-   "bookmarks": 228
-  },
-  "why": "以色列政坛可能迎来近二十年最大更替，直接牵动加沙、伊朗和美以关系走向。",
-  "verify": "对照NBC、美联社、《卫报》直播和《华盛顿邮报》报道，核实艾森科特已宣布组阁、要提交议会表决；据NBC，其联盟约47席，需要阿拉伯政党从外部支持，所以“将取代内塔尼亚胡”这件事尚未完成，议会表决时间也未核实。"
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "路透社独家：美国国家安全局（NSA）正考虑全面限制AI公司用AI做密码学研究，包括要求从事敏感密码工作的人员持有安全许可、限制商业AI用户寻找加密漏洞，并让NSA优先获知相关发现。据Axios报道，OpenAI、Anthropic和谷歌认为只要投入足够算力就可能破解加密。",
-  "author": "@Reuters",
-  "url": "https://x.com/Reuters/status/2129672287645270101",
-  "extra_urls": [
-   "https://x.com/spectatorindex/status/2129679954761982288",
-   "https://x.com/Polymarket/status/2129655111152746753"
-  ],
-  "metrics": {
-   "likes": 66,
-   "reposts": 30,
-   "replies": 12,
-   "views": 36952,
-   "bookmarks": 13
-  },
-  "why": "AI破解加密从企业声明升级为国家安全监管议题，可能限制AI公司的安全研究，也影响加密资产对量子/AI风险的定价。",
-  "verify": "对照路透社独家原文转载（Investing.com、雅虎、StreetInsider）及Hindustan Times，核实了“正在考虑”安全许可、限制商业用户找漏洞、NSA优先获知等内容；属于考虑中的方案，尚未出台；Axios关于三家公司认为能破解加密的说法只看到Polymarket转述，未读到Axios原文。"
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "美股从北京时间周一上午10点（美东周日晚9点）起实行23/5交易：纳斯达克和NYSE Arca在美东晚9点到次日凌晨4点增设夜盘，每天只休市1小时。Cointelegraph调侃加密市场已经24/7交易了17年。",
-  "author": "@spectatorindex",
-  "url": "https://x.com/spectatorindex/status/2129649886153085051",
-  "extra_urls": [
-   "https://x.com/Cointelegraph/status/2129659865937195159"
-  ],
-  "metrics": {
-   "likes": 3373,
-   "reposts": 353,
-   "replies": 73,
-   "views": 353266,
-   "bookmarks": 177
-  },
-  "why": "美股向全天候交易迈出一大步，亚洲时段可以直接交易美股，流动性和波动结构都会变化。",
-  "verify": "对照CNBC报道和纳斯达克23/5信息页，核实了美东12月6日（周日）晚9点开始、夜盘为晚9点到凌晨4点、晚8点到9点暂停1小时、NYSE主板本身不延长时段（NYSE上市股票在NYSE Arca夜盘交易）。"
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "据《纽约邮报》，为应付纽约市长曼达尼的“第二居所税”（pied-à-terre tax），富裕房主开始出租或出售房产，一位西村业主被征6.3万美元后，把价值2300万美元的联排别墅以每月6万美元出租。",
-  "author": "@unusual_whales",
-  "url": "https://x.com/unusual_whales/status/2129652342983422426",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 3476,
-   "reposts": 147,
-   "replies": 238,
-   "views": 454130,
-   "bookmarks": 209
-  },
-  "tags": [
-   "待核实"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "立场账号称，西班牙周日议会选举后，极右翼Vox领袖阿瓦斯卡尔把“再移民”（遣返非法移民等）作为与人民党费霍组阁的条件。",
-  "author": "@visegrad24",
-  "url": "https://x.com/visegrad24/status/2129660396563001499",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 1495,
-   "reposts": 243,
-   "replies": 21,
-   "views": 38212,
-   "bookmarks": 63
-  },
-  "tags": [
-   "立场账号"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "路透社：尼日利亚中部高原州一连串袭击的死亡人数升至80人（地方官员说法）；BBC称当地团体通报数十人遇难。",
-  "author": "@Reuters",
-  "url": "https://x.com/Reuters/status/2129619417772261701",
-  "extra_urls": [
-   "https://x.com/BBCWorld/status/2129627084884423113"
-  ],
-  "metrics": {
-   "likes": 155,
-   "reposts": 79,
-   "replies": 186,
-   "views": 197528,
-   "bookmarks": 19
-  }
- },
- {
-  "date": "2026-12-07",
-  "edition": "早报",
-  "category": "国际形势",
-  "summary": "泽连斯基与英国防务大臣会见在英国Interflex项目受训的乌克兰飞行员，并讨论加强乌克兰防空；德国之声报道，泽连斯基另在采访中质问特朗普为何邀请普京而不邀请他出席在佛罗里达举行的G20峰会。",
-  "author": "@ZelenskyyUa",
-  "url": "https://x.com/ZelenskyyUa/status/2129620476037128224",
-  "extra_urls": [
-   "https://x.com/dw_chinese/status/2129579239707947182",
-   "https://x.com/ZelenskyyUa/status/2129626545660764620"
-  ],
-  "metrics": {
-   "likes": 3178,
-   "reposts": 518,
-   "replies": 139,
-   "views": 102499,
-   "bookmarks": 51
-  }
- }
 ]
