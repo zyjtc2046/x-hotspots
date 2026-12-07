@@ -1,0 +1,524 @@
+[
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "MiniMax 发布 MFlashKV 研究：把推理时最占显存的 KV Cache 从昂贵的 HBM 挪到便宜的 SSD，称存储成本降低约160倍、生成速度不降；用国产 SSD 可降本99.4%，已适配华为昇腾950DT。",
+  "author": "@op7418",
+  "url": "https://x.com/op7418/status/2129974520618561947",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 167,
+   "reposts": 12,
+   "replies": 26,
+   "views": 25453,
+   "bookmarks": 78
+  },
+  "time": "12-08 00:21 上海",
+  "heat": 441,
+  "why": "KV Cache 是长上下文推理的主要显存/成本瓶颈，若属实将明显压低推理成本，并利好国产算力链、冲击 HBM 需求叙事。",
+  "verify": "只对照了歸藏原帖的转述；160倍、99.4%等数字来自帖子，没有看到 MiniMax 官方论文或第三方复现，待核实。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "黄仁勋风波继续：美国副总统万斯确认黄仁勋没有受到联邦调查；另据新公开的众议院证词笔录，英伟达总法律顾问 Tim Teter 谈到黄仁勋带个人设备去中国时说“不知道他在想什么”（Teter 自己去中国用另一部手机）；CBS 称英伟达2020年曾与北京达成“秘密协议”，继续向中国市场供应 GPU 加速卡。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130040127389077728",
+  "extra_urls": [
+   "https://x.com/Cointelegraph/status/2130017226493190293",
+   "https://x.com/unusual_whales/status/2130048570103591391",
+   "https://x.com/Cointelegraph/status/2130027287374373139"
+  ],
+  "metrics": {
+   "likes": 321,
+   "reposts": 19,
+   "replies": 42,
+   "views": 28699,
+   "bookmarks": 9
+  },
+  "time": "12-08 04:41 上海",
+  "heat": 589
+ },
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "宝玉梳理 Agent 技术栈分工：MCP 统一工具调用标准，Skill 补 LLM 专业技能，Artifacts 解决“所见即所得”编辑和人与 Agent 协作的问题，并展开举例。",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2129962742786277793",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 181,
+   "reposts": 28,
+   "replies": 33,
+   "views": 17231,
+   "bookmarks": 244
+  },
+  "time": "12-07 23:34 上海",
+  "heat": 632,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "小互说后悔花4万多买 48G M5 Max 触摸屏版 MacBook 16 Pro，大部分服务其实跑在一台 24G 的 Mac mini 上，笔记本几乎成了移动显示器，建议别走弯路。评论区讨论本地跑 Agent 的硬件选择。",
+  "author": "@xiaohu",
+  "url": "https://x.com/xiaohu/status/2129872159195730309",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 329,
+   "reposts": 7,
+   "replies": 129,
+   "views": 115460,
+   "bookmarks": 126
+  },
+  "time": "12-07 17:34 上海",
+  "heat": 1267
+ },
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "qinbafrank：美股盘前半导体跌、大科技涨，大概率是因为彭博行业研究（Bloomberg Intelligence）发布报告下调 CoreWeave、Nebius 等新云（Neocloud）公司。",
+  "author": "@qinbafrank",
+  "url": "https://x.com/qinbafrank/status/2129929678760861722",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 82,
+   "reposts": 6,
+   "replies": 19,
+   "views": 21247,
+   "bookmarks": 28
+  },
+  "time": "12-07 21:23 上海",
+  "heat": 260
+ },
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "数学家 Steven Strogatz 预测，AI 最终几乎能解决人类能提出的任何数学问题。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130036414721171621",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 558,
+   "reposts": 23,
+   "replies": 57,
+   "views": 30310,
+   "bookmarks": 24
+  },
+  "time": "12-08 04:27 上海",
+  "heat": 940
+ },
+ {
+  "date": "2026-12-08",
+  "category": "AI",
+  "summary": "The Information：谷歌新的 Gemini 4 系列正在赢得企业客户，让谷歌在几个月前还被看衰之后重回与 Anthropic、OpenAI 的竞争，但谷歌仍有不少差距要追。",
+  "author": "@theinformation",
+  "url": "https://x.com/theinformation/status/2129976763249795289",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 123,
+   "reposts": 10,
+   "replies": 12,
+   "views": 13912,
+   "bookmarks": 23
+  },
+  "time": "12-08 00:30 上海",
+  "heat": 260,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "CZ 称过去一个月左右几乎每天定投买入比特币（用脚本/Agent 执行），不卖、不加杠杆、只买现货，现在稳定币已经用完。",
+  "author": "@cz_binance",
+  "url": "https://x.com/cz_binance/status/2129991207699038610",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 10338,
+   "reposts": 789,
+   "replies": 639,
+   "views": 768104,
+   "bookmarks": 440
+  },
+  "time": "12-08 01:27 上海",
+  "heat": 18559,
+  "why": "BTC 刚因量子担忧跌到两年低点，币安创始人公开说自己在底部持续加仓，是当天最热的加密帖，可能影响散户情绪。",
+  "verify": "直接读了 CZ 本人原帖；具体买入数量和均价他没有披露，无法核实。"
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "CoinDesk：币安把24.86万枚 BTC（约117亿美元）转到全新地址，作为量子安全预防措施，目的是隐藏未来量子计算机可能攻击的已暴露公钥。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2129923002829549587",
+  "extra_urls": [
+   "https://x.com/spectatorindex/status/2130030744026407294"
+  ],
+  "metrics": {
+   "likes": 206,
+   "reposts": 31,
+   "replies": 72,
+   "views": 35267,
+   "bookmarks": 9
+  },
+  "time": "12-07 20:56 上海",
+  "heat": 591,
+  "why": "这是头部交易所第一次大规模为量子风险迁移币，说明“量子破解加密”的担忧已经从讨论变成实际操作；FT 也称美国企业正在抓紧评估 AI 带来的加密风险。",
+  "verify": "对照了 CoinDesk 原帖和 spectatorindex 转述的 FT 报道（后者只讲企业评估风险）；本次抓取中没看到币安官方声明或链上逐笔数据，数量和“量子防护”这个动机待核实。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "Avalanche 发布可运行的抗量子签名验证技术概念验证（PoC）。继昨天 XRP Ledger 测试网试验之后，又一条公链跟进抗量子方案。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130019736939327786",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 311,
+   "reposts": 61,
+   "replies": 35,
+   "views": 29791,
+   "bookmarks": 11
+  },
+  "time": "12-08 03:20 上海",
+  "heat": 657
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "纽交所母公司 ICE 开始接受 Circle 的 USDC 作为期货保证金，背景是华尔街延长交易时间。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2129985390748533196",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 205,
+   "reposts": 38,
+   "replies": 32,
+   "views": 31075,
+   "bookmarks": 17
+  },
+  "time": "12-08 01:04 上海",
+  "heat": 540
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "Strategy（迈克尔·塞勒）在量子恐慌抛售中以均价48,270美元买入500枚 BTC，总持仓约85.3万枚；同时 BTC 跌到两年低点。吴说补充：Strategy 还用2.927亿美元 MSTR 增发所得回购 STRC。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2129946599505944577",
+  "extra_urls": [
+   "https://x.com/WuBlockchain/status/2129925537116111159"
+  ],
+  "metrics": {
+   "likes": 108,
+   "reposts": 19,
+   "replies": 25,
+   "views": 27896,
+   "bookmarks": 8
+  },
+  "time": "12-07 22:30 上海",
+  "heat": 331,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "Lookonchain：贝莱德 ETF 单日净流出11,179枚 BTC（5.22亿美元）和42,341枚 ETH；12月7日全部比特币 ETF 单日净流出16,468枚 BTC（约7.68亿美元），7日累计净流出34,888枚。",
+  "author": "@lookonchain",
+  "url": "https://x.com/lookonchain/status/2129941663774818385",
+  "extra_urls": [
+   "https://x.com/lookonchain/status/2129942560009552334"
+  ],
+  "metrics": {
+   "likes": 352,
+   "reposts": 22,
+   "replies": 32,
+   "views": 54186,
+   "bookmarks": 9
+  },
+  "time": "12-07 22:10 上海",
+  "heat": 733
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "Lookonchain：与 Lido 联合创始人、以太坊早期投资人 Konstantin Lomashuk 有关的钱包买入2,980万枚 STRK（约176万美元）。",
+  "author": "@lookonchain",
+  "url": "https://x.com/lookonchain/status/2129919170729177124",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 408,
+   "reposts": 48,
+   "replies": 47,
+   "views": 74764,
+   "bookmarks": 47
+  },
+  "time": "12-07 20:41 上海",
+  "heat": 1022
+ },
+ {
+  "date": "2026-12-08",
+  "category": "Crypto",
+  "summary": "Whale Alert 连续监测到至少6个沉睡约17年（2009年挖出）、各含50枚 BTC 的地址被激活。在量子担忧发酵的时候，中本聪时代的老币集中苏醒，值得关注。",
+  "author": "@whale_alert",
+  "url": "https://x.com/whale_alert/status/2130023595606687949",
+  "extra_urls": [
+   "https://x.com/whale_alert/status/2130021113304395918",
+   "https://x.com/whale_alert/status/2130022924882944016",
+   "https://x.com/whale_alert/status/2130016832232870008",
+   "https://x.com/whale_alert/status/2130016504909279643",
+   "https://x.com/whale_alert/status/2130022747430416870"
+  ],
+  "metrics": {
+   "likes": 68,
+   "reposts": 6,
+   "replies": 9,
+   "views": 40654,
+   "bookmarks": 3
+  },
+  "time": "12-08 03:36 上海",
+  "heat": 309,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国内形势",
+  "summary": "新华社发布：中共中央决定，国务院副总理张国清兼任上海市委书记（接替被查的陈吉宁，昨天晚报已报道）。博主 @MrJiangLife 的帖子近百万浏览，另称张国清还兼任上海警备区党委第一书记、“仅兼任过渡”，这一点未经官方证实。",
+  "author": "@MrJiangLife",
+  "url": "https://x.com/MrJiangLife/status/2129871286197202977",
+  "extra_urls": [
+   "https://x.com/dw_chinese/status/2129893431522791662"
+  ],
+  "metrics": {
+   "likes": 699,
+   "reposts": 47,
+   "replies": 49,
+   "views": 997454,
+   "bookmarks": 380
+  },
+  "time": "12-07 17:31 上海",
+  "heat": 6243,
+  "why": "政治局委员、副总理兼任直辖市一把手非常少见，说明上海人事是临时安排，后面谁正式接任值得盯。",
+  "verify": "兼任上海市委书记已对照德国之声转述的新华社消息核实；“警备区第一书记”“仅过渡”只有网传说法，未核实。",
+  "tags": [
+   "值得收藏",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国内形势",
+  "summary": "立场账号发布网友投稿：12月6日四川成都简阳一家家庭茶馆疑似发生报复社会的持刀伤人事件，据称“当场砍死四人”。没有看到官方通报。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2129983178454487335",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 290,
+   "reposts": 28,
+   "replies": 34,
+   "views": 47592,
+   "bookmarks": 88
+  },
+  "time": "12-08 00:55 上海",
+  "heat": 732,
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国内形势",
+  "summary": "立场账号称，12月7日珠海航展开幕，空军展示 J-35A 时能见度极差，官媒说它上演“物理隐身”，被网友集体调侃雾霾严重。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2129933948570784074",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 283,
+   "reposts": 11,
+   "replies": 28,
+   "views": 57811,
+   "bookmarks": 36
+  },
+  "time": "12-07 21:40 上海",
+  "heat": 681,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国内形势",
+  "summary": "澳洲异见人士 Drew Pavlou 转发视频：一名住在中国的美国共产主义者称中国是自由社会，紧接着又承认中共会因批评习近平抓人，还说这是好事，因为批评习近平的话都不是真的。",
+  "author": "@DrewPavlou",
+  "url": "https://x.com/DrewPavlou/status/2129756475438604416",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1662,
+   "reposts": 175,
+   "replies": 83,
+   "views": 99588,
+   "bookmarks": 168
+  },
+  "time": "12-07 09:54 上海",
+  "heat": 2309
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国内形势",
+  "summary": "人民日报英文版：中共中央12月4日在北京召开党外人士座谈会，习近平主持，听取对经济工作的意见建议（12月7日政治局会议刚研究了2027年经济工作）。",
+  "author": "@PDChina",
+  "url": "https://x.com/PDChina/status/2129840836745834851",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 17,
+   "reposts": 5,
+   "replies": 0,
+   "views": 4209,
+   "bookmarks": 1
+  },
+  "time": "12-07 15:30 上海",
+  "heat": 42,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "据以色列第12频道报道，特朗普上周拒绝接听内塔尼亚胡的电话。背景是艾森科特宣布组成新政府，内塔尼亚胡可能下台。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130037950926999710",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1496,
+   "reposts": 171,
+   "replies": 74,
+   "views": 138062,
+   "bookmarks": 69
+  },
+  "time": "12-08 04:33 上海",
+  "heat": 2873,
+  "why": "如果属实，说明美以领导人关系明显降温，会影响以色列政局变化和对伊朗行动上的美以协调。",
+  "verify": "只看到 spectatorindex 转述第12频道的报道，白宫和以方没有回应，未核实。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "阿联酋总统宣布免除1,316名公民共1.23亿美元的债务，以“减轻公民财务负担”。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130024493662060595",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 2288,
+   "reposts": 203,
+   "replies": 58,
+   "views": 283332,
+   "bookmarks": 192
+  },
+  "time": "12-08 03:39 上海",
+  "heat": 4561
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "据 NBC，白宫证实把 TikTok 为和解儿童隐私案支付的3亿美元，用来资助特朗普的250英尺凯旋门等华盛顿项目；这笔钱进了国家公园管理局的账户，没有进财政部。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2130033102042833338",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1666,
+   "reposts": 203,
+   "replies": 99,
+   "views": 149559,
+   "bookmarks": 106
+  },
+  "time": "12-08 04:14 上海",
+  "heat": 3182
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "据美联社，纽约地铁站一名厨师被殴打致死案中，17岁嫌疑人被以谋杀罪起诉。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2130026787224907965",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 4116,
+   "reposts": 133,
+   "replies": 81,
+   "views": 242357,
+   "bookmarks": 61
+  },
+  "time": "12-08 03:48 上海",
+  "heat": 5797
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "泽连斯基与英国外交大臣米利班德通话，讨论怎样迫使俄罗斯结束战争，包括继续打击俄罗斯“影子舰队”和规避制裁，以及在冻结资产问题上加大施压。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2130036182272688582",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 932,
+   "reposts": 147,
+   "replies": 89,
+   "views": 54014,
+   "bookmarks": 11
+  },
+  "time": "12-08 04:26 上海",
+  "heat": 1647
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "联合早报：韩国候任行政安全部长韩俊镐被曝曾说新加坡是“世界上最肮脏的种族聚在一起生活”的国家、“新加坡人没那么聪明”，引发新加坡网民愤怒。",
+  "author": "@zaobaosg",
+  "url": "https://x.com/zaobaosg/status/2129947063303442651",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 77,
+   "reposts": 12,
+   "replies": 36,
+   "views": 42633,
+   "bookmarks": 18
+  },
+  "time": "12-07 22:32 上海",
+  "heat": 395
+ },
+ {
+  "date": "2026-12-08",
+  "category": "国际形势",
+  "summary": "美联社：最后几位在世的纳瓦霍族密码通讯员之一 Thomas Begay 去世。二战期间美国海军陆战队招募了约400名纳瓦霍人，用纳瓦霍语编写密码。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2130042685956182112",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 215,
+   "reposts": 77,
+   "replies": 16,
+   "views": 34203,
+   "bookmarks": 12
+  },
+  "time": "12-08 04:52 上海",
+  "heat": 594
+ }
+]
