@@ -712,5 +712,185 @@
       "views": 75473,
       "bookmarks": 56
     }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "中共中央决定，中央政治局委员、国务院副总理张国清兼任上海市委书记，接替11月24日因涉嫌严重违纪违法落马的陈吉宁。12月7日上海市召开领导干部会议，中组部部长石泰峰到会宣布。任命使用“兼任”而非“调任”，目前尚未宣布他卸任副总理职务。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2129891167823130965",
+    "extra_urls": [
+      "https://www.news.cn/politics/20261207/d21bef484338479382869749ad8d8bcc/c.html",
+      "https://x.com/SCMPNews/status/2129881823282925902",
+      "https://www.zaobao.com.sg/news/china/story20261207-10118391"
+    ],
+    "metrics": {
+      "likes": 79,
+      "reposts": 3,
+      "replies": 11,
+      "views": 23545,
+      "bookmarks": 4
+    },
+    "why": "陈吉宁落马后上海书记悬空近两周，由政治局委员、副总理“兼任”补位，是二十届政治局委员落马后的关键安排，也牵动二十一大前的人事布局。",
+    "verify": "对照新华社12月7日通稿和英语稿，核实了中央决定、上海领导干部会议及石泰峰到会宣布、张国清简历；任命用“兼任”也与原文一致。陈吉宁11月24日被查已有官方通报。联合早报、南华早报、香港电台报道一致。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "彭博社：软银集团五年期信用违约互换（CDS）升至约585个基点，为2009年8月以来最高，因市场担心OpenAI营收增速放缓会影响软银收回对人工智能的巨额押注。据《华尔街日报》上周报道，OpenAI年化收入11月底仍约500亿美元，与两个月前基本持平，比其四季度内部预期低约20%。软银股价较今年6月高点已下跌约60%。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129822715397681478",
+    "extra_urls": [
+      "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/"
+    ],
+    "metrics": {
+      "likes": 362,
+      "reposts": 43,
+      "replies": 38,
+      "views": 43656,
+      "bookmarks": 24
+    },
+    "why": "软银是OpenAI最重的财务后盾之一，CDS升至十余年高位，说明市场已在给“AI营收放缓会传导到重仓投资者融资成本”定价，可能影响后续AI融资和上市预期。",
+    "verify": "对照《日本时报》12月7日转载的彭博报道，核实了五年期CDS约585个基点、为2009年8月以来最高、11月25日已升破500个基点；OpenAI年化收入约500亿美元、比四季度内部预期低约20%，出处是彭博转述《华尔街日报》上周报道，本次未打开WSJ原文。软银股价较6月高点下跌约60%为彭博数据。"
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "中共中央政治局12月7日召开会议，分析研究2027年经济工作。会议强调把实施扩大内需战略和就业优先战略摆在突出位置，实施更加积极有效的财政政策和适度宽松的货币政策；并要求推动消费扩容提质、促进投资止跌回稳，努力稳住房地产市场，完善资本市场稳市机制。",
+    "author": "@ChineseWSJ",
+    "url": "https://x.com/ChineseWSJ/status/2129856039390507207",
+    "extra_urls": [
+      "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm"
+    ],
+    "metrics": {
+      "likes": 30,
+      "reposts": 3,
+      "replies": 4,
+      "views": 19127,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "《纽约时报》起底黄乐丈夫康伟，称他是这对夫妇商业帝国的金融大脑，曾在斐讯债务危机后脱身并转向数据中心业务。美国情报官员认为，康伟与中国国家安全部的接触比黄乐更密切。报道援引三名知情人士称，康伟今年早些时候曾被中国警方拘留；财新此前称他因涉嫌操纵股市在春节前后被采取刑事强制措施，《华尔街日报》则称他后来已获释。目前下落仍不明确。",
+    "author": "@nytchinese",
+    "url": "https://x.com/nytchinese/status/2129863783799808097",
+    "extra_urls": [
+      "https://cn.nytimes.com/business/20261207/alice-huang-husband-nvidia/"
+    ],
+    "metrics": {
+      "likes": 58,
+      "reposts": 14,
+      "replies": 18,
+      "views": 18570,
+      "bookmarks": 20
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "XRP Ledger Foundation在测试网AlphaNet上成功试验抗量子签名（包括ML-DSA-44和UOV），轮换验证节点时未中断网络运行和支付，主网暂未改动。下一步计划测试Falcon算法。这是本轮量子/AI破解加密担忧下，一条公链的实际迁移演练。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2129871279188586683",
+    "extra_urls": [
+      "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
+    ],
+    "metrics": {
+      "likes": 586,
+      "reposts": 124,
+      "replies": 55,
+      "views": 38999,
+      "bookmarks": 27
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Kairos Research：自12月3日以来，沉睡至少7年的比特币钱包共转出43,079枚BTC（约20亿美元），连续三天出现大量唤醒；但追踪最多十跳后，只有约9.7%（4,181枚）流入交易所，其余大多仍在未识别钱包中。研究认为这更像是重整仓位，而不是集中抛售。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2129848704525902098",
+    "extra_urls": [
+      "https://cryptobriefing.com/dormant-bitcoin-reactivated-kairos-research/"
+    ],
+    "metrics": {
+      "likes": 218,
+      "reposts": 44,
+      "replies": 65,
+      "views": 37487,
+      "bookmarks": 16
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "CoinDesk独家：英国劳埃德银行（Lloyds，约2800万客户）已进入英国金融行为监管局（FCA）加密资产登记名单，并推出面向机构和公司客户的区块链钱包，用于代币化存款和货币市场基金。FCA与英格兰银行同时公布代币化路线图，拟于2028年中形成较成型的代币化证券制度。登记本身是在现行反洗钱规则下完成的，并不等于已获得2027年新监管框架下的全部许可。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2129874260902793517",
+    "extra_urls": [
+      "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+      "https://x.com/Cointelegraph/status/2129890700770656461",
+      "https://x.com/Cointelegraph/status/2129886545511362766"
+    ],
+    "metrics": {
+      "likes": 190,
+      "reposts": 36,
+      "replies": 43,
+      "views": 28460,
+      "bookmarks": 17
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "德国西部广播公司（WDR）报道，德国联邦情报局（BND）已成立“目标选定”（Targeting）小组；一旦新的情报法于2027年1月1日生效，该机构将可以向乌克兰提供俄罗斯境内军事目标的坐标（此前只能共享乌境内目标）。BND还计划向乌克兰派出人员，与乌克兰无人机和网络部队协作，并可能临时抽调德国联邦国防军网络信息部队士兵。BND对相关计划拒绝置评。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2129813949923139978",
+    "extra_urls": [
+      "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+      "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/"
+    ],
+    "metrics": {
+      "likes": 1041,
+      "reposts": 341,
+      "replies": 98,
+      "views": 82287,
+      "bookmarks": 201
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "《日本时报》：在有报道称一名涉嫌在日本采购导弹和无人机零部件的俄罗斯情报人员仍在日本之后，日方表示将加强情报能力。该人据报于8月返回日本，警方仍在监控。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2129809126041727207",
+    "extra_urls": [
+      "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-intelligence-russia-spy-report/"
+    ],
+    "metrics": {
+      "likes": 254,
+      "reposts": 23,
+      "replies": 9,
+      "views": 37832,
+      "bookmarks": 26
+    }
   }
 ]
