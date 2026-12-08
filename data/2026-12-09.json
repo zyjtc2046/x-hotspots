@@ -1,0 +1,382 @@
+[
+ {
+  "date": "2026-12-09",
+  "category": "AI",
+  "summary": "Anthropic 官方：研究星系的博士生 Nolan Koblischke 用 Claude 在公开望远镜档案中发现一颗新的矮行星候选体。太阳系海王星以外、直径大于约500公里的天体此前只发现了几十个。",
+  "author": "@AnthropicAI",
+  "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+  "extra_urls": [
+   "https://x.com/Polymarket/status/2130389953096126953"
+  ],
+  "metrics": {
+   "likes": 6125,
+   "reposts": 566,
+   "replies": 316,
+   "views": 366601,
+   "bookmarks": 867
+  },
+  "time": "12-09 03:15 上海",
+  "heat": 11085,
+  "why": "这是前沿模型直接参与天文发现的官方案例，热度在本轮 AI 帖中仅次于马斯克的观点帖。",
+  "verify": "对照了 Anthropic 研究页（2026-12-08）和 Scientific American：确认是“矮行星候选体”，由 MIT 团队与该博士生分别在公开档案中发现。候选体直径约520–1300公里、约冥王星三分之一等尺寸来自媒体和论文转述，Anthropic 原帖未写尺寸。尚未看到国际天文学联合会正式命名。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "AI",
+  "summary": "Google 发布图像模型 Nano Banana 3，主攻精细改图：可点选或用提示词只改画面中的一个物体，支持拆图层、透明 PNG 和可编辑 SVG。宝玉称 Gemini App 免费可用，API 价格与上一代相同。",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2130369392919900410",
+  "extra_urls": [
+   "https://x.com/op7418/status/2130349507137482899"
+  ],
+  "metrics": {
+   "likes": 49,
+   "reposts": 5,
+   "replies": 12,
+   "views": 7054,
+   "bookmarks": 36
+  },
+  "time": "12-09 02:30 上海",
+  "heat": 148,
+  "why": "谷歌官方发布的新图像模型，中文 AI 博主在讲可控编辑、图层和 SVG 输出，属于可上手的产品更新。",
+  "verify": "对照了 Google 官方博客《Introducing Nano Banana 3》（2026-12-08）和 Ars Technica：确认发布，并提到对象级编辑、图层、透明背景。Gemini App 是否免费、API 是否与上一代同价，来自宝玉帖，官方定价页本次未逐项核对。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "AI",
+  "summary": "Polymarket 称微软的“AI CEO”呼吁各国政府为 AI 能聪明到什么程度设定法律上限。微软 12 月 8 日发布文章《AI safety can't wait》，主张政府界定 AI 发展的安全边界。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130395187562397985",
+  "extra_urls": [
+   "https://x.com/VOAChinese/status/2130387425604112493"
+  ],
+  "metrics": {
+   "likes": 421,
+   "reposts": 52,
+   "replies": 114,
+   "views": 42992,
+   "bookmarks": 47
+  },
+  "time": "12-09 04:12 上海",
+  "heat": 1048,
+  "why": "大型科技公司公开要求政府给前沿 AI 能力设法律边界，和此前行业内部的安全争论是同一条线。",
+  "verify": "对照了微软官方博客（2026-12-08）和美国之音中文：发声者是微软总裁布拉德·史密斯，他呼吁各国在 2027 年采取集体行动加强监管，并建议美国立法要求最先进模型接受强制安全测试。Polymarket 写成“Microsoft's AI CEO”，职务不准确。具体“聪明程度上限”的法律条文未见。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "AI",
+  "summary": "美国司法部公布替代起诉书：指控中国商人 Shuwei “Sam” Shao 与超微电脑（Super Micro）联合创始人 Wally Liaw、前销售经理 Steven Chang 等人合谋，把装有英伟达 GPU 的服务器转运到中国。FT 和路透都点名新加坡公司 Megaspeed。",
+  "author": "@FT",
+  "url": "https://x.com/FT/status/2130406108988633403",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2130404564146778267"
+  ],
+  "metrics": {
+   "likes": 25,
+   "reposts": 18,
+   "replies": 4,
+   "views": 13284,
+   "bookmarks": 3
+  },
+  "time": "12-09 04:56 上海",
+  "heat": 148,
+  "why": "出口管制案件出现新的替代起诉书，把 Megaspeed 和超微电脑人员写进同一条转运链条，是黄仁勋/英伟达对华芯片风波的执法进展。",
+  "verify": "对照了美国司法部新闻稿、路透和 AP（均为 2026-12-08）：三人被控合谋转运美国技术到中国；司法部称涉及超过 25 亿美元的超微服务器。帖子互动不高，因是司法部一手起诉而收入，标价值观察。个人是否认罪、涉案服务器最终去向未核实。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "Crypto",
+  "summary": "CoinDesk：XRP Ledger 基金会五天内测试了三种抗量子签名（ML-DSA-44、UOV，以及最新的 Falcon），目标是在 2027 年前选定一种。尚未做决定，主网未改动。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2130279360242348256",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1231,
+   "reposts": 246,
+   "replies": 66,
+   "views": 81524,
+   "bookmarks": 65
+  },
+  "time": "12-08 20:32 上海",
+  "heat": 2382,
+  "why": "抗量子迁移仍是币圈主线。这是 12 月 7 日晚报所写“下一步测试 Falcon”之后的进展。",
+  "verify": "对照了 CoinDesk 12 月 8 日报道：确认基金会在测试网测试 Falcon，主网未动、尚未选定方案。部分二手报道把 Falcon 测试写在 12 月 7 日，具体测试日期以基金会记录为准，本次未再打开基金会页面逐条核对。"
+ },
+ {
+  "date": "2026-12-09",
+  "category": "Crypto",
+  "summary": "Cointelegraph：有人在链上广播伪造的比特币交易数据，试图表现成在移动中本聪早期持仓。比特币研究者 Mononaut 确认这些签名验证失败。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130371888803201219",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 420,
+   "reposts": 48,
+   "replies": 57,
+   "views": 56294,
+   "bookmarks": 40
+  },
+  "time": "12-09 02:40 上海",
+  "heat": 944,
+  "why": "在量子和老币苏醒的讨论里，伪造“移动中本聪币”的链上数据容易被误读成真的被动用。",
+  "verify": "对照了引用 Mononaut 的报道（KuCoin 快讯、Bitcoin.com）：伪造的是一份 PSBT，签名校验失败，且多个输入复用同一签名；中本聪的币没有被移动，也没有私钥泄露的证据。伪造者身份未知。"
+ },
+ {
+  "date": "2026-12-09",
+  "category": "Crypto",
+  "summary": "CoinDesk：Vitalik Buterin 呼吁加快一次以太坊硬分叉，把 EIP-8288 和 leanPCS 推上主网，时间目标是明年 6 月，以便在后量子推进的同时恢复较强的隐私协议。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2130341034605395997",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 232,
+   "reposts": 34,
+   "replies": 26,
+   "views": 32130,
+   "bookmarks": 13
+  },
+  "time": "12-09 00:37 上海",
+  "heat": 528,
+  "why": "以太坊核心人物把隐私升级和后量子路线绑在一起，给出了具体的主网时间目标。",
+  "verify": "对照了 crypto.news 等报道：这是 Vitalik 的提议，目标是 2027 年 6 月，不是已经排定的全网升级。EIP-8288 仍是草案。CoinDesk 帖文写“by June”，未写年份，外部报道写的是 2027 年 6 月。"
+ },
+ {
+  "date": "2026-12-09",
+  "category": "Crypto",
+  "summary": "大宇转述：币圈机构 Delphi Digital 清仓了加密资产，股票也大幅减仓，理由是流动性减弱、通胀上升且还要加息。他预测加息过程中大概率先跌后修复，若因战争被迫继续加息则可能大跌。",
+  "author": "@BTCdayu",
+  "url": "https://x.com/BTCdayu/status/2130283257518584069",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 77,
+   "reposts": 7,
+   "replies": 20,
+   "views": 22826,
+   "bookmarks": 34
+  },
+  "time": "12-08 20:48 上海",
+  "heat": 269,
+  "why": "若属实，是知名研究机构在美联储议息前转向防守的仓位信号。",
+  "verify": "只看到大宇的转述，没有找到 Delphi Digital 自己宣布清仓的原文或链上对应记录，标待核实。预测部分是博主判断，不是机构原文。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国内形势",
+  "summary": "立场账号称，12 月 8 日晚温州茶山大学城南柳小吃街发生重大火灾，现场火势很大。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2130334081905025527",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 534,
+   "reposts": 37,
+   "replies": 48,
+   "views": 73843,
+   "bookmarks": 75
+  },
+  "time": "12-09 00:09 上海",
+  "heat": 1145,
+  "why": "夜间突发火情，现场视频传播快，但伤亡和原因当时都没有官方完整通报。",
+  "verify": "对照了都市快报橙柿互动 12 月 9 日 00:41 的报道：当地应急管理局回应火情仍在处置中。起火原因、伤亡人数和是否扑灭，公开信息里没有。立场账号的“重大火灾”是现场描述。",
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国内形势",
+  "summary": "立场账号发布网友投稿：12 月 8 日湖南岳阳数百名动物救助志愿者赶到君山区，想救助一批因涉嫌违规跨省运输被扣的犬只，被以防疫管控为由拦住，部分志愿者当场下跪。后续帖称，在志愿者坚持下，执法人员开始给犬只分笼。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2130326189063426091",
+  "extra_urls": [
+   "https://x.com/whyyoutouzhele/status/2130353849152012644"
+  ],
+  "metrics": {
+   "likes": 142,
+   "reposts": 26,
+   "replies": 17,
+   "views": 94529,
+   "bookmarks": 17
+  },
+  "time": "12-08 23:38 上海",
+  "heat": 727,
+  "why": "现场冲突和动物福利叠在一起，浏览接近 10 万，是本轮国内方向热度最高的一组帖子之一。",
+  "verify": "事件主要来自立场账号的网友投稿及其后续帖、电报转载。没有看到岳阳官方通报。犬只数量、扣留依据和最终处置未核实。",
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国内形势",
+  "summary": "波兰总理图斯克 12 月 8 日在北京人民大会堂会见习近平。央视旗下账号称图斯克表示波中关系基础牢固；波兰官方称开启波中合作新篇章。",
+  "author": "@CCTV_Plus",
+  "url": "https://x.com/CCTV_Plus/status/2130308291981164987",
+  "extra_urls": [
+   "https://x.com/PremierRP_en/status/2130228302140805194"
+  ],
+  "metrics": {
+   "likes": 44,
+   "reposts": 15,
+   "replies": 1,
+   "views": 899,
+   "bookmarks": 3
+  },
+  "time": "12-08 22:27 上海",
+  "heat": 80,
+  "why": "中东欧重要国家领导人访华，谈及中欧贸易和乌克兰，是当天的官方外交事件。",
+  "verify": "对照了中国外交部英文稿和波兰总理府网站：确认 12 月 8 日习近平在北京会见图斯克。具体成果清单、是否涉及对俄立场的细节，X 帖本身很短，未展开核实。互动很低，因是官方会见收入，标价值观察。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "Polymarket 称美国最高法院释放信号，支持各州在选民登记时要求提供公民身份证明。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130391804482920942",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 6391,
+   "reposts": 402,
+   "replies": 126,
+   "views": 94473,
+   "bookmarks": 104
+  },
+  "time": "12-09 03:59 上海",
+  "heat": 8071,
+  "why": "这关系到美国联邦选举的选民登记规则，口头辩论的倾向常被市场和媒体放大，但还不是判决。",
+  "verify": "对照了 AP、Axios、NPR 对 12 月 8 日庭审的报道：案件是 Republican National Committee v. Mi Familia Vota，涉及亚利桑那州用州登记表参加联邦选举须提交公民身份证明，以及选民名册清理。下级法院认为两者违反《全国选民登记法》。判决预计 2027 年 6 月底前。AP 的表述是大法官“争论”该问题，Polymarket 的“signals support”是对辩论倾向的概括，不能当成法院已经支持。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "Spectator Index：国际金融协会（IIF）称全球债务升至创纪录的 372 万亿美元。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130400244433346954",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 554,
+   "reposts": 87,
+   "replies": 47,
+   "views": 94563,
+   "bookmarks": 29
+  },
+  "time": "12-09 04:32 上海",
+  "heat": 1402
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "爱沙尼亚国防部长称，英国部队正在爱沙尼亚挖战壕、修建防御工事，作为防范俄罗斯进攻的防线的一部分。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130387801405571308",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 577,
+   "reposts": 85,
+   "replies": 23,
+   "views": 59987,
+   "bookmarks": 37
+  },
+  "time": "12-09 03:43 上海",
+  "heat": 1160
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "美联社：英国政府周二宣布，从 2027 年 5 月 26 日起，16 岁以下儿童将被禁止持有社交媒体账号，涉及 Instagram、TikTok、Snapchat、Facebook、YouTube、Reddit、Pinterest 等。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2130409010041966941",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 51,
+   "reposts": 21,
+   "replies": 18,
+   "views": 25032,
+   "bookmarks": 4
+  },
+  "time": "12-09 05:07 上海",
+  "heat": 261,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "路透社：德国选择党（AfD）候选人乌尔里希·西格蒙德当选萨克森-安哈尔特州州长，是二战以来极右翼首次在德国州一级执政，并引发抗议。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2130403291096043544",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 20,
+   "reposts": 8,
+   "replies": 18,
+   "views": 24686,
+   "bookmarks": 5
+  },
+  "time": "12-09 04:45 上海",
+  "heat": 194,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "立场账号称，乌克兰无人机袭击俄罗斯克拉斯诺达尔边疆区一处燃料库后燃起大火。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2130399570354229276",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 616,
+   "reposts": 80,
+   "replies": 17,
+   "views": 20027,
+   "bookmarks": 13
+  },
+  "time": "12-09 04:30 上海",
+  "heat": 927,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "category": "国际形势",
+  "summary": "马斯克称中国在许多领域确实了不起，美国需要迎头赶上，太阳能尤其关键。他说特斯拉和 SpaceX 各自在朝每年 100GW 的产能建设，仍远低于中国约每年 1500GW 的产能。",
+  "author": "@elonmusk",
+  "url": "https://x.com/elonmusk/status/2130387112579182788",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 7386,
+   "reposts": 956,
+   "replies": 1086,
+   "views": 948846,
+   "bookmarks": 485
+  },
+  "time": "12-09 03:40 上海",
+  "heat": 16636
+ }
+]
