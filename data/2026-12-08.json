@@ -520,5 +520,186 @@
   },
   "time": "12-08 04:52 上海",
   "heat": 594
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "《纽约时报》援引知情人士：Anthropic 和 OpenAI 的 AI 模型发现的加密弱点，位于椭圆曲线密码（ECC，比特币、银行交易和部分网络通信的基础）；Anthropic 10 月先发现，OpenAI 11 月大致复现。部分知情人士称这是针对 ECC 的严重数学攻击，不是纯理论，也不需要量子计算机，但似乎只影响一种较弱的 ECC 变体。这是 12 月 6 日两家公司联合声明（只说发现“部分互联网加密算法”的弱点、未点名算法）之后的新细节。后续：比特币开发者提出新输出类型，用基于哈希的抗量子 SHRINCS 签名，P-521 作备用且日后可关闭，不再保留 secp256k1。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130096212598804939",
+  "extra_urls": [
+   "https://x.com/DeItaone/status/2130087457370550328",
+   "https://x.com/Cointelegraph/status/2130105168691650984",
+   "https://x.com/Cointelegraph/status/2130097590167327006",
+   "https://dnyuz.com/2026/12/07/a-i-may-threaten-vital-tool-for-digital-security-n-s-a-fears/"
+  ],
+  "metrics": {
+   "likes": 2461,
+   "reposts": 329,
+   "replies": 390,
+   "views": 322445,
+   "bookmarks": 385
+  },
+  "time": "12-08 08:24 上海",
+  "heat": 6205,
+  "why": "此前只知道两家实验室找到“某种”加密弱点，现在纽约时报点名是椭圆曲线密码，而且说不必靠量子计算机，直接影响比特币（secp256k1 也是椭圆曲线签名）和银行系统的风险评估，也解释了比特币开发者为何急着设计摆脱 secp256k1 的升级。",
+  "verify": "已对照纽约时报报道的转载全文（DNYUZ，12 月 7 日）：ECC、10 月/11 月时间线、“不需要量子计算机”、“只影响较弱的 ECC 变体”均可核对；具体是哪条曲线、弱点多严重，报道本身说无法确定，两家公司也未回应具体发现。比特币新输出类型对照 Cointelegraph 原帖及 BlockBeats、CoinDesk 对 Delving Bitcoin 设计稿的报道，目前只是设计草案，没有 BIP 编号和激活时间。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "据《华尔街日报》获得的五角大楼备忘录草稿，国防部长赫格塞斯准备在美国政府停摆时，暂停对乌克兰的“所有支持”（包括情报共享、后勤和弹药），并从欧洲撤出数千名美军；文件尚未签署，若停摆发生将立即签署。国会短期拨款的最后期限是 12 月 11 日。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2130087013688787040",
+  "extra_urls": [
+   "https://x.com/Polymarket/status/2130123195323986383",
+   "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+   "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+  ],
+  "metrics": {
+   "likes": 3327,
+   "reposts": 324,
+   "replies": 232,
+   "views": 335147,
+   "bookmarks": 182
+  },
+  "time": "12-08 07:48 上海",
+  "heat": 6385,
+  "why": "把停摆和对乌援助、驻欧美军直接挂钩，既是对国会拨款谈判施压，也可能动摇欧洲盟友对美国安全承诺的信心。",
+  "verify": "对照基辅独立报、Politico、The Hill、今日美国对 WSJ 报道的转述：草稿存在、未签署、停摆即签署、包括暂停情报共享均可核对；这是预案，不是已生效的命令。帖子后半句“特朗普计划的一部分”被截断，未采用。"
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "据 Semafor，英伟达财务团队正“赶工”完成推迟的季度报告（10-Q），目前预计周三（12 月 9 日，也是美联储议息日）发布；但也有部分董事希望多给时间，处理财务报告和内部控制问题，不排除再推迟。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2130127582846685638",
+  "extra_urls": [
+   "https://x.com/Polymarket/status/2130142107000094730",
+   "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"
+  ],
+  "metrics": {
+   "likes": 2526,
+   "reposts": 199,
+   "replies": 127,
+   "views": 227351,
+   "bookmarks": 98
+  },
+  "time": "12-08 10:29 上海",
+  "heat": 4553,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "小互：生数科技开源实时数字人模型 Vidu S3，1080p 实时出画面，能边聊边听；接入摄像头或视频，给一句话或一两张参考图，就能实时换装、换人、换背景、加特效，人物原有动作和节奏不变。",
+  "author": "@xiaohu",
+  "url": "https://x.com/xiaohu/status/2130111095570661686",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 66,
+   "reposts": 5,
+   "replies": 25,
+   "views": 7226,
+   "bookmarks": 107
+  },
+  "time": "12-08 09:23 上海",
+  "heat": 260,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "中国 11 月贸易顺差 1175 亿美元（10 月为 1053 亿美元）：出口同比增 30.2%，略低于预期、低于 10 月的 35.2%；进口同比增 41.8%。全年顺差仍有望超过去年近 1.2 万亿美元的纪录。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2130143741319032867",
+  "extra_urls": [
+   "https://x.com/spectatorindex/status/2130136701335126358",
+   "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+  ],
+  "metrics": {
+   "likes": 34,
+   "reposts": 19,
+   "replies": 15,
+   "views": 41307,
+   "bookmarks": 4
+  },
+  "time": "12-08 11:33 上海",
+  "heat": 308
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "据 NBC 援引知情人士，美国国务院用于向全球汇款的支付系统 SHIFTS 两周前遭黑客入侵，现已关闭；该系统处理驻外使馆的供应商付款（外交官住房、子女学费、交通、工资等），中情局、联邦调查局和国防部驻外人员的付款也用它。此前美国农业部农场主付款系统和财政部金融犯罪执法局（FinCEN）也相继被曝遭入侵。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130071892459688256",
+  "extra_urls": [
+   "https://x.com/disclosetv/status/2130073295877792152",
+   "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305"
+  ],
+  "metrics": {
+   "likes": 2606,
+   "reposts": 519,
+   "replies": 80,
+   "views": 292890,
+   "bookmarks": 216
+  },
+  "time": "12-08 06:48 上海",
+  "heat": 5726
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "澳大利亚联邦警察 12 月 8 日在悉尼逮捕一名 40 岁会计，指控他涉嫌主动联系中国国家安全部并为其收集情报，包括调查澳大利亚高级官员、雇私家侦探收集支持香港民主的活动人士的资料；他被控“故意外国干预”和“明知而支持外国情报机构”两项罪名。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130109589567963205",
+  "extra_urls": [
+   "https://x.com/zaobaosg/status/2130135953377280224",
+   "https://www.reuters.com/3fec1b0a85a0/world/china/man-arrested-australia-accused-spying-china-2026-12-08/"
+  ],
+  "metrics": {
+   "likes": 938,
+   "reposts": 104,
+   "replies": 40,
+   "views": 104700,
+   "bookmarks": 27
+  },
+  "time": "12-08 09:17 上海",
+  "heat": 1787
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "特斯拉和 SpaceX 终止合并谈判，原因是双方未能就估值等条款达成一致；这笔交易若达成，本将成为史上规模最大的合并案。有市场统计称特斯拉股价周一跌约 10%。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130127788803834119",
+  "extra_urls": [
+   "https://x.com/ChineseWSJ/status/2130120203673448645",
+   "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+  ],
+  "metrics": {
+   "likes": 85,
+   "reposts": 10,
+   "replies": 23,
+   "views": 22451,
+   "bookmarks": 0
+  },
+  "time": "12-08 10:30 上海",
+  "heat": 255
  }
 ]
