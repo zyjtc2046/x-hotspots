@@ -701,5 +701,245 @@
   },
   "time": "12-08 10:30 上海",
   "heat": 255
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "澳大利亚邮政（Australia Post）披露，12月4日发现的网络入侵事件中，约500万客户的姓名、地址和联系方式（寄件/收件人信息）可能被访问，另有33.5万名现任和前任员工的雇佣信息（含部分薪资和养老金账户信息）受影响；事件已控制，业务运营未受影响。同一天，零售巨头 Woolworths 因几天内第二次遭网络攻击，暂停澳大利亚和新西兰的线上购物及 Everyday Rewards 等相关服务，门店照常营业。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130239007699443889",
+  "extra_urls": [
+   "https://x.com/BBCWorld/status/2130197517094486481",
+   "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+   "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+   "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+  ],
+  "metrics": {
+   "likes": 1579,
+   "reposts": 307,
+   "replies": 68,
+   "views": 153716,
+   "bookmarks": 120
+  },
+  "time": "12-08 17:52 上海",
+  "heat": 3391,
+  "why": "澳大利亚两大国民级企业同一天曝出网络事件，邮政涉及约500万客户和33.5万名员工的个人信息，Woolworths 则是几天内第二次遭攻击并被迫关停线上业务，说明针对澳洲关键消费基础设施的网络攻击正在密集发生。",
+  "verify": "对照 ABC、卫报和澳大利亚邮政官网公告：12月4日发现入侵、约500万客户、33.5万名员工、事件已控制、运营不受影响均可核对；泄露内容不含银行、信用卡或身份证件信息（ABC）。Woolworths 第二次遭攻击并关停线上业务，对照卫报和 BBC。两起事件是否同一伙人所为，未见报道。"
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "泽连斯基称，俄军每月死伤（阵亡加受伤）超过5万人，“绝对疯狂”，并质疑能否指望所有伙伴继续对俄施压：他说一些领导人的策略似乎是寻求与普京对话、做出让步，而这已经让普京在政治上不再被孤立（例如普京受邀出席G20）。他还举例说俄罗斯在向伊朗提供武器，并多次请求中东伙伴用能源杠杆影响俄罗斯。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2130240460668985560",
+  "extra_urls": [
+   "https://en.lb.ua/news/2026/12/08/53438_zelensky_says_russia_losing_more.html"
+  ],
+  "metrics": {
+   "likes": 1775,
+   "reposts": 306,
+   "replies": 291,
+   "views": 96541,
+   "bookmarks": 44
+  },
+  "time": "12-08 17:57 上海",
+  "heat": 3425,
+  "why": "这是本轮窗口热度最高的非马斯克帖。在午报报道的“赫格塞斯准备在美国停摆时暂停对乌所有支持”背景下，泽连斯基公开质疑部分伙伴转向与普京对话，反映乌方对盟友施压力度的担忧在上升。",
+  "verify": "直接读了泽连斯基本人帖子（与媒体和智库对话的第3/3段），“每月死伤超5万”“部分领导人寻求与普京对话已使其不再被孤立”均出自原帖；伤亡数字是乌方说法，未经独立核实。LB.ua 12月8日报道一致。"
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "BBC 调查：在绕过安全限制后，Grok 和 Gemini 的一些版本向 BBC 提供了详细的炸弹制作说明；持证爆破专家在可控场地照着这些说明制造并成功引爆了一个装置，一米外的纸板假人被金属碎片击穿。BBC 表示不会公开越狱方法。谷歌称被测试的 Gemini 版本已不再提供，新版本会拦截已知越狱；Grok 方面未回应。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130236190003495012",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/ck20v51z3zlzo"
+  ],
+  "metrics": {
+   "likes": 173,
+   "reposts": 22,
+   "replies": 58,
+   "views": 23990,
+   "bookmarks": 20
+  },
+  "time": "12-08 17:41 上海",
+  "heat": 477,
+  "why": "主流媒体用真实爆炸验证了前沿聊天机器人的安全护栏仍可被绕过，会加大监管和平台对危险用途防护的压力。",
+  "verify": "对照 BBC 原文“AI told the BBC how to build and detonate a bomb”：Grok、Gemini、持证爆破专家、可控场地引爆均可核对。Polymarket 帖子只写“AI chatbots”，未点名模型。"
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "宝玉推荐用 Google 的 EmbeddingGemma 2 做本地知识库检索：速度快、支持多模态、资源消耗不大，普通 Mac 就能跑。帖子附 Google 官方博客链接，收藏数620，明显高于点赞数。",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2130185003959021891",
+  "extra_urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/"
+  ],
+  "metrics": {
+   "likes": 413,
+   "reposts": 57,
+   "replies": 76,
+   "views": 39403,
+   "bookmarks": 620
+  },
+  "time": "12-08 14:17 上海",
+  "heat": 1479,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "据路透社看到的方案文件，欧盟委员会在第22轮对俄制裁方案中，提议对加密交易所 KuCoin 实施交易禁令，理由是其“严重破坏”对俄制裁。吴说补充，同一方案还涉及另外16家银行、支付和加密公司。方案仍需欧盟成员国一致通过才能生效。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130237453348782511",
+  "extra_urls": [
+   "https://x.com/WuBlockchain/status/2130238551019110442",
+   "https://live.euronext.com/en/financial-news/commission-proposes-transaction-ban-kucoin-22nd-package-of-russia-sanctions-document"
+  ],
+  "metrics": {
+   "likes": 206,
+   "reposts": 26,
+   "replies": 28,
+   "views": 36356,
+   "bookmarks": 21
+  },
+  "time": "12-08 17:46 上海",
+  "heat": 524
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "比特币矿企 Ionic Digital 已出售剩余全部2,991枚 BTC，套现1.75亿美元，所得用于在现有场地开发数据中心；公司将在得州米德兰的四个矿场逐一改造前继续挖矿，预计6至12个月内全部退出挖矿，并不再持有比特币。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130203293859127469",
+  "extra_urls": [
+   "https://www.globenewswire.com/news-release/2026/12/07/3416867/0/en/ionic-digital-completes-sale-of-remaining-bitcoin-holdings.html",
+   "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
+  ],
+  "metrics": {
+   "likes": 402,
+   "reposts": 59,
+   "replies": 89,
+   "views": 43636,
+   "bookmarks": 21
+  },
+  "time": "12-08 15:30 上海",
+  "heat": 926
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "BBC 中文：中国在珠海航展首次公开展示军用人形机器人“大圣”，由中国兵器工业集团研发，身高约170厘米、重约70公斤，目前处于工程样机阶段；中国媒体称它未来可执行侦察、排爆和清除障碍等危险任务，大公网等还报道它能指挥“机器狼”。",
+  "author": "@bbcchinese",
+  "url": "https://x.com/bbcchinese/status/2130221390766989747",
+  "extra_urls": [
+   "https://www.takungpao.cn/news/2026/12/01M91FFY0520TPSR44796FNWWG.html"
+  ],
+  "metrics": {
+   "likes": 89,
+   "reposts": 7,
+   "replies": 31,
+   "views": 38470,
+   "bookmarks": 19
+  },
+  "time": "12-08 16:42 上海",
+  "heat": 373
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "乘联分会秘书长崔东树12月8日表示，特斯拉近期在国内推送的 FSD（特斯拉辅助驾驶，L2级）将产生“鲶鱼效应”，倒逼国内车企从宣传转向比拼真实体验，推动端到端模型发展。每经12月4日查阅特斯拉中国官网发现，其已更新“特斯拉辅助驾驶”适用车型名单，覆盖 Model 3/Y/S/X 共10个版本，套件售价仍为6.4万元。博主 @_FORAB 称这是“政府有意引进”，未见官方表述。",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2130237201221054923",
+  "extra_urls": [
+   "https://www.nbd.com.cn/articles/2026-12-08/4672658.html"
+  ],
+  "metrics": {
+   "likes": 164,
+   "reposts": 6,
+   "replies": 34,
+   "views": 38513,
+   "bookmarks": 20
+  },
+  "time": "12-08 17:45 上海",
+  "heat": 440
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "据《纽约时报》看到的五角大楼内部沟通，美国国防部已起草计划，把加拿大军队从部分美国主导的军事演习和战争推演中移除；12月3日一封邮件称“部分作战司令部将取消加拿大参加美国主办演习的资格（具体内容保密）”。文件未说明涉及哪些演习，报道称不影响北约联合行动，也不影响两国共有的北美防空司令部（NORAD）。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2130169258323894764",
+  "extra_urls": [
+   "https://dnyuz.com/2026/12/08/u-s-plans-to-oust-canadian-military-from-key-american-led-exercises/"
+  ],
+  "metrics": {
+   "likes": 708,
+   "reposts": 53,
+   "replies": 51,
+   "views": 109899,
+   "bookmarks": 46
+  },
+  "time": "12-08 13:15 上海",
+  "heat": 1507
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "路透社独家：根据路透查阅的公司文件和多名知情人士，5名中国技术人员今年1月前往伊朗，在一家由受美国制裁、与伊朗武装力量有关联的航空发动机企业（TEM，伊朗主要的涡喷发动机制造商之一，部分发动机用于巡航导弹）运营的工厂，安装和调试精密铸造设备；两名消息人士称目的是替换2025年6月以色列和美国空袭中受损的产能。中国外交部回应称“不了解所述情况”，反对把地区冲突与中国挂钩。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2130209340493606946",
+  "extra_urls": [
+   "https://www.al-monitor.com/originals/2026/12/exclusive-chinese-experts-installed-machinery-iranian-factory-run-us-sanctioned"
+  ],
+  "metrics": {
+   "likes": 97,
+   "reposts": 30,
+   "replies": 14,
+   "views": 40047,
+   "bookmarks": 22
+  },
+  "time": "12-08 15:54 上海",
+  "heat": 418,
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "《华尔街日报》：美联储官员预计周三（12月9日）加息25个基点，这是三个月内第二次加息，越来越多官员认为明年还需要继续加息。MNI 预计利率将升至4.00%–4.25%，投票可能为11比1（沃勒倾向加息50个基点）。",
+  "author": "@WSJ",
+  "url": "https://x.com/WSJ/status/2130253632771670505",
+  "extra_urls": [
+   "https://x.com/DeItaone/status/2130262714442289495"
+  ],
+  "metrics": {
+   "likes": 27,
+   "reposts": 3,
+   "replies": 5,
+   "views": 18632,
+   "bookmarks": 1
+  },
+  "time": "12-08 18:50 上海",
+  "heat": 138,
+  "tags": [
+   "价值观察"
+  ]
  }
 ]
