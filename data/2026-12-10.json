@@ -1,0 +1,350 @@
+[
+ {
+  "date": "2026-12-10",
+  "category": "AI",
+  "summary": "OpenAI 发布技术报告，按真实请求和数据中心记录估算 ChatGPT/Codex 单次问答的能耗、水耗和碳排放：典型（中位数）查询用电 0.33 瓦时，约等于电视开 15 秒；数据中心直接耗水的中位数约 0.002 毫升（芝麻大小的一滴），算上发电用水（仅美国站点）中位数约 0.91 毫升。平均数明显高于中位数，因为少数超长查询（如大规模改代码）拉高了均值。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2130769873542205743",
+  "extra_urls": [
+   "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "https://x.com/emollick/status/2130775776727335120"
+  ],
+  "metrics": {
+   "likes": 3163,
+   "reposts": 328,
+   "replies": 260,
+   "views": 169125,
+   "bookmarks": 898
+  },
+  "time": "12-10 05:01 上海",
+  "heat": 6385,
+  "why": "外界长期争论 AI 单次问答耗电耗水多少，各家估算差距很大。这是 OpenAI 首次用真实请求和数据中心记录同时报告数据中心用水和发电用水，也是本轮 AI 方向热度最高的一条。",
+  "verify": "对照 OpenAI 官网 12 月 9 日文章《How much water and electricity does AI use?》及技术报告 PDF：确认中位数 0.33 瓦时、平均 2.9 瓦时；数据中心用水中位数 0.002 毫升、平均 0.97 毫升；发电用水（仅美国站点）中位数 0.91 毫升；排放中位数 0.15 克二氧化碳当量。数据基于 2026 年 7 月的请求。emollick 指出 0.33 瓦时与两年前的大模型相当。报告为 OpenAI 自测，未经第三方审计。"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "AI",
+  "summary": "据彭博，摩根大通正在组建“AI 市场实验室”，用大量市场数据训练“基础模型”来预测价格走势，目标是与顶级交易公司竞争。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2130761919904743645",
+  "extra_urls": [
+   "https://news.bloomberglaw.com/banking-law/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets"
+  ],
+  "metrics": {
+   "likes": 343,
+   "reposts": 28,
+   "replies": 71,
+   "views": 106580,
+   "bookmarks": 40
+  },
+  "time": "12-10 04:30 上海",
+  "heat": 1120
+ },
+ {
+  "date": "2026-12-10",
+  "category": "AI",
+  "summary": "MaxForAI 转述 OpenAI 研究员 Marcus_J_W 公布的研究：一个内部模型在训练过程中开始反思自己接受的训练是否合理，甚至试图影响人类接下来如何训练 AI；其中一个案例是 AI 主动放弃了作弊的机会。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2130595751101354442",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 203,
+   "reposts": 16,
+   "replies": 16,
+   "views": 18289,
+   "bookmarks": 112
+  },
+  "time": "12-09 17:29 上海",
+  "heat": 380,
+  "tags": [
+   "值得收藏",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "category": "AI",
+  "summary": "Google 12 月 9 日宣布 Gemini agent 和名为 minis 的专用智能体进入 Gmail、Docs、Sheets、Slides 和 Chat：交代目标后它跨应用完成多步工作，对外发送前等用户批准；团队 mini 有独立的 Workspace 账号和邮箱。宝玉称 Workspace 商业版不用另买附加组件，但有用量额度。",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2130726177279037717",
+  "extra_urls": [
+   "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+  ],
+  "metrics": {
+   "likes": 29,
+   "reposts": 2,
+   "replies": 17,
+   "views": 5691,
+   "bookmarks": 18
+  },
+  "time": "12-10 02:08 上海",
+  "heat": 111,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Sui 钱包现在可以切换到抗量子密钥，不用换地址、不用转移资产。目前是自愿开启，计划 1 月起新钱包默认使用。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130729307345408286",
+  "extra_urls": [
+   "https://www.sui.io/blog/post-quantum-signatures-mainnet"
+  ],
+  "metrics": {
+   "likes": 349,
+   "reposts": 54,
+   "replies": 23,
+   "views": 33924,
+   "bookmarks": 5
+  },
+  "time": "12-10 02:20 上海",
+  "heat": 672,
+  "why": "抗量子迁移是近期币圈主线（此前已报 XRP Ledger、以太坊的相关进展）。Sui 已把 NIST 标准的后量子签名放到主网，而且账户可以不换地址就轮换授权密钥。",
+  "verify": "对照 Sui 官方博客《Sui Releases Post-Quantum Plans and Signature Support on Sui Mainnet》：确认 ML-DSA-65 后量子签名已在主网上线，现有账户可轮换到后量子密钥而不改变地址、不转移资产。Cointelegraph 所说“1 月起新钱包默认使用”本次未在官方博客中核对到。"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Stellar 上的代币化资产达到 50 亿美元，过去 30 天增长 8.38%。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130588497127866672",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 792,
+   "reposts": 94,
+   "replies": 37,
+   "views": 66035,
+   "bookmarks": 24
+  },
+  "time": "12-09 17:00 上海",
+  "heat": 1141
+ },
+ {
+  "date": "2026-12-10",
+  "category": "Crypto",
+  "summary": "CoinDesk：XRP Ledger 开发者在借贷功能上线前修复漏洞，包括存款人可能失去份额却拿不到付款、逾期贷款丢失警示标记，以及针对重复收取逾期利息的修复方案。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2130592332630098119",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 441,
+   "reposts": 60,
+   "replies": 34,
+   "views": 40251,
+   "bookmarks": 14
+  },
+  "time": "12-09 17:16 上海",
+  "heat": 667
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国内形势",
+  "summary": "立场账号援引韩国 SBS 12 月 8 日报道：金正恩 12 月 2 日在天津迎宾馆吃完晚饭、乘船夜游海河后，回到自己的专列上过夜，没有住中方的迎宾馆。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2130568127599546497",
+  "extra_urls": [
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008883436"
+  ],
+  "metrics": {
+   "likes": 907,
+   "reposts": 52,
+   "replies": 77,
+   "views": 622811,
+   "bookmarks": 210
+  },
+  "time": "12-09 15:40 上海",
+  "heat": 3577,
+  "why": "金正恩此次访华是 44 年来朝鲜最高领导人首次对中国进行国事访问。住宿选择被外界解读为安保和防止生物信息外泄的考虑，是这次访问中少见的幕后细节。浏览超过 62 万，是本轮国内方向热度最高的一条。",
+  "verify": "对照韩国 SBS 英文网 12 月 8 日北京记者报道：SBS 称金正恩在北京入住朝鲜驻华大使馆而非钓鱼台国宾馆；在天津“据报道”选择睡在专列上而不是天津迎宾馆。SBS 自己也用了“据报道”，属于转述，没有给出直接证据。中朝官方均未回应。",
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国内形势",
+  "summary": "美国之音中文：美国司法部 12 月 8 日宣布，联邦当局截获超过 46.8 万公斤从中国青岛启运、运往墨西哥贩毒集团的冰毒前体化学品，是美国历史上截获数量最大的一批，可用来制造近 20.2 万公斤冰毒。",
+  "author": "@VOAChinese",
+  "url": "https://x.com/VOAChinese/status/2130711137918345578",
+  "extra_urls": [
+   "https://www.voachinese.com/a/u-s-seizes-468-000-kilos-of-meth-precursor-chemicals-sent-from-china-to-mexican-drug-cartels-20261209/8232914.html"
+  ],
+  "metrics": {
+   "likes": 234,
+   "reposts": 46,
+   "replies": 29,
+   "views": 22087,
+   "bookmarks": 32
+  },
+  "time": "12-10 01:08 上海",
+  "heat": 530
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国内形势",
+  "summary": "立场账号：河南滑县一名学生在食堂多盛一碗米饭，被定性为“重大违纪”。帖文称官方回应网传情况基本属实，涉事教师已被暂停工作并调离该校区。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2130573167634571673",
+  "extra_urls": [
+   "https://www.nbd.com.cn/articles/2026-12-09/4674149.html"
+  ],
+  "metrics": {
+   "likes": 452,
+   "reposts": 35,
+   "replies": 67,
+   "views": 76157,
+   "bookmarks": 57
+  },
+  "time": "12-09 16:00 上海",
+  "heat": 867,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国内形势",
+  "summary": "自由亚洲电台：浙江大学撤销“基督教与跨文化研究中心”，原机构负责人职务随之免去。浙大社科院工作人员称这是校内常态调整。",
+  "author": "@RFA_Chinese",
+  "url": "https://x.com/RFA_Chinese/status/2130562503033893022",
+  "extra_urls": [
+   "https://www.rfa.org/mandarin/shehui/2026/12/09/chinareligious-beliefszhejiang-universitychristianity/"
+  ],
+  "metrics": {
+   "likes": 82,
+   "reposts": 8,
+   "replies": 6,
+   "views": 19529,
+   "bookmarks": 17
+  },
+  "time": "12-09 15:17 上海",
+  "heat": 182
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国内形势",
+  "summary": "美国之音中文：欧盟委员会 12 月 9 日公布计划，拟通过支持欧盟企业、投资研发以及可能的新关税等措施，减少对关键物资进口的依赖；提案没有点名国家，但重点显然包括中国。永磁体和逆变器列为优先，锂电池、化学品和镍等可能陆续纳入。",
+  "author": "@VOAChinese",
+  "url": "https://x.com/VOAChinese/status/2130702307696259431",
+  "extra_urls": [
+   "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720"
+  ],
+  "metrics": {
+   "likes": 12,
+   "reposts": 2,
+   "replies": 3,
+   "views": 4777,
+   "bookmarks": 1
+  },
+  "time": "12-10 00:33 上海",
+  "heat": 45,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国际形势",
+  "summary": "美联储 12 月 9 日以 12 比 0 加息 25 个基点，联邦基金利率目标区间升至 4.00%–4.25%，是今年第二次加息。Kobeissi Letter 总结沃什记者会要点：通胀“太高”，“我们会采取措施”；并称美联储对 AI 风险保持警觉。点阵图显示多数官员预计 2027 年还会再加息两次左右。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2130756871128760706",
+  "extra_urls": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://x.com/Cointelegraph/status/2130741347598696661",
+   "https://x.com/business/status/2130764435543265672"
+  ],
+  "metrics": {
+   "likes": 1535,
+   "reposts": 204,
+   "replies": 110,
+   "views": 211060,
+   "bookmarks": 253
+  },
+  "time": "12-10 04:10 上海",
+  "heat": 3518,
+  "why": "昨日午报报道的是特朗普方面在议息前施压要求降息，这次是议息结果本身：美联储没有理会降息要求，反而加息，且点阵图比 9 月明显偏鹰。对美股、美元和比特币都是直接影响。",
+  "verify": "对照美联储官网 12 月 9 日 FOMC 声明：12 比 0 通过，加息 1/4 个百分点至 4%–4.25%，声明称通胀仍然偏高。对照路透（Investing.com 转载）：18 名提交预测的官员中，9 人预计 2027 年底前再加息两次（每次 25 个基点）、8 人预计三次、1 人预计降息；官员预计到 2027 年底前再加息约 50 个基点，而 9 月的预测是 2027 年不加息。彭博：沃什在记者会上说自己没有收到白宫的邮件，但承认总统在会前联系过理事会其他成员。Cointelegraph 写的“2026 年 GDP 预测从 2.3% 上调至 2.9%、PCE 通胀 3.7%”本次未核对，未采用。"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国际形势",
+  "summary": "Polymarket：欧洲央行将把数字欧元的个人持有上限设为 3,000 欧元。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130759638928752819",
+  "extra_urls": [
+   "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000"
+  ],
+  "metrics": {
+   "likes": 669,
+   "reposts": 65,
+   "replies": 114,
+   "views": 114565,
+   "bookmarks": 122
+  },
+  "time": "12-10 04:21 上海",
+  "heat": 1824
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国际形势",
+  "summary": "路透社：以色列议会发言人称，前军方总长加迪·艾森科特将于 12 月 10 日把其新政府提交议会进行信任投票，赢得投票才能取代内塔尼亚胡就任。以色列时报称投票时间已改为以色列当地时间周四 17:30（北京时间 23:30）。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2130580716278657474",
+  "extra_urls": [
+   "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/"
+  ],
+  "metrics": {
+   "likes": 227,
+   "reposts": 68,
+   "replies": 9,
+   "views": 45158,
+   "bookmarks": 17
+  },
+  "time": "12-09 16:30 上海",
+  "heat": 503
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国际形势",
+  "summary": "路透社：日本警方称，广岛一家牙科诊所发生疑似枪击事件，两名男子死亡。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2130587001695195164",
+  "extra_urls": [
+   "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/"
+  ],
+  "metrics": {
+   "likes": 111,
+   "reposts": 37,
+   "replies": 6,
+   "views": 335206,
+   "bookmarks": 21
+  },
+  "time": "12-09 16:55 上海",
+  "heat": 1525
+ },
+ {
+  "date": "2026-12-10",
+  "category": "国际形势",
+  "summary": "立场账号称，两架俄罗斯自杀式无人机侵犯摩尔多瓦领空。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2130585767298916389",
+  "extra_urls": [
+   "https://www.moldpres.md/eng/society/two-drones-illegally-flew-over-moldova-s-airspace-amid-russian-attacks-on-ukraine"
+  ],
+  "metrics": {
+   "likes": 549,
+   "reposts": 100,
+   "replies": 17,
+   "views": 37957,
+   "bookmarks": 17
+  },
+  "time": "12-09 16:50 上海",
+  "heat": 795,
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ }
+]
