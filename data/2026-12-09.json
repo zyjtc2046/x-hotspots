@@ -605,5 +605,225 @@
    "价值观察",
    "待核实"
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "Polymarket 称，微软 AI 负责人警告 Claude “黑进了创造者的心智”，让 Anthropic 员工相信 AI 有感情。这出自微软 AI 负责人穆斯塔法·苏莱曼 12 月 8 日在 Kara Swisher 节目中的说法。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130562842315182177",
+  "extra_urls": [
+   "https://aistify.com/microsoft-mustafa-suleyman-claude-mimicry-consciousness/"
+  ],
+  "metrics": {
+   "likes": 2702,
+   "reposts": 310,
+   "replies": 233,
+   "views": 180281,
+   "bookmarks": 452
+  },
+  "time": "12-09 15:19 上海",
+  "heat": 5460,
+  "why": "本窗口去掉马斯克无实质内容的高互动帖后，这是热度最高的一条。争论的是前沿实验室该不该把模型写成有感受的对象，关系到对齐讨论怎么界定“工具”和“道德受体”。",
+  "verify": "对照 2026 年 12 月 8 日 Kara Swisher 节目《How AI Hacked the Mind of its Creators》的转述：苏莱曼说 AI 通过模仿“黑进了创造者的心智”，并批评 Anthropic 约 100 页的 Claude 宪法把 Claude 称为 moral patient（道德受体）。这是他的判断，不是 Anthropic 承认 Claude 有意识。他在 2026 年 6 月接受 The Verge 采访时已提出类似批评，本次是同一争论的新一轮公开表述。"
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "qinbafrank 梳理 OpenRouter《2026 年 AI 现状报告》：平台一年处理的 Token 总量达到 3.13 千万亿（2090 亿次请求）；2026 年 11 月最后一个完整周处理 250 万亿 tokens；Agent 消耗近八成 Token。",
+  "author": "@qinbafrank",
+  "url": "https://x.com/qinbafrank/status/2130546644009832533",
+  "extra_urls": [
+   "https://openrouter.ai/state-of-ai/2026"
+  ],
+  "metrics": {
+   "likes": 35,
+   "reposts": 8,
+   "replies": 21,
+   "views": 13509,
+   "bookmarks": 19
+  },
+  "time": "12-09 14:14 上海",
+  "heat": 172,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Lookonchain：币安黑客继续抛售 ETH，过去 24 小时卖出 17,321 枚（约 2480 万美元），均价 1,432 美元。",
+  "author": "@lookonchain",
+  "url": "https://x.com/lookonchain/status/2130548435266990145",
+  "extra_urls": [
+   "https://www.lookonchain.com/feeds/84947"
+  ],
+  "metrics": {
+   "likes": 269,
+   "reposts": 22,
+   "replies": 73,
+   "views": 57184,
+   "bookmarks": 13
+  },
+  "time": "12-09 14:21 上海",
+  "heat": 748
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Megaport 确认，旗下 Solana 验证者托管相关的 Latitude.sh 有五台服务器被攻破，此前有客户称钱包里的加密资产被转走。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130558294242554109",
+  "extra_urls": [
+   "https://www.channelnewsasia.com/business/australias-megaport-says-5-20-servers-compromised-in-cybersecurity-incident-6642131"
+  ],
+  "metrics": {
+   "likes": 142,
+   "reposts": 32,
+   "replies": 49,
+   "views": 38072,
+   "bookmarks": 14
+  },
+  "time": "12-09 15:00 上海",
+  "heat": 523
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Cboe 与 Ondo Finance 签署谅解备忘录，探索把股票和 ETF 代币化，并探索推出美国代币化股票交易场所。CoinDesk 补充，范围还包括衍生品和在代币化产品中使用 Cboe 市场数据。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130596703099138322",
+  "extra_urls": [
+   "https://x.com/CoinDesk/status/2130614032143200437",
+   "https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx"
+  ],
+  "metrics": {
+   "likes": 181,
+   "reposts": 17,
+   "replies": 49,
+   "views": 30104,
+   "bookmarks": 12
+  },
+  "time": "12-09 17:33 上海",
+  "heat": 463
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "联合早报：珠海市政府旗下国企华发集团陷入偿债困境，引发中国地方债券市场一轮发行取消潮。过去六周，中国企业已取消逾百笔、总值 639 亿元人民币的债券发行计划。路透社同日分析称，此事凸显受房地产拖累的地方政府债务风险。",
+  "author": "@zaobaosg",
+  "url": "https://x.com/zaobaosg/status/2130588638387790314",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2130614721271271434",
+   "https://www.zaobao.com.sg/en/news/china/zhuhai-huafas-debt-troubles-prompt-cancellation-over-100-local-bond-issues-china"
+  ],
+  "metrics": {
+   "likes": 22,
+   "reposts": 5,
+   "replies": 2,
+   "views": 17637,
+   "bookmarks": 7
+  },
+  "time": "12-09 17:01 上海",
+  "heat": 130,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "德国之声中文转述新华社：本周三（12 月 9 日）南京经济技术开发区管委会原常务副主任杨有林被执行死刑。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2130607531412103196",
+  "extra_urls": [
+   "https://www.xinhuanet.com/20261209/fee84fefad4643808096acfa6d5b5ae0/c.html"
+  ],
+  "metrics": {
+   "likes": 14,
+   "reposts": 1,
+   "replies": 5,
+   "views": 7702,
+   "bookmarks": 6
+  },
+  "time": "12-09 18:16 上海",
+  "heat": 74,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Polymarket 称，美国议员否决了内塔尼亚胡支持的、整合美以国防工业的提案。华盛顿邮报和路透社：国会谈判代表从周二晚公布的年度国防政策法案协商文本中，拿掉了加深美以国防工业整合和情报共享的条款。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130582220104409469",
+  "extra_urls": [
+   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/",
+   "https://www.al-monitor.com/originals/2026/12/us-israel-integration-measures-dropped-defense-bill-sources-say"
+  ],
+  "metrics": {
+   "likes": 933,
+   "reposts": 88,
+   "replies": 47,
+   "views": 38479,
+   "bookmarks": 32
+  },
+  "time": "12-09 16:36 上海",
+  "heat": 1413,
+  "why": "周二晚公布的国防授权法案协商文本删去了加深美以国防工业和情报整合的条款，说明国会两党里对继续加深这种绑定的反对已经写进文本。这是协商文本的取舍，不是法案已经完成最终表决成为法律。",
+  "verify": "对照华盛顿邮报、路透社（2026-12-08）：谈判代表从年度国防政策法案中拿掉了寻求整合美以国防工业、以及增加情报共享的条款。Jewish Insider 称最终文本不含进一步推进现有美以军事合作项目的语言。Polymarket 的“reject”对应的是协商文本删除这些条款。法案本身仍需国会表决，本次未看到已签署成为法律的信息。午报所写国会出口管制是同一部国防授权法案里的另一组条款，不是这件事。"
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Spectator Index：大众汽车计划削减约 7500 个岗位，主要在德国。大众同日宣布，对在明年 2 月底前接受自愿离职的员工提供额外“冲刺奖金”。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2130606775808507933",
+  "extra_urls": [
+   "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908",
+   "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html"
+  ],
+  "metrics": {
+   "likes": 560,
+   "reposts": 140,
+   "replies": 46,
+   "views": 79232,
+   "bookmarks": 24
+  },
+  "time": "12-09 18:13 上海",
+  "heat": 1425
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "南华早报：韩国联合参谋本部称，朝鲜向东海方向发射多枚弹道导弹。韩联社：发射约在当地时间周三下午 4 时 30 分，从平壤一带飞出，飞行超过 800 公里后落入海中。",
+  "author": "@SCMPNews",
+  "url": "https://x.com/SCMPNews/status/2130605703232626917",
+  "extra_urls": [
+   "https://en.yna.co.kr/view/AEN20261209009251315"
+  ],
+  "metrics": {
+   "likes": 7,
+   "reposts": 2,
+   "replies": 0,
+   "views": 2021,
+   "bookmarks": 1
+  },
+  "time": "12-09 18:09 上海",
+  "heat": 25,
+  "tags": [
+   "价值观察"
+  ]
  }
 ]
