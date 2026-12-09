@@ -378,5 +378,232 @@
   },
   "time": "12-09 03:40 上海",
   "heat": 16636
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "Polymarket 称，GameStop 披露已清空全部比特币储备，卖出近 3.29 亿美元，均价 85,200 美元。CoinDesk：公司卖出 3,858 枚比特币，成交价比买入价低近 20%，其余持仓通过期权结算，结束一笔约 5 亿美元的加密投资。Lookonchain：买入均价 106,157 美元，这笔现货卖出亏损约 8,085 万美元。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130435008422699242",
+  "extra_urls": [
+   "https://x.com/CoinDesk/status/2130438246521884813",
+   "https://x.com/lookonchain/status/2130483183066247553",
+   "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm"
+  ],
+  "metrics": {
+   "likes": 6992,
+   "reposts": 348,
+   "replies": 206,
+   "views": 551964,
+   "bookmarks": 291
+  },
+  "time": "12-09 06:51 上海",
+  "heat": 11267,
+  "why": "上市零售商把比特币库存清零，而且是亏着卖，不是高位获利离场。披露落在截至 10 月 31 日的季度报告里，发生在近期加密下跌之前，是企业比特币金库策略退潮的一个具体样本。",
+  "verify": "对照 GameStop 向 SEC 提交的截至 2026-10-31 的 10-Q，以及 CoinDesk、The Block、Bitcoin Magazine（均为 12 月 8 日）：该季度卖出约 3,858 枚比特币，收回 3.287 亿美元现金；另交付约 863.6 枚比特币结算备兑看涨期权，季末不再持有比特币或相关应收。Polymarket 的“在最近一轮崩盘前”是它对时间顺序的概括。卖出 3,858 枚与此前买入约 4,710 枚不是同一个数，差额主要对应期权结算，不是两套互相矛盾的清仓数字。"
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "Kobeissi Letter 称，特朗普直接向美联储理事会成员发表声明，呼吁美国拥有“全世界最低利率”，并称美国 GDP 增速应达到 20% 至 25%。后续帖援引 CNBC：特朗普助手 Natalie Harp 周末给美联储理事们发邮件，传达他要求降息的信息。今天是美联储议息日。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2130460165933543549",
+  "extra_urls": [
+   "https://x.com/KobeissiLetter/status/2130497685920546990",
+   "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+  ],
+  "metrics": {
+   "likes": 3357,
+   "reposts": 437,
+   "replies": 462,
+   "views": 364478,
+   "bookmarks": 296
+  },
+  "time": "12-09 08:31 上海",
+  "heat": 7393,
+  "why": "议息当天，总统方面继续公开向美联储施压要求降息，和此前市场预期的加息方向相反。这是政治施压，不是美联储已经改变利率。",
+  "verify": "对照 CNBC 12 月 8 日和 12 月 9 日报道：Natalie Harp 周末给美联储理事会成员发邮件，内容与特朗普称美国应拥有全球最低利率的表态一致；白宫官员回应称“The Fed is totally political”。声明和邮件都是要求，不是议息结果。帖子后半句被截断，未补写未出现的数字。"
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "OpenAI 官方：微软已修补 Windows 上 .NET Framework 的一个严重漏洞。该漏洞由 Searchlight Cyber 使用 Codex 和 OpenAI 的 Daybreak 模型发现，OpenAI 协调响应。双方用 Codex 追踪该漏洞在 Exchange 和 SharePoint 中的影响，在实验室验证后报告微软。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2130429982266843333",
+  "extra_urls": [
+   "https://openai.com/index/vulnerability-response-with-ai/",
+   "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-142748"
+  ],
+  "metrics": {
+   "likes": 2061,
+   "reposts": 192,
+   "replies": 292,
+   "views": 286208,
+   "bookmarks": 319
+  },
+  "time": "12-09 06:31 上海",
+  "heat": 4993,
+  "why": "这是 OpenAI 自己说明模型参与发现并协助修补广泛使用的 Windows 组件漏洞，而且微软已经发布补丁。比早间平台转述多了发现方、波及产品和已修补这一点。",
+  "verify": "对照 OpenAI 2026-12-08 文章和微软安全更新指南：漏洞为 CVE-2026-142748（NemesIIS），是 .NET Framework 上无需认证的远程代码执行，影响允许运行时编译的 IIS 应用；微软 12 月 8 日发布修复。.NET 5 及以后和 .NET Core 不受影响。OpenAI 帖未写漏洞编号。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "Polymarket 转述 Politico：特朗普的“超级智能工作组”召集顶级 CEO 到白宫，标题把背景写成担忧 AI 破解加密。路透社援引一名政府官员：该工作组 12 月 9 日举办网络安全圆桌会，召集银行、公用事业等关键基础设施领域负责人和美国高级官员。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130452542878257246",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2130507742091592127",
+   "https://www.politico.com/news/2026/12/08/trumps-ai-task-force-summons-ceos-cybersecurity-roundtable-01199614"
+  ],
+  "metrics": {
+   "likes": 1410,
+   "reposts": 214,
+   "replies": 92,
+   "views": 104695,
+   "bookmarks": 146
+  },
+  "time": "12-09 08:00 上海",
+  "heat": 2744,
+  "why": "白宫把银行、公用事业等关键基础设施的 CEO 拉到同一场网络安全圆桌，时间点接在近期 AI 与密码学弱点的讨论之后。会议本身不等于已经出台新的加密或监管措施。",
+  "verify": "对照 Politico（12 月 8 日）和路透社：确认 12 月 9 日白宫网络安全圆桌，议题是加固银行、公用事业、医院、管道等关键基础设施，防范 AI 带来的网络威胁。报道提到摩根大通 CEO 杰米·戴蒙、高盛 CEO 大卫·所罗门等出席。Polymarket 标题中的“amid fears of AI breaking cryptography”是它的概括，路透社帖没有把会议写成专门讨论破解加密。未见公开的会议成果。"
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "MaxForAI 称，Weight Space Labs 发布 Theta，一个专门学习其他神经网络权重的基础模型。他们从 Hugging Face 的 320 多万个模型中筛选出 5 万个，覆盖 2345 种架构、55 类任务，训练集规模约 1700 亿 Weight Tokens。博主称有 0.2B、1B 和 3B 三个版本。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2130469081065415040",
+  "extra_urls": [
+   "https://weightspacelabs.ai/theta/",
+   "https://huggingface.co/weightspacelabs/theta-3B"
+  ],
+  "metrics": {
+   "likes": 151,
+   "reposts": 13,
+   "replies": 17,
+   "views": 9144,
+   "bookmarks": 81
+  },
+  "time": "12-09 09:06 上海",
+  "heat": 329,
+  "why": "把训练好的模型权重本身当作一种数据，训练专门理解和生成权重的模型。收藏 81，高于不少同热度的资讯帖，属于可跟进的研究方向，距离替代大规模训练还远。",
+  "verify": "对照 Weight Space Labs 的 Theta 介绍页和 Hugging Face 上的 theta-3B：确认这是把神经网络权重编码进可微潜在空间、再解码回可用网络的基础模型，训练用了 5 万个筛选后的开放权重模型。博主写的 0.2B 和 1B 两个版本、2345 种架构、55 类任务和 1700 亿 token，本次没有在官方页逐项核对。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "纽约时报中文网：检方指控 Megaspeed 参与将英伟达芯片转移至中国。情报表明，这家公司与中国情报机构的关系比之前所知更为密切；美国情报人员正在调查，该公司的成立是否就是为了获取可供中国企业使用的尖端芯片。同账号另一帖称，多名现任和前任高管与中国国安部有联系，官员未透露身份。这是早报所报司法部替代起诉书点名 Megaspeed 之后的情报层面新说法。",
+  "author": "@nytchinese",
+  "url": "https://x.com/nytchinese/status/2130490115957158087",
+  "extra_urls": [
+   "https://x.com/nytchinese/status/2130497677804638702",
+   "https://cn.nytimes.com/business/20261209/nvidia-megaspeed-huang-china-mss/"
+  ],
+  "metrics": {
+   "likes": 30,
+   "reposts": 6,
+   "replies": 4,
+   "views": 8081,
+   "bookmarks": 1
+  },
+  "time": "12-09 10:30 上海",
+  "heat": 89,
+  "why": "早报写的是起诉书里的转运指控。这条把 Megaspeed 多名高管与中国国安部的接触写进同一条芯片转运线，但情报调查不等于已经认定该公司是情报机构设立的掩护公司。",
+  "verify": "对照纽约时报中文网 2026-12-09 及 CNBC、Business Standard 对纽约时报的转述：多名现任和前任高管曾与中国国家安全部接触，部分可能是情报资产；身份和谈话内容未披露。官员表示，没有证据表明国安部把 Megaspeed 设立为掩护公司。“正在调查是否就是为了获取芯片”仍是调查方向，不是结论。互动很低，因是早报案件的新细节收入，标价值观察。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "立场账号称，胡塞武装一枚导弹击中沙特首都利雅得高 302 米的王国中心大厦（Kingdom Tower），并称这是 48 小时内利雅得第二座被击中的摩天楼。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2130447956033806702",
+  "extra_urls": [
+   "https://x.com/spectatorindex/status/2130451169248162027",
+   "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+   "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da"
+  ],
+  "metrics": {
+   "likes": 1301,
+   "reposts": 269,
+   "replies": 59,
+   "views": 211197,
+   "bookmarks": 168
+  },
+  "time": "12-09 07:42 上海",
+  "heat": 3250,
+  "why": "打击落在利雅得地标，而且发生在胡塞此前警告该楼是“合法目标”、以及约两天前 Fayṣaliyah 方向另一座摩天楼遇袭之后。首都地标被击中，比边境交火更能说明冲突外溢。",
+  "verify": "对照 BBC、半岛电视台、美联社和 The National（2026-12-09）：胡塞投射物击中利雅得 99 层的王国中心，造成建筑损坏，至少 13 人受伤（7 名沙特人、6 名外国人）。沙特方面称防空拦截了另外的弹道导弹和巡航导弹。约 12 月 6 日，胡塞无人机曾击中利雅得 Al Faisaliah 大厦，损伤有限、无人受伤，与“48 小时内第二座摩天楼”可以对上，但间隔是否刚好 48 小时未逐小时核对。伤亡数字不是原帖所写。",
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "彭博称，美国国会有望在未来几天通过新的出口管制，两党议员希望阻止英伟达、阿斯麦等公司向中国出售先进人工智能芯片和设备。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2130512828872171837",
+  "extra_urls": [
+   "https://news.bloomberglaw.com/tech-and-telecom-law/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+  ],
+  "metrics": {
+   "likes": 9,
+   "reposts": 3,
+   "replies": 4,
+   "views": 13226,
+   "bookmarks": 0
+  },
+  "time": "12-09 12:00 上海",
+  "heat": 90,
+  "why": "若写入国防授权法案，限制的不只是个案转运，而是对华先进 AI 芯片和半导体设备出口的立法约束。目前仍是“有望”，不是已经通过。",
+  "verify": "对照 Bloomberg Law 等报道：相关内容涉及拟纳入 2027 财年国防授权法案的 AI Overwatch Act、Chip Security Act 和 MATCH Act，针对对华先进芯片及设备。法案尚未成为法律，需两院通过并由总统签署。有参议员表示，针对芯片制造设备的 MATCH Act 可能推迟到明年。帖子互动低，因与英伟达对华出口这条线相关收入，标价值观察。",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "联合早报：阿富汗星期三说，阿军空袭巴基斯坦俾路支省一处与三军情报局（ISI）有关的设施，造成 24 名巴基斯坦情报和军事人员死伤，称是报复巴军日前对阿富汗的空袭。",
+  "author": "@zaobaosg",
+  "url": "https://x.com/zaobaosg/status/2130494370541375797",
+  "extra_urls": [
+   "https://www.zaobao.com.sg/news/world/story20261209-10125975"
+  ],
+  "metrics": {
+   "likes": 2,
+   "reposts": 0,
+   "replies": 0,
+   "views": 5480,
+   "bookmarks": 1
+  },
+  "time": "12-09 10:46 上海",
+  "heat": 30,
+  "why": "阿巴边境冲突升级到一方宣称打击对方情报机构相关设施。24 人死伤是阿方说法。",
+  "verify": "对照联合早报、中新网 2026-12-09：阿富汗国防部称，8 日晚约 10 时 30 分空袭俾路支省努什基地区一处与 ISI 相关的设施，报复巴军此前空袭阿富汗尼姆鲁兹省；阿方称 24 名巴基斯坦情报及军事人员死伤。巴基斯坦军方当时未回应，伤亡未经独立核实。帖子互动很低，因是跨境报复性空袭收入，标价值观察。",
+  "tags": [
+   "价值观察",
+   "待核实"
+  ]
  }
 ]
