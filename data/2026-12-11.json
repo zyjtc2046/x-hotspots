@@ -1,0 +1,193 @@
+[
+ {
+  "date": "2026-12-11",
+  "category": "AI",
+  "summary": "OpenAI 发帖“Meet your dot in ChatGPT”，推广 ChatGPT 里的个人智能体 Dot，称它几乎什么都能帮你做。这是本轮 AI 方向互动最高的一条，浏览约 46 万。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2131102053875544569",
+  "extra_urls": [
+   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "https://qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026"
+  ],
+  "metrics": {
+   "likes": 3375,
+   "reposts": 181,
+   "replies": 688,
+   "views": 459885,
+   "bookmarks": 478
+  },
+  "time": "12-11 03:01 上海",
+  "heat": 8224,
+  "why": "本轮 AI 方向热度最高。Dots 是 OpenAI 的主动式个人智能体，这条推广帖把产品推到大量用户面前；同一时期还有小范围测试让 Dot 代用户打电话。",
+  "verify": "对照 OpenAI 官网 12 月 2 日文章《Bringing dots to more people in ChatGPT》：Dots 已向全球 ChatGPT Plus、Pro、Business 等计划开放，定位是能主动承担持续事务的个人助理。本帖原文只有推广语，没有宣布新功能。Quartz 12 月 10 日：OpenAI 正小范围测试让 Dots 代用户拨打外呼电话，每次会表明自己是 AI；这是另一条消息，不是本帖原文。"
+ },
+ {
+  "date": "2026-12-11",
+  "category": "AI",
+  "summary": "OpenAI：GPT-6.2 Astra 自己编写软件，把冷冻电镜原始图像分析成蛋白质三维图；通常要数周的分析，部分数据集几小时就能完成。这些图能帮助科学家理解药物如何结合蛋白。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2131129311134650805",
+  "extra_urls": [
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "https://x.com/OpenAI/status/2131126423024984096"
+  ],
+  "metrics": {
+   "likes": 1412,
+   "reposts": 107,
+   "replies": 161,
+   "views": 74361,
+   "bookmarks": 190
+  },
+  "time": "12-11 04:49 上海",
+  "heat": 2609
+ },
+ {
+  "date": "2026-12-11",
+  "category": "AI",
+  "summary": "emollick 援引保险巨头 Swiss Re 对 2.2 亿英里行驶的分析：相对最严格的人类驾驶基准，Waymo 的财产损失索赔频率至少低 87.5%，人身伤害索赔频率低 86.6%。",
+  "author": "@emollick",
+  "url": "https://x.com/emollick/status/2131091377408876851",
+  "extra_urls": [
+   "https://waymo.com/blog/2026/12/swissre220milestudy/"
+  ],
+  "metrics": {
+   "likes": 508,
+   "reposts": 71,
+   "replies": 43,
+   "views": 28647,
+   "bookmarks": 99
+  },
+  "time": "12-11 02:19 上海",
+  "heat": 1005
+ },
+ {
+  "date": "2026-12-11",
+  "category": "Crypto",
+  "summary": "Cointelegraph：美国联邦存款保险公司（FDIC）董事会批准最终规则，落实其监管的稳定币发行人所适用的 GENIUS 法案。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131088866341708233",
+  "extra_urls": [
+   "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+   "https://x.com/Cointelegraph/status/2131088590180597988"
+  ],
+  "metrics": {
+   "likes": 339,
+   "reposts": 59,
+   "replies": 22,
+   "views": 33408,
+   "bookmarks": 28
+  },
+  "time": "12-11 02:09 上海",
+  "heat": 703,
+  "why": "GENIUS 法案是美国稳定币监管框架。FDIC 把最终规则落到它监管的发行主体上，和货币监理署此前的规则衔接，影响银行系稳定币怎么发、能不能附带收益。",
+  "verify": "对照 American Banker 12 月 10 日《FDIC finalizes GENIUS Act stablecoin rules》：FDIC 敲定规则，与货币监理署（OCC）协调起草，大体沿用 OCC 10 月的最终规则；对并非“仅因持有、使用或保留支付型稳定币”而支付的收益安排，保留个案空间。FDIC 主席 Travis Hill 称仍在考虑是否就代币化存款提供更多指引。Cointelegraph 同一内容发了两条，已合并。"
+ },
+ {
+  "date": "2026-12-11",
+  "category": "国内形势",
+  "summary": "中央经济工作会议 12 月 9 日至 10 日在北京举行，习近平出席并发表重要讲话，总结 2026 年经济工作、部署 2027 年经济工作。新华社通稿：把实施扩大内需战略和就业优先战略摆在突出位置；实施更加积极有效的财政政策和适度宽松的货币政策，综合运用降准降息；提出促进投资止跌回稳、努力稳住房地产市场。",
+  "author": "@Ft1hoj",
+  "url": "https://x.com/Ft1hoj/status/2130990317717582176",
+  "extra_urls": [
+   "https://www.xinhuanet.com/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
+   "https://x.com/fxtrader/status/2130974019960926397",
+   "https://x.com/XHNews/status/2130969913846333448"
+  ],
+  "metrics": {
+   "likes": 157,
+   "reposts": 2,
+   "replies": 0,
+   "views": 140173,
+   "bookmarks": 14
+  },
+  "time": "12-10 19:37 上海",
+  "heat": 879,
+  "why": "中央经济工作会议是部署明年经济工作的最高级别年度会议。2027 年的财政、货币、内需和就业定调，直接影响 A 股、港股和人民币预期。该帖浏览超过 14 万，是本轮国内方向热度最高的一条。",
+  "verify": "对照新华社 12 月 10 日通稿《中央经济工作会议在北京举行 习近平发表重要讲话》：确认会议于 12 月 9 日至 10 日举行，七常委出席；2027 年把扩大内需战略和就业优先战略摆在突出位置；更加积极有效的财政政策；适度宽松的货币政策，综合运用降准降息等多种工具；促进投资止跌回稳；坚定不移控增量、分类施策去库存，努力稳住房地产市场。X 帖 @Ft1hoj 正文只写了会议召开和出席名单，上述政策要点来自新华社通稿。昨日早报、午报、晚报均未收录这次会议。"
+ },
+ {
+  "date": "2026-12-11",
+  "category": "国内形势",
+  "summary": "美国之音中文：美国总统特朗普 12 月 10 日表示，美国将延长与中国的贸易休战期。休战原定明年 1 月 10 日到期；双方预计下周在佛罗里达州举行的二十国集团峰会期间会晤。",
+  "author": "@VOAChinese",
+  "url": "https://x.com/VOAChinese/status/2131100693851439547",
+  "extra_urls": [
+   "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
+  ],
+  "metrics": {
+   "likes": 5,
+   "reposts": 0,
+   "replies": 0,
+   "views": 2173,
+   "bookmarks": 0
+  },
+  "time": "12-11 02:56 上海",
+  "heat": 16,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "category": "国际形势",
+  "summary": "纽约时报：前军方总长、中右翼的加迪·艾森科特在议会信任投票中胜出，取代本雅明·内塔尼亚胡成为以色列总理。路透社称，这是一个脆弱的少数派政府。美联社称，内塔尼亚胡进入反对党，以色列历史上最民族主义、最宗教化的一届政府随之解散。",
+  "author": "@nytimes",
+  "url": "https://x.com/nytimes/status/2131121875543867658",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2131122847951286464",
+   "https://x.com/AP/status/2131124896524541987",
+   "https://x.com/ZelenskyyUa/status/2131125904139252077",
+   "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b"
+  ],
+  "metrics": {
+   "likes": 1280,
+   "reposts": 349,
+   "replies": 58,
+   "views": 138558,
+   "bookmarks": 55
+  },
+  "time": "12-11 04:20 上海",
+  "heat": 2990,
+  "why": "昨日早报只报道信任投票定在 12 月 10 日。这次是表决结果：内塔尼亚胡结束其长期执政，以色列出现少数派新政府。对中东局势和以色列内外政策都是转折。",
+  "verify": "对照美联社《Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister》：艾森科特周四赢得议会信任投票，将成为下任总理，险胜使内塔尼亚胡进入反对党，并解散以色列历史上最民族主义、最宗教化的政府。路透社称新政府是脆弱的少数派政府。泽连斯基同日发帖祝贺艾森科特就任总理，互动更高，但是贺电，不作主帖。"
+ },
+ {
+  "date": "2026-12-11",
+  "category": "国际形势",
+  "summary": "Kobeissi Letter：道琼斯工业平均指数收跌近 1,600 点，美股当日蒸发 2 万亿美元市值。Spectator Index 也发帖称美股今日蒸发 2 万亿美元。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2131132708818710630",
+  "extra_urls": [
+   "https://x.com/spectatorindex/status/2131132961437495650",
+   "https://www.kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today"
+  ],
+  "metrics": {
+   "likes": 931,
+   "reposts": 108,
+   "replies": 67,
+   "views": 82600,
+   "bookmarks": 27
+  },
+  "time": "12-11 05:03 上海",
+  "heat": 1775
+ },
+ {
+  "date": "2026-12-11",
+  "category": "国际形势",
+  "summary": "泽连斯基：俄军最新一轮打击了基辅和第聂伯罗，在安全条件允许的地方，修复工作已经开始；部分城市仍有再次遇袭的威胁。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2131131460899819589",
+  "extra_urls": [
+   "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+  ],
+  "metrics": {
+   "likes": 929,
+   "reposts": 229,
+   "replies": 74,
+   "views": 44675,
+   "bookmarks": 12
+  },
+  "time": "12-11 04:58 上海",
+  "heat": 1763
+ }
+]
