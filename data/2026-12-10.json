@@ -586,5 +586,242 @@
   "heat": 8387,
   "why": "美国宪法规定总统须为自然出生公民。一位可能考虑 2028 年竞选的民主党众议员公开表示对修改这一条“持开放态度”，本身会成为党内争论点，但不是已经提出的修宪案。",
   "verify": "对照巴基斯坦《The News》12 月 10 日报道：卡纳在华盛顿国家新闻俱乐部说，他会在圣诞假期决定自己的政治前途，并在明年某个时候宣布，可能在 2027 年 1 月底前。被问到包括纽约市长曼达尼在内的外国出生美国人是否应有资格竞选总统时，他说愿意对此持开放态度，但“得有某种要求”。改变这一规则需要修改美国宪法。他没有提出具体修正案文本。"
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "路透社独家：两名知情人士称，中国 AI 公司 DeepSeek 正寻求在首次公开募股中获得约 2500 亿美元估值，并计划最早在明年 2 月初为上海上市提交文件。10 月一轮融资后，公司估值超过 6000 亿元人民币（约 900 亿美元）；6 月首次外部融资估值约 520 亿美元。DeepSeek 未回应置评。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2130980672076669047",
+  "extra_urls": [
+   "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+   "https://x.com/MaxForAI/status/2130974504046497854"
+  ],
+  "metrics": {
+   "likes": 28,
+   "reposts": 8,
+   "replies": 10,
+   "views": 28065,
+   "bookmarks": 4
+  },
+  "time": "12-10 18:59 上海",
+  "heat": 227,
+  "why": "从 6 月约 520 亿美元、10 月约 900 亿美元，到现在讨论约 2500 亿美元的上市估值，是这家开源大模型公司资本化节奏的明显加速。这是路透援引知情人士的说法，不是公司公告，也不是已经提交上市申请。",
+  "verify": "对照路透 12 月 10 日独家（Investing.com 转载）：DeepSeek is seeking a valuation of around $250 billion in an IPO，aims to file documents for the planned Shanghai listing by early February next year，two people with knowledge。10 月融资后估值超过 6000 亿元人民币（约 900 亿美元）；6 月首次外部融资约 520 亿美元。DeepSeek 未回应路透置评。MaxForAI 写的“最早于 2027 年 2 月 6 日前提交”与路透“by early February next year”及农历新年节点一致；“争取 2027 年年中登陆科创板”本次未在路透正文前段核对到，未写入摘要。"
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "MaxForAI 转述：美国国会两党议员 12 月 9 日提出名为 TRACE Act 的法案，要求 Hugging Face、GitHub 等开源平台，对上传或下载特定 AI 模型的用户进行身份登记。重点包括外国对手（含中国）开发的模型，以及达到规模或能力门槛的模型。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2130916053719089419",
+  "extra_urls": [
+   "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+  ],
+  "metrics": {
+   "likes": 107,
+   "reposts": 10,
+   "replies": 21,
+   "views": 20845,
+   "bookmarks": 23
+  },
+  "time": "12-10 14:42 上海",
+  "heat": 298,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "吴说区块链转述 Semafor：在 10 月约 63 亿美元被盗之后，币安禁止员工出差携带主力工作笔记本电脑，并限制软件下载权限。此前币安披露，一名工程师的笔记本电脑是那次攻击的入口。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2130955049488814510",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 43,
+   "reposts": 7,
+   "replies": 32,
+   "views": 16051,
+   "bookmarks": 7
+  },
+  "time": "12-10 17:17 上海",
+  "heat": 198
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "德国之声中文：中国汽车工业协会 12 月 10 日公布，今年 1 至 11 月中国汽车出口 1030.3 万辆，同比增长 62.4%，首次突破 1000 万辆。其中新能源汽车出口 517.4 万辆，同比增长 1.2 倍，占出口总量的 50.2%，累计占比首次超过一半。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2130969523323019767",
+  "extra_urls": [
+   "https://www.cls.cn/detail/2558431"
+  ],
+  "metrics": {
+   "likes": 16,
+   "reposts": 2,
+   "replies": 3,
+   "views": 4171,
+   "bookmarks": 1
+  },
+  "time": "12-10 18:15 上海",
+  "heat": 52,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Polymarket 称，一项研究显示，澳大利亚 16 岁以下社交媒体禁令生效后，使用社交媒体的儿童比禁令前更多。BBC 援引澳大利亚网络安全专员 eSafety 对 1400 多名 16 岁以下儿童的调查：10 至 15 岁儿童中，过去四周至少访问过一个被禁平台的比例只比禁令开始时下降 3 个百分点，至 81%。YouTube 和 Snapchat 的使用略降，但 Facebook、Instagram、Threads、TikTok、X、Reddit、Kick 和 Twitch 的使用比例高于禁令前。同一天，TikTok 因未按要求提交文件被罚 36.4 万澳元。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2130903587672961329",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/c64gn0jqnp09o",
+   "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/six-months-on-snapshot"
+  ],
+  "metrics": {
+   "likes": 2243,
+   "reposts": 261,
+   "replies": 96,
+   "views": 84472,
+   "bookmarks": 126
+  },
+  "time": "12-10 13:53 上海",
+  "heat": 3826,
+  "why": "澳大利亚的儿童社交媒体禁令是较早落地的国家级限制之一。半年评估显示，一部分账号被关掉，但儿童接触这些平台的比例没有明显下降，禁令是否有效本身成了争论点。本窗口这条的互动热度，在去掉马斯克无实质内容的帖子后最高。",
+  "verify": "对照 BBC 对 eSafety《Six Months On》的报道：调查对象超过 1400 名 16 岁以下儿童。“更多儿童在用”是分平台而言，不是所有平台都上升。总体“过去四周至少访问过一个被禁平台”的比例小幅下降 3 个百分点，至 81%。近 30% 的儿童有账号因限制被关闭或停用，但报告指出很多人另开了账号或转到其他平台。TikTok 被罚 36.4 万澳元，BBC 称这是该法首次用于追究科技公司未配合。"
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Cointelegraph：欧盟立法机构就创建数字欧元达成政治协议。欧盟理事会称，基本使用将免费，并且可以离线使用；同一协议还要求欧盟商店继续接受现金。这是政治协议，法律文本还须定稿并由理事会和欧洲议会正式核准。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2130981665975456203",
+  "extra_urls": [
+   "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+   "https://x.com/Reuters/status/2130931797160579534"
+  ],
+  "metrics": {
+   "likes": 79,
+   "reposts": 9,
+   "replies": 36,
+   "views": 22914,
+   "bookmarks": 6
+  },
+  "time": "12-10 19:03 上海",
+  "heat": 281,
+  "why": "今早已报欧洲央行将把数字欧元个人持有上限设为约 3000 欧元。这次是理事会和欧洲议会就数字欧元和现金保障达成政治协议，立法往前走了一步，但还不是正式通过，发行时间仍由欧洲央行决定，试点预计在 2027 年。",
+  "verify": "对照欧盟理事会 12 月 10 日新闻稿：Council and Parliament reached political agreement on the creation of the digital euro and a strengthened role for euro cash。基本服务包括持有、发送和接收数字欧元，对消费者免费；可离线使用。新规则原则上禁止商店拒收现金。文本还规定钱包持有上限，但具体上限将由理事会实施决定、根据欧洲央行建议确定，新闻稿没有写出 3000 欧元这个数。下一步是文本定稿并正式核准。"
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "BBC：英国内政部称，因遣返移民的外交争执，厄立特里亚国民将被禁止访问英国。内政大臣 Shabana Mahmood 称，这是首次对整个国家实施一揽子签证暂停。禁令涵盖旅游、探亲和商务，于周四格林尼治时间 15:00（北京时间 23:00）生效。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2130978360041873896",
+  "extra_urls": [
+   "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+  ],
+  "metrics": {
+   "likes": 145,
+   "reposts": 36,
+   "replies": 36,
+   "views": 77041,
+   "bookmarks": 22
+  },
+  "time": "12-10 18:50 上海",
+  "heat": 711
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "立场账号引述普京年度记者会：俄罗斯核武库总量是北约所有国家加起来的许多倍，部分战术核武器的威力是广岛原子弹的 40 倍。爱尔兰广播电视台援引法新社和路透社：普京称俄罗斯核武器优于北约，并贬低法国的核力量，说只有业余人士才会认为法国的核保护伞能替代美国的。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2130975950397415770",
+  "extra_urls": [
+   "https://www.rte.ie/news/world/2026/1210/1602432-vladimir-putin-speech/"
+  ],
+  "metrics": {
+   "likes": 188,
+   "reposts": 32,
+   "replies": 41,
+   "views": 23477,
+   "bookmarks": 28
+  },
+  "time": "12-10 18:40 上海",
+  "heat": 498,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "华尔街日报中文：美国联邦调查局局长卡什·帕特尔近日悄然访问莫斯科，是 2013 年以来已知首次有 FBI 局长访俄。BBC：美国司法部长 Todd Blanche 披露，帕特尔上周末飞往莫斯科会见俄方对口部门，行程事先没有公布；司法部称此行涉及网络安全、反恐等议题。",
+  "author": "@ChineseWSJ",
+  "url": "https://x.com/ChineseWSJ/status/2130920477119975915",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/c9m2jrd2re1lo",
+   "https://x.com/BBCWorld/status/2130986854568649043"
+  ],
+  "metrics": {
+   "likes": 8,
+   "reposts": 0,
+   "replies": 3,
+   "views": 8160,
+   "bookmarks": 0
+  },
+  "time": "12-10 15:00 上海",
+  "heat": 53
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "BBC：新加坡樟宜机场集团称，其一个云端计算环境遭未经授权访问，约 170 万名乘客与机票预订相关的个人资料（包括护照信息）被窃取。公司称关键机场系统未受影响，信用卡和银行资料没有泄露，航班运行正常。事件于周日被发现。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2130987983570346300",
+  "extra_urls": [
+   "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+  ],
+  "metrics": {
+   "likes": 10,
+   "reposts": 13,
+   "replies": 3,
+   "views": 22250,
+   "bookmarks": 0
+  },
+  "time": "12-10 19:28 上海",
+  "heat": 164
+ },
+ {
+  "date": "2026-12-10",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "路透社：SK 海力士周四表示，正考虑在马来西亚建设芯片后道工序工厂，以提高生产效率，并应对存储芯片供需和供应链变化。公司尚未决定马来西亚境内的具体地点，也未披露投资额和工厂规模。韩国媒体 THE ELEC 援引业内人士称，董事会近日已决定在马来西亚建设大型后道工厂，目标 2028 年开始运营。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2130933053019058372",
+  "extra_urls": [
+   "https://www.streetinsider.com/Reuters/South+Koreas+SK+Hynix+considers+chip+back-end+processing+facility+in+Malaysia/27458421.html"
+  ],
+  "metrics": {
+   "likes": 84,
+   "reposts": 18,
+   "replies": 5,
+   "views": 149708,
+   "bookmarks": 14
+  },
+  "time": "12-10 15:50 上海",
+  "heat": 911
  }
 ]
