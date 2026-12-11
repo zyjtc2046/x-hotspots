@@ -426,5 +426,258 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Disclose.tv 援引《纽约时报》：美国官员向古巴领导层施压，要求接受流亡土耳其，否则面临被入侵的风险。",
+  "author": "@disclosetv",
+  "url": "https://x.com/disclosetv/status/2131331933586227482",
+  "extra_urls": [
+   "https://en.apa.az/america/nyt-us-offers-cuban-leaders-exile-in-turkiye-or-risk-of-military-operation-541655"
+  ],
+  "metrics": {
+   "likes": 1464,
+   "reposts": 243,
+   "replies": 45,
+   "views": 68686,
+   "bookmarks": 162
+  },
+  "time": "12-11 18:15 上海",
+  "heat": 2742,
+  "why": "美国对古巴施压升级到要求领导层流亡，并拿委内瑞拉的先例作威胁。这关系到加勒比局势和美国对外用兵的走向，本时段国际方向里热度最高的实质新闻之一。",
+  "verify": "对照 APA 12 月 11 日转述《纽约时报》：特朗普政府向古巴政治领导层提出流亡土耳其，否则面临与委内瑞拉相同的命运；提议涉及 6 人，包括古巴国家主席迪亚斯-卡内尔和前领导人劳尔·卡斯特罗。消息人士称古巴领导人无意离开，并认为美国正忙于伊朗，对古巴动武的威胁不可信；据现任和前任美国官员，只有一名古巴政府成员同意离开。这是援引消息人士的报道，不是官方宣布。12 月 6 日早报报过的是中情局局长 5 月访古时的警告，这次是新进展。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "歸藏（op7418）：OpenAI 在中国注册了全资子公司，不知道要来做什么业务。",
+  "author": "@op7418",
+  "url": "https://x.com/op7418/status/2131285399347864012",
+  "extra_urls": [
+   "https://www.zaobao.com.sg/news/china/story20261211-10141840",
+   "https://www.nbd.com.cn/articles/2026-12-11/4675894.html"
+  ],
+  "metrics": {
+   "likes": 186,
+   "reposts": 6,
+   "replies": 68,
+   "views": 49570,
+   "bookmarks": 30
+  },
+  "time": "12-11 15:10 上海",
+  "heat": 620,
+  "why": "这是 OpenAI 在中国大陆设立的首家子公司。它一边指责中国开发商“蒸馏”其模型、支持收紧芯片出口，一边在硬件供应链集中的中国落地，值得关注其真实用途。",
+  "verify": "对照联合早报 12 月 11 日引述路透社：子公司名为奥链（上海）供应链管理有限公司，10 月 12 日在上海自贸区注册；OpenAI 发言人说新公司将为供应链运营提供支持。每经援引天眼查：注册资本 50 万元，由 OAI International, Inc. 全资持股。OpenAI 仍未向中国大陆和香港开放其模型和 ChatGPT。注册在 10 月，今天才被媒体披露。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "彭博：上海 AI 公司 MiniMax 称，其最新基础模型在包括密码学在内的前沿研究领域表现出意外能力，目前只向部分机构和开发者开放。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2131296687456948701",
+  "extra_urls": [
+   "https://www.panews.io/articles/01a2641c-82bc-71fd-a678-09d1c9df9073",
+   "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography"
+  ],
+  "metrics": {
+   "likes": 15,
+   "reposts": 4,
+   "replies": 5,
+   "views": 19676,
+   "bookmarks": 6
+  },
+  "time": "12-11 15:55 上海",
+  "heat": 150,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照 PANews 12 月 11 日转述彭博：模型为 M4；为防止滥用，公开版 M4 限制了部分前沿能力，公司计划让经过审核的研究机构、企业和开发者小规模测试保留相关能力的内部模型（MiniMax Internal Model）。M4 于 12 月 3 日发布。“意外能力”是公司说法。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Jack Dorsey 旗下的 Block 公布后量子安全计划，优先升级其应用和对外网络流量，目标是防范“先收集、后解密”的攻击。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131252834347692192",
+  "extra_urls": [
+   "https://block.xyz/inside/preparing-for-post-quantum-block-s-approach-to-long-term-security"
+  ],
+  "metrics": {
+   "likes": 117,
+   "reposts": 14,
+   "replies": 31,
+   "views": 31869,
+   "bookmarks": 4
+  },
+  "time": "12-11 13:00 上海",
+  "heat": 358,
+  "verify": "对照 Block 官网 12 月 11 日《Preparing for post-quantum》：准备工作覆盖 Cash App、Square、Bitkey、Proto 及公司系统；Square 硬件配置路径已使用混合后量子密钥交换，其他工作仍在测试、审查或评估阶段。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "吴说区块链转述 CoinShares：比特币 RSI 跌破 30，为 2018 年以来最低；MVRV 约 0.92，接近此前周期底部水平。CoinShares 认为市场对量子计算威胁比特币的担忧过度。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2131343707643203638",
+  "extra_urls": [
+   "https://cryptobriefing.com/coinshares-bitcoin-rsi-lowest-since-2018/",
+   "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+  ],
+  "metrics": {
+   "likes": 9,
+   "reposts": 1,
+   "replies": 9,
+   "views": 8014,
+   "bookmarks": 1
+  },
+  "time": "12-11 19:01 上海",
+  "heat": 69,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照 Crypto Briefing 12 月 11 日：CoinShares 双周报告称比特币 RSI 为 13，两周前为 17，远低于通常视为超卖的 30；MVRV 约 0.92。CoinDesk 12 月 11 日亚洲早盘：比特币跌超 4%，至略低于 46,700 美元，连续第二天下跌，此前周三曾短暂重回 5 万美元上方。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "纽约时报中文网：美国联邦执法部门搜查神韵艺术团纽约总部，这是针对该团体持续数年的刑事调查的一次重大升级。知情人士称，国土安全部特工搜查了神韵位于纽约州的总部园区龙泉寺，当局还搜查了多名法轮功相关人士的住所。",
+  "author": "@nytchinese",
+  "url": "https://x.com/nytchinese/status/2131283169295167495",
+  "extra_urls": [
+   "https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/",
+   "https://qz.com/federal-authorities-searched-shen-yun-headquarters-new-york-121026"
+  ],
+  "metrics": {
+   "likes": 232,
+   "reposts": 41,
+   "replies": 70,
+   "views": 48870,
+   "bookmarks": 36
+  },
+  "time": "12-11 15:01 上海",
+  "heat": 738,
+  "verify": "对照 Quartz 12 月 11 日转述《纽约时报》：搜查发生在 12 月 9 日，国土安全部特工清晨 6 点前开始搜查纽约州 Cuddebackville 的龙泉寺，调查人员一直待到下午；大陪审团传票发给美国各地法轮功地区协会负责人，至少一份传票索取与法轮功活动中使用未成年劳工有关的文件。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "路透社独家：英国称一家帮助中国提升间谍能力的中国机构，资助了欧洲、北美等地的研究者，领域从密码学到隐身技术。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131294171830812902",
+  "extra_urls": [
+   "https://www.investing.com/news/world-news/exclusivechina-institute-accused-of-spy-links-funds-research-across-us-europe-5081132"
+  ],
+  "metrics": {
+   "likes": 110,
+   "reposts": 52,
+   "replies": 14,
+   "views": 32979,
+   "bookmarks": 36
+  },
+  "time": "12-11 15:45 上海",
+  "heat": 448,
+  "verify": "对照路透社 12 月 11 日独家：英国军情五处 9 月的“间谍警报”称，中国通用技术研究院（CGTRI）与国家安全部有“非常紧密”的联系；路透查阅学术数据库，找到 2016 年以来 260 多篇获该机构支持的国际论文，涉及 20 多个国家的学者，其中 90 多篇涉及美国大学的学者。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "立场账号：据北仑应急通报，12 月 10 日宁波北仑区大碶街道宁波德业科技有限公司一车间及宁波睿诺包装材料有限公司发生火灾，共造成 3 人死亡、33 人受伤；帖文并称当地今年 8 月曾称已在珍珠棉生产等八类高风险企业实现 AI 火情预警“全覆盖”。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2131338201554112568",
+  "extra_urls": [
+   "http://www.news.cn/20261211/783fadc442fd41dea4108d9c3a51fb04/c.html"
+  ],
+  "metrics": {
+   "likes": 21,
+   "reposts": 1,
+   "replies": 3,
+   "views": 8009,
+   "bookmarks": 3
+  },
+  "time": "12-11 18:40 上海",
+  "heat": 71,
+  "tags": [
+   "立场账号",
+   "价值观察"
+  ],
+  "verify": "对照新华社 12 月 11 日电：12 月 10 日 14 时 52 分，北仑区大碶街道宁波德业科技股份有限公司一车间和宁波睿诺包装材料有限公司起火，造成 3 人死亡、33 人受伤；起火原因正在调查，已对相关企业涉事人员进行控制，火情于 11 日 3 时 39 分扑灭。帖中“AI 火情预警全覆盖”的说法来自当地 8 月发文，系统是否触发暂无公开回应。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "泽连斯基：昨夜俄罗斯用 150 多架攻击无人机和 28 枚导弹袭击了乌克兰 12 个地区和首都基辅，已报告 5 人死亡、11 人受伤，其中 3 名儿童；基辅一座桥梁两次遭导弹袭击。他称拦截导弹短缺，多个地区仍有巡航导弹威胁。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2131318762439630938",
+  "extra_urls": [
+   "https://www.kyivpost.com/post/92683"
+  ],
+  "metrics": {
+   "likes": 1422,
+   "reposts": 420,
+   "replies": 115,
+   "views": 74974,
+   "bookmarks": 30
+  },
+  "time": "12-11 17:22 上海",
+  "heat": 2899,
+  "verify": "对照基辅邮报 12 月 11 日：泽连斯基称俄军夜间袭击造成至少 5 人死亡，袭击了 12 个地区和基辅，俄方发射 150 多架攻击无人机和 28 枚导弹；袭击损坏了第聂伯罗彼得罗夫斯克州的一所幼儿园，以及扎波罗热的一座体育场、一家企业和能源设施。今早早报只报了基辅和第聂伯罗遇袭、开始修复，没有伤亡数字；这条给出了死亡和受伤人数及袭击规模，作为新进展收录。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "立场账号称，乌克兰远程无人机击中俄罗斯最大的硝酸铵生产设施之一——大诺夫哥罗德的 Acron 化工厂，工厂起火；该厂在俄罗斯军用炸药生产中扮演重要角色。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2131295143907009019",
+  "extra_urls": [
+   "https://www.kyivpost.com/post/92660"
+  ],
+  "metrics": {
+   "likes": 241,
+   "reposts": 38,
+   "replies": 7,
+   "views": 17569,
+   "bookmarks": 3
+  },
+  "time": "12-11 15:48 上海",
+  "heat": 418,
+  "tags": [
+   "立场账号"
+  ],
+  "verify": "对照基辅邮报 12 月 11 日：乌克兰监测频道 Exilenova+ 和俄罗斯媒体 Astra 称，Acron 化工厂夜间遇袭并发生大火；诺夫哥罗德州长确认该州遭 35 架无人机袭击，但未说明损失和伤亡；乌克兰方面未评论。同一夜乌斯季卢加港附近也报告起火。"
+ },
+ {
+  "date": "2026-12-11",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "立场账号称，委内瑞拉判处阿根廷律师、被其称为政治犯的 Germán Darío Giuliani 30 年监禁，并称这是对阿根廷总统米莱的挑衅。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2131252004626325540",
+  "extra_urls": [
+   "https://tn.com.ar/sociedad/2026/12/11/el-abogado-argentino-german-giuliani-fue-condenado-a-30-anos-de-prision-en-venezuela"
+  ],
+  "metrics": {
+   "likes": 933,
+   "reposts": 428,
+   "replies": 26,
+   "views": 49634,
+   "bookmarks": 55
+  },
+  "time": "12-11 12:57 上海",
+  "heat": 2200,
+  "tags": [
+   "立场账号"
+  ],
+  "verify": "对照阿根廷 TN 12 月 11 日：阿根廷律师 Germán Darío Giuliani 在委内瑞拉被判处 30 年监禁，判决由安索阿特吉州第四审判庭作出，同案还有其他人被判刑；他于 2025 年 5 月 22 日被拘，辩护方称没有证据，案件是政治迫害。“为了挑衅米莱”是立场账号的解读。"
  }
 ]
