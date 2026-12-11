@@ -1,0 +1,275 @@
+[
+ {
+  "date": "2026-12-12",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称它能端到端完成以往模型做不到的构建任务，发布视频也由模型自己制作；在编程、视觉设计和专业工作上达到前沿水平。同一订阅档位下，Plus、Pro、Business 的用量是 GPT-6.2 Astra 的 3 倍。奥尔特曼发帖称“请原谅我们上一个模型”。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2131466959531442389",
+  "extra_urls": [
+   "https://x.com/sama/status/2131470192236515461",
+   "https://x.com/dotey/status/2131470490195697806",
+   "https://x.com/emollick/status/2131471744556802165",
+   "https://openai.com/index/introducing-gpt-6-3-astra",
+   "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  ],
+  "metrics": {
+   "likes": 37512,
+   "reposts": 3608,
+   "replies": 1824,
+   "views": 3750090,
+   "bookmarks": 7975
+  },
+  "time": "12-12 03:11 上海",
+  "heat": 84242,
+  "why": "本轮全站热度最高的一条，浏览约 375 万。GPT-6.2 Astra 上月发布后口碑冷淡，6.3 是 OpenAI 在筹备上市前的一次纠偏，直接影响开发者和企业用户的模型选择与使用成本。",
+  "verify": "对照 OpenAI 官网《Introducing GPT-6.3 Astra》和 CNBC 12 月 11 日报道：确认 6.3 主打编程、专业工作和视觉设计，定位为更好合作的协作者，并首次能直接感知声音和动态；CNBC 称上一代 6.2 发布后用户反应冷淡，奥尔特曼承认 6.2 有用户不喜欢的地方。宝玉的帖子补充：API 价格与 6.2 相同，首次可直接听音频、看视频，目前只在 ChatGPT 的 Work 和 Codex 中可选；这些细节未逐项对照官方文档。3 倍用量来自 OpenAI 原帖。"
+ },
+ {
+  "date": "2026-12-12",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "TechCrunch：Anthropic 联合创始人之一将向 2022 至 2026 年出生的美国儿童赠送 Anthropic 股份。",
+  "author": "@TechCrunch",
+  "url": "https://x.com/TechCrunch/status/2131458768521015415",
+  "extra_urls": [
+   "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+  ],
+  "metrics": {
+   "likes": 54,
+   "reposts": 8,
+   "replies": 9,
+   "views": 22231,
+   "bookmarks": 7
+  },
+  "time": "12-12 02:39 上海",
+  "heat": 208,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Cointelegraph 援引 Glassnode：比特币矿工单位算力的日收入（hashprice）跌至约每 PH/s 每天 21 美元，为历史最低。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131471772692144591",
+  "extra_urls": [
+   "https://cryptobriefing.com/bitcoin-miners-record-low-hashprice/"
+  ],
+  "metrics": {
+   "likes": 80,
+   "reposts": 9,
+   "replies": 25,
+   "views": 23541,
+   "bookmarks": 1
+  },
+  "time": "12-12 03:30 上海",
+  "heat": 263,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "CoinDesk 早间简报提到：高盛在其比特币收益型 ETF（Bitcoin Premium Income ETF）上市前撤回了注册申请。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2131499639622824069",
+  "extra_urls": [
+   "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches"
+  ],
+  "metrics": {
+   "likes": 1,
+   "reposts": 2,
+   "replies": 0,
+   "views": 7654,
+   "bookmarks": 0
+  },
+  "time": "12-12 05:21 上海",
+  "heat": 43,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Cointelegraph：日本 SBI Holdings 对 XRP 金库公司 Evernorth 的 1.95 亿美元投资出现约 1.11 亿美元浮亏，Evernorth 在纳斯达克上市两个月后股价下跌 57%。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131486874724139183",
+  "extra_urls": [
+   "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth"
+  ],
+  "metrics": {
+   "likes": 73,
+   "reposts": 11,
+   "replies": 34,
+   "views": 23040,
+   "bookmarks": 2
+  },
+  "time": "12-12 04:30 上海",
+  "heat": 272,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "立场账号转述《时代》2026 年度人物专访：Anthropic CEO 达里奥·阿莫代伊否认想“把中共从地图上抹去”，称要防止的是威权政府借助强大 AI 加深对民众的压迫，并举例“看看香港发生了什么，看看维吾尔人遭遇了什么”。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2131277803777569175",
+  "extra_urls": [
+   "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+   "https://pjfp.com/dario-amodei-time-person-of-the-year-2026/"
+  ],
+  "metrics": {
+   "likes": 1874,
+   "reposts": 163,
+   "replies": 130,
+   "views": 175344,
+   "bookmarks": 366
+  },
+  "time": "12-11 14:40 上海",
+  "heat": 2946,
+  "why": "《时代》把阿莫代伊选为 2026 年度人物，他关于中国、AI 领先地位的表态会被放到中美科技竞争的语境里解读；这条中文转述浏览约 17.5 万。",
+  "verify": "对照《时代》页面确认阿莫代伊是 2026 年度人物（页面正文未能完整读取）；对照第三方对专访视频的分段摘要：阿莫代伊称目标是防止深度压迫，并提到香港和维吾尔人，而不是消灭中共。未直接核对《时代》专访原文逐字引语，中文帖中的引号内容以转述看待。",
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "立场账号：香港记者协会 12 月 10 日公布调查，受访公众对香港新闻自由的评分跌至该指数开始以来最低；亲政府的香港新闻工作者联会随后发声明谴责记协，指其调查方法不科学。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2131441381277393295",
+  "extra_urls": [
+   "https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journa",
+   "https://www.zaobao.com.sg/news/china/story20261210-10135162"
+  ],
+  "metrics": {
+   "likes": 156,
+   "reposts": 7,
+   "replies": 14,
+   "views": 16950,
+   "bookmarks": 8
+  },
+  "time": "12-12 01:30 上海",
+  "heat": 284,
+  "tags": [
+   "立场账号",
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "德国之声中文专访澳洲华裔记者成蕾：她 2020 年在 CGTN 任职期间被国安部门带走，被控“为境外非法提供国家秘密”，先后经历“指定居所监视居住”和看守所关押，失去自由 1154 天后于 2023 年刑满出狱并被驱逐出境，近日出版回忆录。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2131260915127550418",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 219,
+   "reposts": 29,
+   "replies": 109,
+   "views": 75208,
+   "bookmarks": 57
+  },
+  "time": "12-11 13:32 上海",
+  "heat": 711
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "泽连斯基：听取乌克兰安全局局长关于当天基辅恐怖袭击的初步调查汇报，4 人死亡；已锁定一名有理由怀疑的组织者，是一名与这场战争无关、但与俄罗斯有诸多联系、在乌克兰被占领土有房产的退役军人，案发时已从乌克兰越境进入波兰。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2131497938350182497",
+  "extra_urls": [
+   "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
+   "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+  ],
+  "metrics": {
+   "likes": 506,
+   "reposts": 112,
+   "replies": 30,
+   "views": 32496,
+   "bookmarks": 13
+  },
+  "time": "12-12 05:14 上海",
+  "heat": 977,
+  "why": "基辅市中心发生针对乌克兰军方高层的汽车炸弹袭击，死者中包括一名准将，说明战线之外的后方袭击风险上升；与前一天报道的俄军导弹无人机空袭不是同一事件。",
+  "verify": "对照 CBS 和《基辅独立报》：12 月 11 日中午前基辅市中心一辆汽车爆炸，至少 4 人死亡；警方告诉 CBS，死者中有北方作战司令部副司令、准将 Serhii Sirchenko 及两名军官；乌克兰检察机关称其为恐怖袭击。《基辅独立报》援引泽连斯基说法，嫌疑人经波兰后被带往白俄罗斯；泽连斯基原帖此段被截断，这一细节未在原帖中直接看到。官方尚未正式公布遇难者姓名，嫌疑人身份也未公开。"
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "Spectator Index：美国威斯康星州密尔沃基一处伊斯兰中心发生枪击，两人死亡，其中一人是受害者、一人是嫌疑枪手。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2131497025586024875",
+  "extra_urls": [
+   "https://x.com/spectatorindex/status/2131483004006756380",
+   "https://x.com/nytimes/status/2131487615912206428",
+   "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+   "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+  ],
+  "metrics": {
+   "likes": 608,
+   "reposts": 80,
+   "replies": 49,
+   "views": 82143,
+   "bookmarks": 30
+  },
+  "time": "12-12 05:11 上海",
+  "heat": 1351
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "华尔街日报独家：特朗普在最后关头向沙特提出要求——与以色列建立外交关系，否则核协议无法完成。",
+  "author": "@WSJ",
+  "url": "https://x.com/WSJ/status/2131492266430677313",
+  "extra_urls": [
+   "https://www.timesofisrael.com/liveblog_entry/trump-said-doubling-down-on-abraham-accords-condition-for-saudi-nuclear-deal/"
+  ],
+  "metrics": {
+   "likes": 143,
+   "reposts": 56,
+   "replies": 25,
+   "views": 35971,
+   "bookmarks": 50
+  },
+  "time": "12-12 04:52 上海",
+  "heat": 633
+ },
+ {
+  "date": "2026-12-12",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "Kobeissi Letter：特朗普呼吁美国永久采用夏令时，不再每年两次调表，并说“Lock the clock”。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2131486890784162210",
+  "extra_urls": [
+   "https://www.washingtonexaminer.com/news/senate/4831647/rick-scott-government-funding-daylight-saving-vote/"
+  ],
+  "metrics": {
+   "likes": 1884,
+   "reposts": 121,
+   "replies": 177,
+   "views": 166474,
+   "bookmarks": 109
+  },
+  "time": "12-12 04:30 上海",
+  "heat": 3519
+ }
+]
