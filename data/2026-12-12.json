@@ -271,5 +271,233 @@
   },
   "time": "12-12 04:30 上海",
   "heat": 3519
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "国内形势",
+  "author": "@bbcchinese",
+  "url": "https://x.com/bbcchinese/status/2131587431434690817",
+  "metrics": {
+   "likes": 465,
+   "reposts": 49,
+   "replies": 43,
+   "views": 27727,
+   "bookmarks": 85
+  },
+  "time": "12-12 11:10 上海",
+  "heat": 869,
+  "summary": "BBC 中文发布调查纪录片《“上岸”：千万中国毕业生求职记》：2026 年中国高校毕业生达 1270 万，创历史新高，城镇青年失业率升至近 19%。纪录片揭露一个兜售国企“保进”岗位的网络，并跟拍两名毕业生一年多的求职经历。",
+  "extra_urls": [
+   "https://www.bbc.co.uk/mediacentre/2026/bbc-eye-documentary-12-million-of-us",
+   "https://x.com/whyyoutouzhele/status/2131584830223872158"
+  ],
+  "why": "本轮去重后国内方向热度最高的一条，浏览约 2.8 万、收藏 85。1270 万毕业生叠加近 19% 的青年失业率，是观察中国就业和消费的核心背景；片中“保进国企”骗局也呼应 12 月 11 日巡查报过的 BBC 就业中介卧底调查。",
+  "verify": "对照 BBC 媒体中心 12 月 10 日介绍：片名《12 Million of Us: Young and Job Hunting in China》，由 BBC Eye 制作，确认 2026 年毕业生 1270 万、青年失业率接近 19%，并称揭露兜售“保证进入”国企岗位的网络。纪录片 12 月 10 日已发布，本条是 BBC 中文 12 月 12 日的推广帖。"
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "国际形势",
+  "author": "@business",
+  "url": "https://x.com/business/status/2131589884364067151",
+  "metrics": {
+   "likes": 14,
+   "reposts": 2,
+   "replies": 7,
+   "views": 17030,
+   "bookmarks": 2
+  },
+  "time": "12-12 11:20 上海",
+  "heat": 122,
+  "summary": "彭博：纳斯达克公布纳斯达克 100 年度成分调整，Anthropic 等五家公司将加入；被剔除的五家中包括 AI 云公司 CoreWeave。调整于 12 月 21 日开盘前生效。",
+  "extra_urls": [
+   "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+  ],
+  "why": "纳斯达克 100 在用户的指数关注名单里。Anthropic 上市后按快速纳入规则进入指数，跟踪该指数的 200 多个产品、逾 8000 亿美元资产需要相应调仓；CoreWeave 被剔除也反映 AI 云板块近期的走弱。",
+  "verify": "对照纳斯达克 12 月 11 日新闻稿：加入的五家为 Anthropic、通用汽车、希尔顿、金佰利、Medline；剔除的五家为 Alnylam、CoreWeave、DexCom、Microchip、Old Dominion。Anthropic 纳入此前已于 12 月 3 日按快速纳入条款宣布，本次新的是完整的加入和剔除名单。"
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "AI",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131552147099488496",
+  "metrics": {
+   "likes": 29,
+   "reposts": 25,
+   "replies": 10,
+   "views": 33571,
+   "bookmarks": 16
+  },
+  "time": "12-12 08:50 上海",
+  "heat": 314,
+  "summary": "路透社：正在国会推进的政府拨款法案包含一项条款，将授权总统任命美国版权局局长，为特朗普撤换现任局长 Shira Perlmutter 铺路；路透认为这可能带来对 AI 公司更友好的版权政策。",
+  "extra_urls": [
+   "https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "AI",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2131561230502625622",
+  "metrics": {
+   "likes": 33,
+   "reposts": 4,
+   "replies": 14,
+   "views": 12214,
+   "bookmarks": 15
+  },
+  "time": "12-12 09:26 上海",
+  "heat": 144,
+  "summary": "阑夕（_FORAB）：闲鱼发布 AI 相关商品治理公告，ChatGPT、Claude、Gemini 等大模型账号及代充代注册，以及各类 AI 的 API 密钥、中转接口和 Token 额度均被禁止上架；中转和 Token 转售即使是国内模型也不行。",
+  "extra_urls": [
+   "https://x.com/xiaohu/status/2131565720773464343",
+   "https://gizmozen.news/2026/12/11/xianyu-bans-overseas-ai-account-sales-and-restricts-api-access-and-token-resale-for-all-models/"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "Crypto",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2131585746591248825",
+  "metrics": {
+   "likes": 105,
+   "reposts": 14,
+   "replies": 25,
+   "views": 18121,
+   "bookmarks": 52
+  },
+  "time": "12-12 11:03 上海",
+  "heat": 322,
+  "summary": "_FORAB 转述彭博：越来越多华尔街机构进入币圈，主要交易与股票、原油、黄金等挂钩、以稳定币买卖的永续期货合约；这类合约没有到期日、周末也能交易，11 月名义成交额创下 1.1 万亿美元纪录。",
+  "extra_urls": [
+   "https://www.moneycontrol.com/news/business/markets/wall-street-quant-strategies-find-new-life-in-booming-24-7-crypto-derivatives-market-14101976.html"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "Crypto",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131501943713411325",
+  "metrics": {
+   "likes": 29,
+   "reposts": 2,
+   "replies": 17,
+   "views": 27426,
+   "bookmarks": 1
+  },
+  "time": "12-12 05:30 上海",
+  "heat": 197,
+  "summary": "Cointelegraph：Robinhood 11 月事件合约（预测市场）交易量同比增长 117%，达 65 亿张；同期加密货币交易量下降 48%，至 149 亿美元。",
+  "extra_urls": [
+   "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "国内形势",
+  "author": "@business",
+  "url": "https://x.com/business/status/2131599976761344410",
+  "metrics": {
+   "likes": 5,
+   "reposts": 5,
+   "replies": 0,
+   "views": 13001,
+   "bookmarks": 3
+  },
+  "time": "12-12 12:00 上海",
+  "heat": 86,
+  "summary": "彭博：中国要求国有企业帮助构建房地产发展新模式，作为重振陷入危机的房地产行业改革的一部分。",
+  "extra_urls": [
+   "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "国际形势",
+  "author": "@zaobaosg",
+  "url": "https://x.com/zaobaosg/status/2131569916306243791",
+  "metrics": {
+   "likes": 8,
+   "reposts": 1,
+   "replies": 4,
+   "views": 6831,
+   "bookmarks": 0
+  },
+  "time": "12-12 10:00 上海",
+  "heat": 50,
+  "summary": "联合早报：日本政府宣布未来五年投入 66.3 万亿日元用于军事开支，较上一轮防卫开支计划增加 54%，但仍低于美国要求盟友把国防开支提高到 GDP 3.5% 的目标。",
+  "extra_urls": [
+   "https://www.zaobao.com.sg/news/world/story20261211-10142568",
+   "https://english.kyodonews.net/articles/-/94320"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "国际形势",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131602457293721750",
+  "metrics": {
+   "likes": 4,
+   "reposts": 1,
+   "replies": 0,
+   "views": 19479,
+   "bookmarks": 0
+  },
+  "time": "12-12 12:10 上海",
+  "heat": 103,
+  "summary": "路透社：尽管美联储理事 Lisa Cook 的律师提出反对，白宫仍将按计划在周一举行针对她的听证会。",
+  "extra_urls": [
+   "https://www.investing.com/news/economy-news/white-house-to-proceed-with-hearing-for-feds-cook-despite-lawyers-objections-5082516"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "edition": "午报",
+  "category": "国际形势",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131599944477790657",
+  "metrics": {
+   "likes": 21,
+   "reposts": 10,
+   "replies": 3,
+   "views": 20188,
+   "bookmarks": 2
+  },
+  "time": "12-12 12:00 上海",
+  "heat": 148,
+  "summary": "路透社：德勤称其美国业务发生网络安全事件，涉及员工薪酬记录相关的个人信息，但客户和客户系统未受影响。",
+  "extra_urls": [
+   "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581"
+  ],
+  "tags": [
+   "价值观察"
+  ]
  }
 ]
