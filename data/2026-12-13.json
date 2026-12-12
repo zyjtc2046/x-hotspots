@@ -1,0 +1,350 @@
+[
+ {
+  "date": "2026-12-13",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "奥尔特曼转发 OpenAI 数学仓库的更新并写道“enjoy!”：OpenAI 12 月 12 日在其公开数学仓库新增 12 篇手稿，称证明了 Schanuel 猜想、abc 猜想的有效形式，以及对所有数域成立的扩展黎曼猜想（包含经典黎曼猜想），另有 Mumford–Tate 猜想、奇数 ζ 值的代数独立性等结果。这些结果建立在 OpenAI 11 月 24 日公布的“张量欧几里得几何”之上。",
+  "author": "@sama",
+  "url": "https://x.com/sama/status/2131815797458923800",
+  "extra_urls": [
+   "https://x.com/danintheory/status/2131803672946630736",
+   "https://x.com/MaxForAI/status/2131817730873676184",
+   "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+   "https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim"
+  ],
+  "metrics": {
+   "likes": 2786,
+   "reposts": 103,
+   "replies": 185,
+   "views": 209432,
+   "bookmarks": 267
+  },
+  "time": "12-13 02:17 上海",
+  "heat": 4656,
+  "why": "如果这些证明成立，黎曼猜想、abc 猜想等一批著名难题将在几天内被 AI 推进，是 AI 参与前沿数学研究的标志性事件；奥尔特曼这条浏览约 21 万，是本轮 AI 方向热度最高的一条。",
+  "verify": "对照 OpenAI 数学仓库 history.md 的 12 月 12 日条目：确认新增 12 篇手稿，包括扩展黎曼猜想（数域为有理数时即黎曼猜想）、Schanuel 猜想、abc 猜想等，并注明 12 月 7 日 Levent Alpöge 宣布与同事借助 Claude 在其中部分问题上取得结果。The Defiant 称 OpenAI 把成果归于一个未具名的内部模型，发布了检验部分结论的代码，但准备更新时并未运行证明检查器；Chip Dispatch 称约 42% 的主要结果做了 Lean 形式化，尚无独立数学家公开审阅。证明是否成立【待核实】。奥尔特曼原帖只有“enjoy!”一词，内容来自其引用的 @danintheory 帖子。",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "Lever News 调查：OpenAI、Anthropic 和 Google 一边警告 AI 可能引发毁灭性网络攻击，一边通过入股、收购外部安全公司或自研工具，布局从 AI 安全防护市场获利。",
+  "author": "@LeverNews",
+  "url": "https://x.com/LeverNews/status/2131581304458170565",
+  "extra_urls": [
+   "https://www.levernews.com/ai-giants-are-creating-a-crisis-and-selling-the-cure/"
+  ],
+  "metrics": {
+   "likes": 582,
+   "reposts": 204,
+   "replies": 8,
+   "views": 25898,
+   "bookmarks": 118
+  },
+  "time": "12-12 10:46 上海",
+  "heat": 1064
+ },
+ {
+  "date": "2026-12-13",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "橘子（oran_ge）评论 GPT-6.3 Astra：称它可能是今年最让人兴奋也最让人担心的模型发布，但用最强模型做出来的演示视频“并不真的具备任何商业价值”，个人很难靠最先进模型赚钱，企业也很难借此获得竞争优势。",
+  "author": "@oran_ge",
+  "url": "https://x.com/oran_ge/status/2131746899061608497",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 232,
+   "reposts": 24,
+   "replies": 45,
+   "views": 61896,
+   "bookmarks": 165
+  },
+  "time": "12-12 21:44 上海",
+  "heat": 849,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "The Information：Google 新的 Gemini 4 系列模型正在赢得企业客户，让 Google 重新与 Anthropic、OpenAI 竞争；但差距仍大，一家采购机构看到企业每买一个 Gemini 席位，就买约 10 个 Anthropic Claude 席位。",
+  "author": "@theinformation",
+  "url": "https://x.com/theinformation/status/2131788686077411736",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 19,
+   "reposts": 4,
+   "replies": 4,
+   "views": 5536,
+   "bookmarks": 6
+  },
+  "time": "12-13 00:30 上海",
+  "heat": 70,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Vitalik 批评强制后门提案：当前正经历“网络安全末日”，各地大量数据库遭到入侵，因此强制留后门比以往更糟，应该“积极地尽量减少一切数据收集”。",
+  "author": "@VitalikButerin",
+  "url": "https://x.com/VitalikButerin/status/2131663586212606177",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 2628,
+   "reposts": 432,
+   "replies": 185,
+   "views": 202904,
+   "bookmarks": 277
+  },
+  "time": "12-12 16:12 上海",
+  "heat": 4200,
+  "why": "本轮 Crypto 方向热度最高的一条，浏览约 20 万。加密与隐私政策的争论直接影响交易所、钱包和稳定币的合规走向。",
+  "verify": "原帖是观点评论，引用了另一条帖子。具体指哪一项强制后门提案、由哪个政府或机构提出，原帖正文没有说明，引用帖也未读取，【待核实】。未找到针对这条评论的外部报道。"
+ },
+ {
+  "date": "2026-12-13",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Cointelegraph：美国现货比特币 ETF 上周净流入约 5.709 亿美元，是 10 月下旬以来首次单周净流入。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131760784107548795",
+  "extra_urls": [
+   "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  ],
+  "metrics": {
+   "likes": 262,
+   "reposts": 47,
+   "replies": 63,
+   "views": 38098,
+   "bookmarks": 7
+  },
+  "time": "12-12 22:39 上海",
+  "heat": 672,
+  "why": "资金流向是判断机构对比特币态度的直接指标，连续六周净流出后首次转为净流入。",
+  "verify": "对照 The Block 12 月 12 日报道（基于 SoSoValue 数据）：上周净流入 5.709 亿美元，结束连续六周、合计约 77.8 亿美元的净流出；富达 FBTC 一周流入约 6.061 亿美元；现货以太坊 ETF 净流出 2180 万美元，连续第 11 周净流出。周五单日比特币 ETF 仍为净流出约 1.97 亿美元。"
+ },
+ {
+  "date": "2026-12-13",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Cointelegraph：以太坊等待退出质押的数量是等待进入的 3.4 倍；约 150 万枚 ETH（约 22 亿美元）排在退出队列中，需等待约 27 天，而排队进入的只有约 44.4 万枚。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131819133964530079",
+  "extra_urls": [
+   "https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth"
+  ],
+  "metrics": {
+   "likes": 178,
+   "reposts": 13,
+   "replies": 66,
+   "views": 34395,
+   "bookmarks": 9
+  },
+  "time": "12-13 02:31 上海",
+  "heat": 514
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "立场账号：12 月 12 日多名网友反映，国内多个平台疑似全面屏蔽 BBC 纪录片《上岸》相关内容，搜索“bbc上岸”“bbc毕业生求职”等关键词结果为空，相关讨论被限流；有网友因发观后感被微博禁言 15 天，网友改用“AAC”等代称讨论。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2131771054339064268",
+  "extra_urls": [
+   "https://x.com/whyyoutouzhele/status/2131755955733885094"
+  ],
+  "metrics": {
+   "likes": 1424,
+   "reposts": 103,
+   "replies": 42,
+   "views": 176482,
+   "bookmarks": 357
+  },
+  "time": "12-12 23:20 上海",
+  "heat": 2944,
+  "why": "纪录片本身昨天午报已报；这条是后续：浏览约 17.6 万，收藏 357，反映这部关于毕业生就业的纪录片在国内平台引发的传播和管控情况。",
+  "verify": "外部检索只找到该账号自己的电报频道及转载站的相同说法，属于同一来源的转述，不能算独立核实。平台屏蔽、禁言等均为网友反映，【待核实】。帖文写“10月12日”，与上下文的 12 月 12 日不符，应为笔误。",
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "立场账号转述：欧盟委员会主席冯德莱恩和欧洲理事会主席科斯塔将于 13 日在美国迈阿密 G20 峰会期间会见习近平，预计重点讨论中欧贸易失衡和俄乌战争；这将是双方自 2025 年 7 月北京峰会以来首次此类会晤。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2131788671099809978",
+  "extra_urls": [
+   "https://www.politico.eu/article/von-der-leyen-to-meet-chinas-xi-jinping-sunday/"
+  ],
+  "metrics": {
+   "likes": 43,
+   "reposts": 0,
+   "replies": 4,
+   "views": 22741,
+   "bookmarks": 4
+  },
+  "time": "12-13 00:30 上海",
+  "heat": 167,
+  "tags": [
+   "立场账号",
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "德国之声中文：习近平第四个任期几乎已无悬念，2027 年下半年的中共二十一大将调整数百个高级职位，包括政治局常委席位；他面临两难：撤换忠诚班底可能削弱掌控力，让亲信超龄留任又可能引起年轻官员不满。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2131750418048847894",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 60,
+   "reposts": 8,
+   "replies": 17,
+   "views": 32186,
+   "bookmarks": 8
+  },
+  "time": "12-12 21:58 上海",
+  "heat": 273
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "路透社：特朗普说，在纽约地铁遇害的华人移民（梁杰财）的家属已经抵达美国。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131839033466605868",
+  "extra_urls": [
+   "https://x.com/whyyoutouzhele/status/2131781127115313583"
+  ],
+  "metrics": {
+   "likes": 61,
+   "reposts": 16,
+   "replies": 12,
+   "views": 79675,
+   "bookmarks": 3
+  },
+  "time": "12-13 03:50 上海",
+  "heat": 512,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "Kobeissi Letter：2026 年第三季度全球半导体出口增加 820 亿美元，达到创纪录的 6000 亿美元，连续第六个季度增长；2026 年前三季度全球半导体贸易达 1.5 万亿美元，超过同期 1.2 万亿美元的石油和天然气出口。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2131834802928263558",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 424,
+   "reposts": 47,
+   "replies": 92,
+   "views": 86628,
+   "bookmarks": 37
+  },
+  "time": "12-13 03:33 上海",
+  "heat": 1141,
+  "why": "半导体贸易超过油气，说明 AI 投资正在改变全球贸易结构，与用户关注的英伟达、美光、SK 海力士等芯片股直接相关。",
+  "verify": "只找到 Hyperdash 转述了同样的数字（12 月 12 日 19:40 UTC 发布），内容与原帖几乎一致，可能同出一源，不算独立核实。原始统计机构未查明，具体数字【待核实】。"
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "纽约时报：国土安全部长 Markwayne Mullin 的一份内部备忘录显示，ICE 主张由自己调查涉及 ICE 的枪击事件。",
+  "author": "@nytimes",
+  "url": "https://x.com/nytimes/status/2131845532058345726",
+  "extra_urls": [
+   "https://www.thedailybeast.com/leak-exposes-markwayne-mullins-secret-memo-about-ice-shooting-investigations"
+  ],
+  "metrics": {
+   "likes": 85,
+   "reposts": 43,
+   "replies": 35,
+   "views": 83809,
+   "bookmarks": 6
+  },
+  "time": "12-13 04:15 上海",
+  "heat": 667
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "路透社：领导 2017 年加泰罗尼亚独立尝试的普伊格德蒙特在大赦裁决后结束九年流亡，返回西班牙。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131683047372112378",
+  "extra_urls": [
+   "https://apnews.com/article/spain-carles-puigdemont-catalonia-separatist-return-6f0ba566cfe7df5fdc41b813be4ab6d6",
+   "https://x.com/Reuters/status/2131837743580021165"
+  ],
+  "metrics": {
+   "likes": 220,
+   "reposts": 87,
+   "replies": 31,
+   "views": 44008,
+   "bookmarks": 5
+  },
+  "time": "12-12 17:30 上海",
+  "heat": 542
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "路透社：特朗普证实与乌克兰总统泽连斯基通了电话，形容通话积极，但对俄乌仍未达成和平协议表示不满。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131852842919211227",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 24,
+   "reposts": 6,
+   "replies": 22,
+   "views": 24889,
+   "bookmarks": 5
+  },
+  "time": "12-13 04:45 上海",
+  "heat": 201,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "路透社：美国副总统万斯将在 G20 峰会前对美国大型企业 CEO 表示，“全球化时代已经结束”，美国需要专注于创造就业和足以维持生活的工资的企业领导层。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131854120059355534",
+  "extra_urls": [
+   "https://x.com/business/status/2131839018841018831"
+  ],
+  "metrics": {
+   "likes": 23,
+   "reposts": 5,
+   "replies": 11,
+   "views": 26582,
+   "bookmarks": 6
+  },
+  "time": "12-13 04:50 上海",
+  "heat": 212,
+  "tags": [
+   "价值观察"
+  ]
+ }
+]
