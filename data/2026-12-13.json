@@ -346,5 +346,206 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "MaxForAI 转述前 OpenAI 研究员 Will DePue 的中国 AI 算力调查：估算中国企业能调用约 12.6 万张 Blackwell GPU（含 B200、B300、GB200、GB300），其中实际位于中国大陆的估计只有 2.7 万至 4 万张；六家中国头部 AI 实验室的模型中都发现了 Blackwell 硬件指纹。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2131933003534483727",
+  "extra_urls": [
+   "https://x.com/Byron_Wan/status/2131933932715450791"
+  ],
+  "metrics": {
+   "likes": 118,
+   "reposts": 16,
+   "replies": 11,
+   "views": 16464,
+   "bookmarks": 44
+  },
+  "time": "12-13 10:03 上海",
+  "heat": 302,
+  "why": "出口管制下中国 AI 公司还能拿到多少英伟达高端芯片，直接影响中美 AI 算力差距的判断，也和用户关注的英伟达相关。",
+  "verify": "检索到 Will DePue 本人在 X 上的原帖摘要：中国运营方可通过中国实验室和离岸亚洲云调用约 12.6 万张 Blackwell GPU，其中约 2.7 万至 4 万张在中国大陆境内，与 MaxForAI 的转述一致。这是基于模型权重硬件指纹、GitHub 日志和上市公司披露的估算，不是官方统计；DePue 原帖全文未打开。"
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Robinhood 完成首笔周末交易。CEO Vlad Tenev 称 24/7 交易即将上线，但没有给出日期。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131894616139985387",
+  "extra_urls": [
+   "https://cryptobriefing.com/robinhood-first-weekend-trade-24-7/"
+  ],
+  "metrics": {
+   "likes": 153,
+   "reposts": 14,
+   "replies": 38,
+   "views": 32516,
+   "bookmarks": 6
+  },
+  "time": "12-13 07:30 上海",
+  "heat": 419
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "立场账号：中国商务部新闻发言人 12 月 12 日表示，商务部近日约谈通用汽车等美国车企，了解美国《2026 年网联汽车安全法案》的具体情况，并提醒有关企业不要做有损中美经贸关系稳定的事。",
+  "author": "@KELMAND1",
+  "url": "https://x.com/KELMAND1/status/2131925776119599391",
+  "extra_urls": [
+   "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+   "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_3bd929dea1f341e5825d6766d155bbbc.html"
+  ],
+  "metrics": {
+   "likes": 18,
+   "reposts": 2,
+   "replies": 3,
+   "views": 1984,
+   "bookmarks": 1
+  },
+  "time": "12-13 09:34 上海",
+  "heat": 37,
+  "tags": [
+   "立场账号",
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "BBC 中文：习近平 12 月 13 日上午乘专机离开北京，赴美国迈阿密出席 G20 领导人峰会；这是他今年第二次访美，也是中美元首今年的第四次会晤。",
+  "author": "@bbcchinese",
+  "url": "https://x.com/bbcchinese/status/2131950671997923500",
+  "extra_urls": [
+   "https://x.com/KELMAND1/status/2131957456058142952"
+  ],
+  "metrics": {
+   "likes": 22,
+   "reposts": 1,
+   "replies": 1,
+   "views": 12586,
+   "bookmarks": 3
+  },
+  "time": "12-13 11:13 上海",
+  "heat": 91,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "Spectator Index：以色列前总理内塔尼亚胡宣布“今晚我们发起斗争，把以色列国还给犹太人民及其忠实伙伴”。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2131906096982024573",
+  "extra_urls": [
+   "https://x.com/zaobaosg/status/2131932667134242962",
+   "https://www.aa.com.tr/en/middle-east/netanyahu-declares-start-of-struggle-against-israels-new-government-amid-street-protests/4157156"
+  ],
+  "metrics": {
+   "likes": 1012,
+   "reposts": 181,
+   "replies": 143,
+   "views": 257383,
+   "bookmarks": 171
+  },
+  "time": "12-13 08:16 上海",
+  "heat": 3439,
+  "why": "本轮去重后热度最高的一条，浏览约 25.7 万。内塔尼亚胡 12 月 10 日在议会信任投票中输给艾森科特后转入反对党，这是他下台后首次公开号召支持者对抗新政府，以色列政局可能进入街头对抗阶段。",
+  "verify": "对照阿纳多卢通讯社 12 月 13 日报道：内塔尼亚胡周六说“Tonight we launch the struggle to return the State of Israel to the Jewish people and their loyal partners”，支持者在特拉维夫抗议艾森科特政府，部分人封锁阿亚隆高速公路并与警察冲突，警方称逮捕 16 人。联合早报也称特拉维夫当天有两场立场对立的集会、16 人被捕。Channel 12 所称内塔尼亚胡在交接时对艾森科特说“我们会让街头燃烧”，是媒体转述，未见原话录音。"
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "Polymarket：美国副总统万斯警告，如果工人的工资不随 AI 繁荣上涨，AI 热潮可能造就“世界上最愤怒的人群”。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2131899650919866607",
+  "extra_urls": [
+   "https://x.com/WSJ/status/2131913239269114272",
+   "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits"
+  ],
+  "metrics": {
+   "likes": 1727,
+   "reposts": 134,
+   "replies": 117,
+   "views": 79535,
+   "bookmarks": 121
+  },
+  "time": "12-13 07:51 上海",
+  "heat": 2800,
+  "why": "早报只报了万斯“将”在 G20 前对大企业 CEO 说“全球化时代已经结束”。这次是讲话已经发表，而且直接谈到 AI 带来的生产率增长要不要转化为工资，关系到美国对 AI 产业和劳动力市场的政策取向。",
+  "verify": "对照《卫报》12 月 12 日报道：万斯在佛罗里达多拉尔的商业圆桌会议（G20 峰会前）对 IBM、Anthropic、摩根大通等企业高管说，如果生产率的爆发没有伴随工人工资上涨，“我们将建成世界历史上生产率最高的经济体，同时拥有世界上最愤怒的人群”；他还说企业领袖要么让同胞分享繁荣，“要么我们就会得到社会主义”。《华尔街日报》同日称万斯警告企业必须提高工资，否则将承受选民的怒火。这是新闻转述，不是赔率。"
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "Polymarket：特朗普透露，俄罗斯总统普京将通过 Zoom 视频方式出席在迈阿密举行的 G20 峰会。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2131952104386482531",
+  "extra_urls": [
+   "https://x.com/business/status/2131949741244096625",
+   "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/"
+  ],
+  "metrics": {
+   "likes": 562,
+   "reposts": 57,
+   "replies": 38,
+   "views": 23326,
+   "bookmarks": 26
+  },
+  "time": "12-13 11:19 上海",
+  "heat": 891
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "美联社：路易斯安那州国会众议员决选结束，共和党赢得最后两个众议院席位，中期选举的众议院选举至此全部结束。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2131954022537965640",
+  "extra_urls": [
+   "https://x.com/nytimes/status/2131963034440532074",
+   "https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830"
+  ],
+  "metrics": {
+   "likes": 78,
+   "reposts": 42,
+   "replies": 15,
+   "views": 45887,
+   "bookmarks": 4
+  },
+  "time": "12-13 11:27 上海",
+  "heat": 424
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "路透社：也门胡塞武装称袭击了沙特吉达港和一条沙特石油管道。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2131957295743455726",
+  "extra_urls": [
+   "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143"
+  ],
+  "metrics": {
+   "likes": 33,
+   "reposts": 15,
+   "replies": 6,
+   "views": 26676,
+   "bookmarks": 4
+  },
+  "time": "12-13 11:40 上海",
+  "heat": 212,
+  "tags": [
+   "价值观察"
+  ]
  }
 ]
