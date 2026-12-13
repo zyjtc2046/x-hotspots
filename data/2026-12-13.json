@@ -547,5 +547,232 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "歸藏（op7418）演示：GPT-6.3 Astra 能根据键盘打字的声音判断正在输入的内容，他强调测试文字是随便打的。他随后测试读唇语：完全无声的视频里，90 个字猜出约 40 个。中间他一度怀疑打字声音案例“可能作弊”，之后说把详细日志交给 Gemini 审查，Gemini 认为没有作弊，是靠立体声定位、波形相关性聚类和按汉语拼音做的替换破译完成的。",
+  "author": "@op7418",
+  "url": "https://x.com/op7418/status/2132000510773432730",
+  "extra_urls": [
+   "https://x.com/op7418/status/2132013465883787667",
+   "https://x.com/op7418/status/2132027059912536334",
+   "https://x.com/op7418/status/2132045288743567767"
+  ],
+  "metrics": {
+   "likes": 309,
+   "reposts": 24,
+   "replies": 81,
+   "views": 82679,
+   "bookmarks": 134
+  },
+  "time": "12-13 14:31 上海",
+  "heat": 1062,
+  "tags": [
+   "值得收藏",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "小互：Character.AI 破产案中，法院指定的隐私监察员 Lucy Thomson 对出售方案提出意见；帖文称其 1.9 亿用户中超过 1 亿是未成年人。平台原计划以 2470 万美元把业务和用户数据打包卖给 Smirks and Pangs，并以 2000 万美元把聊天技术授权给迪士尼。",
+  "author": "@xiaohu",
+  "url": "https://x.com/xiaohu/status/2131981710585950493",
+  "extra_urls": [
+   "https://ppc.land/ask-first-sell-later-character-ai-ombudsman-wants-opt-in-for-chats"
+  ],
+  "metrics": {
+   "likes": 4,
+   "reposts": 0,
+   "replies": 9,
+   "views": 2697,
+   "bookmarks": 1
+  },
+  "time": "12-13 13:17 上海",
+  "heat": 32,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：比特币已跌破“Fire Sale”水平，称这种情况以前出现过，但比特币从未跌得这么深。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132060449810043344",
+  "extra_urls": [
+   "https://zippfeed.com/a/bitcoin-falls-below-fire-sale-threshold"
+  ],
+  "metrics": {
+   "likes": 217,
+   "reposts": 26,
+   "replies": 65,
+   "views": 28045,
+   "bookmarks": 18
+  },
+  "time": "12-13 18:29 上海",
+  "heat": 537,
+  "why": "比特币跌破一个代表持币者深度承压的链上估值标记，而且据称跌幅是历史上最深的一次，直接关系到用户关注的比特币走势和合约爆仓风险。",
+  "verify": "Cointelegraph 原帖没有给出“Fire Sale”对应的价格，也没有说明指标定义。聚合站 Zipp 转述 Cointelegraph：跌破这一门槛说明持币者承受异常严重的压力，但它是市场压力标记，不是确定的底部。第三方报价显示 12 月 13 日比特币约 4.78 万美元，巡查报过的一个 40 倍多单清算价约 4.70 万美元，可作价格参照。“从未跌得这么深”是 Cointelegraph 的说法，具体价位和指标口径【待核实】。"
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "吴说区块链转述链上调查员 ZachXBT：指控 Shane Qiu 控制 BTW 代币 99% 的供应量，通过 Binance Alpha、Bitget、Gate 等平台拉盘砸盘，把完全稀释估值（FDV）炒到 450 亿美元；并指他谎称与多个加密项目和创始人有关联。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2131983722857795748",
+  "extra_urls": [
+   "https://www.wublockchain.xyz/news/zachxbt-accuses-shane-qiu-of-btw-token-pump-and-dump-22008"
+  ],
+  "metrics": {
+   "likes": 119,
+   "reposts": 20,
+   "replies": 25,
+   "views": 21626,
+   "bookmarks": 8
+  },
+  "time": "12-13 13:25 上海",
+  "heat": 331,
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "彭博：中国财政部在中央经济工作会议后部署明年财政重点，表示地方政府专项债券可以用于清偿拖欠企业的账款；与一年前的表述相比，财政部这次明确把偿还政府欠款列为专项债的可能用途之一。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132016432221172209",
+  "extra_urls": [
+   "https://www.business-standard.com/world-news/china-sets-out-fiscal-priorities-eyes-local-bonds-to-clear-overdue-bills-126121300383_1.html"
+  ],
+  "metrics": {
+   "likes": 25,
+   "reposts": 10,
+   "replies": 6,
+   "views": 26750,
+   "bookmarks": 4
+  },
+  "time": "12-13 15:35 上海",
+  "heat": 198,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "联合早报：白宫称，特朗普将于 12 月 15 日迈阿密 G20 峰会结束后设晚宴款待习近平，但预计届时不会发布重大声明。",
+  "author": "@zaobaosg",
+  "url": "https://x.com/zaobaosg/status/2132034378599403936",
+  "extra_urls": [
+   "https://www.zaobao.com.sg/news/china/story20261213-10146428",
+   "https://www.afp.com/en/us-plays-down-expectations-trump-and-xis-g20-dinner"
+  ],
+  "metrics": {
+   "likes": 4,
+   "reposts": 2,
+   "replies": 0,
+   "views": 10839,
+   "bookmarks": 0
+  },
+  "time": "12-13 16:46 上海",
+  "heat": 62,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "泽连斯基：过去一周俄罗斯对乌克兰使用了约 1,740 架攻击无人机、近 1,500 枚航空炸弹和 80 多枚各型导弹，并提到扎波罗热公交车遇袭等针对平民的打击。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2132047004494643363",
+  "extra_urls": [
+   "https://www.kyivpost.com/post/92834"
+  ],
+  "metrics": {
+   "likes": 2465,
+   "reposts": 737,
+   "replies": 229,
+   "views": 76915,
+   "bookmarks": 38
+  },
+  "time": "12-13 17:36 上海",
+  "heat": 4828,
+  "why": "本轮热度最高的一条，点赞约 2,500、转发 737。这是泽连斯基对一周空袭规模的汇总，发布在 G20 峰会前夕；G20 期间俄乌战争预计是议题之一。扎波罗热公交车遇袭本身 12 月 12 日已报，这里的新内容是一周总量和他呼吁盟友不要扣下反导导弹。",
+  "verify": "对照基辅邮报 12 月 13 日报道：泽连斯基当天在 Telegram 称，过去一周俄军发射约 1,740 架攻击无人机、近 1,500 枚制导航空炸弹和 80 多枚各型导弹；他提到扎波罗热公交车遇袭造成 27 人死亡、50 多人受伤，以及切尔尼戈夫一家购物中心遇袭，并呼吁伙伴不要扣留反弹道导弹。这些数字是乌方说法。"
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "路透社：中国驻塞尔维亚大使馆称，塞尔维亚一家国防工厂爆炸中，20 多名中国工人受伤。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132002592519537046",
+  "extra_urls": [
+   "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
+   "https://x.com/Reuters/status/2132040345022063077"
+  ],
+  "metrics": {
+   "likes": 62,
+   "reposts": 22,
+   "replies": 9,
+   "views": 47254,
+   "bookmarks": 9
+  },
+  "time": "12-13 14:40 上海",
+  "heat": 368
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "路透社：俄罗斯称，其部队袭击了乌克兰敖德萨附近的三艘货船。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132018962128842941",
+  "extra_urls": [
+   "https://www.straitstimes.com/world/europe/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa"
+  ],
+  "metrics": {
+   "likes": 40,
+   "reposts": 30,
+   "replies": 3,
+   "views": 37433,
+   "bookmarks": 4
+  },
+  "time": "12-13 15:45 上海",
+  "heat": 308
+ },
+ {
+  "date": "2026-12-13",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "彭博：普京说，具备核打击能力的“萨尔马特”洲际弹道导弹在成功测试后已进入“战斗值班”，正式成为俄罗斯武库的一部分。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132061731492937877",
+  "extra_urls": [
+   "https://www.aa.com.tr/en/world/putin-says-russia-has-placed-new-sarmat-missile-system-on-combat-duty/4157289"
+  ],
+  "metrics": {
+   "likes": 38,
+   "reposts": 12,
+   "replies": 7,
+   "views": 19240,
+   "bookmarks": 0
+  },
+  "time": "12-13 18:35 上海",
+  "heat": 181,
+  "tags": [
+   "价值观察"
+  ]
  }
 ]
