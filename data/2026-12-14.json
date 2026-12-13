@@ -1,0 +1,421 @@
+[
+ {
+  "date": "2026-12-14",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "歸藏（op7418）展示 GPT-6.3 Astra 在“持续模式”下连续运行 6 小时做出的机甲飞行游戏，并附上试玩链接。",
+  "author": "@op7418",
+  "url": "https://x.com/op7418/status/2132077646934888751",
+  "extra_urls": [
+   "https://x.com/op7418/status/2132042011633144070"
+  ],
+  "metrics": {
+   "likes": 620,
+   "reposts": 62,
+   "replies": 89,
+   "views": 65756,
+   "bookmarks": 340
+  },
+  "time": "12-13 19:38 上海",
+  "heat": 1585,
+  "tags": [
+   "值得收藏"
+  ],
+  "why": "本轮 AI 方向热度最高的一条（浏览约 6.6 万）。它展示了 GPT-6.3 Astra 持续模式长时间自主完成大型项目的能力，延续了这几天围绕该模型的讨论。",
+  "verify": "原帖附有游戏链接，但游戏是否完全由模型自主完成、6 小时持续运行的具体设置，未能从外部来源核实。同一作者另一条帖子（收藏 436）汇总了前一天发布的 GPT-6.3 Astra 案例提示词，作为相关帖附在后面。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "Spectator Index 转述：微软总裁布拉德·史密斯说，AI 风险正出现“完美风暴”，呼吁国会加快 AI 监管，“在灾难发生前采取行动”。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2132207188924158353",
+  "extra_urls": [
+   "https://news.bloomberglaw.com/tech-and-telecom-law/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules"
+  ],
+  "metrics": {
+   "likes": 319,
+   "reposts": 56,
+   "replies": 36,
+   "views": 86776,
+   "bookmarks": 29
+  },
+  "time": "12-14 04:13 上海",
+  "heat": 999,
+  "why": "大型科技公司高管公开要求加快 AI 立法，关系到美国 AI 监管走向。",
+  "verify": "对照 Bloomberg Law 12 月 13 日报道：史密斯在 Fox News《The Sunday Briefing》上说“我们确实看到了完美风暴”，包括网络攻击激增，让正常机构难以跟上修补和安全措施；他呼吁即将由民主党主导的国会加快 AI 监管，并提到他上周发表的博客文章。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "歸藏（op7418）说，前一天发了很多 GPT-6.3 Astra 案例，很多人来问提示词，他已把提示词总结成一篇文章。",
+  "author": "@op7418",
+  "url": "https://x.com/op7418/status/2132042011633144070",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 277,
+   "reposts": 39,
+   "replies": 8,
+   "views": 36976,
+   "bookmarks": 436
+  },
+  "time": "12-13 17:16 上海",
+  "heat": 810,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "阿易（AYi_AInotes）用同一个提示词让 GPT-6.3 Astra 和 MiniMax M4 各做一段 30 秒水墨动画，没有指定画哪首古诗；他称赞 Astra 对中式审美和古诗的理解“非常超预期”。",
+  "author": "@AYi_AInotes",
+  "url": "https://x.com/AYi_AInotes/status/2132071512983384521",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 52,
+   "reposts": 3,
+   "replies": 24,
+   "views": 10979,
+   "bookmarks": 45
+  },
+  "time": "12-13 19:13 上海",
+  "heat": 203
+ },
+ {
+  "date": "2026-12-14",
+  "category": "AI",
+  "edition": "早报",
+  "summary": "TechCrunch：Anthropic 公布对 49.0074 万名 Claude 和 Claude Code 用户的调查结果，询问 AI 如何影响他们的生活、他们对公司有什么期待。",
+  "author": "@TechCrunch",
+  "url": "https://x.com/TechCrunch/status/2132198644056985814",
+  "extra_urls": [
+   "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  ],
+  "metrics": {
+   "likes": 22,
+   "reposts": 5,
+   "replies": 23,
+   "views": 16125,
+   "bookmarks": 6
+  },
+  "time": "12-14 03:39 上海",
+  "heat": 153,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照 TechCrunch 12 月 13 日报道：Anthropic 称这是“规模最大的定性研究”；被问及希望 Anthropic 改变什么时，最常见的回答是更安全地开发 AI（32%），其次是改善 AI 的获取（27%）。Anthropic 自己承认样本只来自自家平台用户，且需自愿参加 15 分钟访谈，存在自选择偏差，不能代表普通公众。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Vitalik 发帖说，如果以太坊因“AI 网络安全末日”崩溃，他的个人净资产会缩水约 90%，但他不会卖出，“我们会挺过这场 AI 网络安全末日”。",
+  "author": "@VitalikButerin",
+  "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 25988,
+   "reposts": 3078,
+   "replies": 2096,
+   "views": 1504131,
+   "bookmarks": 1261
+  },
+  "time": "12-13 20:34 上海",
+  "heat": 47691,
+  "why": "本轮四个方向中热度最高的一条，浏览约 150 万、点赞约 2.6 万。它把 AI 带来的网络安全风险和以太坊、加密资产安全直接联系起来。",
+  "verify": "这是 Vitalik 本人的观点帖，数字是他自述的个人持仓比例，无法外部核实。他所说的“AI 网络安全末日”没有在帖中具体指向某一事件；背景可能与近期 AI 冲击加密安全的讨论有关，这一点【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Vitalik 说，他认识通过传统金融被骗、却完全得不到银行帮助追回资金的人，传统金融所谓的“可逆性”并没有想象中可靠；他认为加密金融可以做到“自选可逆性”，例如一笔转账在两天内可以撤销。",
+  "author": "@VitalikButerin",
+  "url": "https://x.com/VitalikButerin/status/2132088143272923417",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 2737,
+   "reposts": 324,
+   "replies": 238,
+   "views": 242354,
+   "bookmarks": 215
+  },
+  "time": "12-13 20:20 上海",
+  "heat": 5376
+ },
+ {
+  "date": "2026-12-14",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Cointelegraph：Circle 本周 USDC 净增发约 12 亿美元，是这一稳定币过去一年被赎回约 87 亿美元之后第一个明显的回暖信号。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132166462311665868",
+  "extra_urls": [
+   "https://cryptobriefing.com/circle-usdc-net-issuance-1-2-billion/"
+  ],
+  "metrics": {
+   "likes": 368,
+   "reposts": 42,
+   "replies": 49,
+   "views": 43847,
+   "bookmarks": 17
+  },
+  "time": "12-14 01:31 上海",
+  "heat": 789,
+  "why": "稳定币供应是衡量加密市场美元流动性的指标，持续收缩后出现净增发值得关注。",
+  "verify": "对照 Crypto Briefing 12 月 13 日报道（基于 Circle 每周透明度数据）：截至 12 月 10 日的一周，总发行 148 亿美元、赎回 136 亿美元，净增 12 亿美元；流通量约 683 亿美元，储备约 685 亿美元。过去一年赎回约 87 亿美元。“回暖信号”是 Cointelegraph 的解读，数据本身不能证明市场复苏。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "Crypto",
+  "edition": "早报",
+  "summary": "Cointelegraph：据报道，Eric Trump 的净资产 15 个月内缩水约 80%，从约 13 亿美元降至约 2.7 亿美元。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2131985221662789977",
+  "extra_urls": [
+   "https://www.tokenpost.com/news/people/74002"
+  ],
+  "metrics": {
+   "likes": 415,
+   "reposts": 45,
+   "replies": 113,
+   "views": 101733,
+   "bookmarks": 16
+  },
+  "time": "12-13 13:31 上海",
+  "heat": 1000,
+  "verify": "对照 TokenPost 12 月 12 日报道（援引福布斯估算）：从 2025 年 9 月约 13 亿美元降至约 2.7 亿美元；其持有的 American Bitcoin 价值从 9.9 亿美元降至约 2000 万美元，该股较高点下跌 98%。属估算值。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "立场账号：烟台科技学院师生互扇事件后续。涉事教师姜秋鸿 12 月 12 日发视频自述，称事发后持续反思、睡眠很差，承认自己有过错，不愿再争论细节；帖文称其自述视频后来已被删除。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132042844550357504",
+  "extra_urls": [
+   "https://www.thepaper.cn/newsDetail_forward_34686675"
+  ],
+  "metrics": {
+   "likes": 1796,
+   "reposts": 91,
+   "replies": 229,
+   "views": 737884,
+   "bookmarks": 498
+  },
+  "time": "12-13 17:20 上海",
+  "heat": 5231,
+  "tags": [
+   "立场账号"
+  ],
+  "why": "本轮国内方向热度最高的一条，浏览约 74 万。事件 12 月 10 日早报已报，这条是涉事教师本人发声的后续，也反映处罚结果在网上引发的争议。",
+  "verify": "对照澎湃新闻 12 月 12 日报道：姜老师当天发视频称睡眠差、每天只睡三四个小时，对学校公开她的姓名感到不适，承认自己有过错；校方此前说明认定她在维持课堂秩序时“言行不当、简单粗暴”，已解除劳务合同，涉事学生被留校察看。视频后来被删除、网友对处罚尺度的质疑，只见于该立场账号的说法，【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "立场账号转述央视《焦点访谈》：山东聊城阳谷县 3 月已知新电厂预计 12 月底才能并网，仍在 4 月关停当地唯一热电厂，10 多万人供暖延误；旧电厂关停与煤炭清洁高效利用、淘汰小煤电机组的要求有关。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132173707774669280",
+  "extra_urls": [
+   "https://news.cnr.cn/native/gd/20261208/t20261208_527897552.shtml"
+  ],
+  "metrics": {
+   "likes": 76,
+   "reposts": 6,
+   "replies": 16,
+   "views": 19207,
+   "bookmarks": 11
+  },
+  "time": "12-14 02:00 上海",
+  "heat": 222,
+  "tags": [
+   "立场账号"
+  ],
+  "verify": "对照央广网转载的央视《焦点访谈》12 月 8 日报道：阳谷县城集中供暖覆盖 10 多万人，今年全部未如期供暖；旧热源森泉热电属 30 万千瓦以下需退出的机组，2026 年 4 月报告完成淘汰；新电厂调试中设备故障导致推迟。“挨冻 20 多天”“县发改局长称不可抗力”未在该报道中逐字核对，【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "德国之声中文：名为“新疆受害者资料库”的研究小组向美联社提供统计，称泄露的警方文件记录了 294 起羁押期间死亡事件，绝大多数涉及新疆南部喀什地区的两个县，文件时间范围仅为 2017 至 2018 年。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2132130550127190497",
+  "extra_urls": [
+   "https://apnews.com/article/xinjiang-detention-deaths-china-uyghurs-mourning-cf1607780391405051dc7d9d0751ff7c"
+  ],
+  "metrics": {
+   "likes": 92,
+   "reposts": 28,
+   "replies": 28,
+   "views": 11132,
+   "bookmarks": 15
+  },
+  "time": "12-13 23:08 上海",
+  "heat": 270,
+  "verify": "检索到美联社报道标题“研究小组发布中国新疆地区羁押死亡的新部分统计”，与帖文一致，但美联社页面读取超时，294 起、两个县等细节未逐项核对。数据来自研究小组对泄露文件的统计，中国官方未回应情况未知。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国内形势",
+  "edition": "早报",
+  "summary": "BBC 中文：习近平当地时间 12 月 13 日（周日）抵达美国佛罗里达州迈阿密，出席 G20 领导人峰会；这是他今年第二次访美，也是中美元首今年第四次会晤。白宫确认会后有小规模双边晚宴，预期不会宣布重大事宜。",
+  "author": "@bbcchinese",
+  "url": "https://x.com/bbcchinese/status/2132204960242868579",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 33,
+   "reposts": 5,
+   "replies": 0,
+   "views": 16243,
+   "bookmarks": 5
+  },
+  "time": "12-14 04:04 上海",
+  "heat": 135,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "帖文来自 BBC 中文，抵达消息与此前午报所报“离京赴美”衔接。未再找第二家媒体逐项核对，晚宴安排与昨天晚报所报一致。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "BBC：塞尔维亚一家炸药厂爆炸的死亡人数升至 14 人，仍有 6000 多名居民无法回家，1700 多人受伤；事故原因仍不清楚。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2132207994490237162",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/cm4gn5dd5w29o"
+  ],
+  "metrics": {
+   "likes": 135,
+   "reposts": 30,
+   "replies": 20,
+   "views": 138399,
+   "bookmarks": 9
+  },
+  "time": "12-14 04:16 上海",
+  "heat": 926,
+  "why": "爆炸发生在住宅区附近，伤亡和流离失所人数继续上升；此前报道提到 20 多名中国工人受伤。",
+  "verify": "对照 BBC 报道（部分内容来自路透）：死亡 14 人，超过 1700 人受伤，6000 多人仍流离失所；周日开始为期三天的哀悼，所有军事和国防工业设施加强安保；工厂负责人称最初爆炸发生在用自动化流程烘干炸药的建筑里。事故原因官方仍未公布。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "Kobeissi Letter：美国银行股 ETF（KBE）已连续 10 个交易日下跌，是 2005 年成立以来最长的连跌，期间累计下跌 10.5%，跌至 2026 年 3 月以来最低。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2132207177377210395",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 331,
+   "reposts": 31,
+   "replies": 54,
+   "views": 83029,
+   "bookmarks": 48
+  },
+  "time": "12-14 04:13 上海",
+  "heat": 964,
+  "why": "银行股持续走弱，与用户关注的美股市场和金融板块情绪相关。",
+  "verify": "找到的外部资料只能部分印证：Hollow Point Trading 12 月 13 日简报称 KBE 和区域银行 ETF KRE 本周每个交易日都收跌，截至周五（12 月 11 日）五个交易日均跌 6.34%；另一来源标题提到“连续九个交易日下跌”。连续 10 日、-10.5% 这两个数字【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "彭博：据了解相关评估的人士透露，乌克兰的欧洲盟友评估认为，乌克兰加入北约是成本最低的安全保障，尽管俄罗斯坚决反对。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132042860979450015",
+  "extra_urls": [
+   "https://www.kyivpost.com/post/92844"
+  ],
+  "metrics": {
+   "likes": 288,
+   "reposts": 61,
+   "replies": 50,
+   "views": 47368,
+   "bookmarks": 12
+  },
+  "time": "12-13 17:20 上海",
+  "heat": 618,
+  "verify": "对照 Kyiv Post 12 月 13 日转述：欧洲盟友评估认为北约第五条下的正式成员资格成本最低，10 年约需 4700 亿欧元、维持 46 万兵力；其他美方和“志愿者联盟”保障方案需 5800 亿至 6800 亿欧元。评估文件本身未公开。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "路透社：伊朗称五艘油轮在霍尔木兹海峡触碰水雷。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132201401631515070",
+  "extra_urls": [
+   "https://aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+  ],
+  "metrics": {
+   "likes": 39,
+   "reposts": 13,
+   "replies": 10,
+   "views": 35611,
+   "bookmarks": 4
+  },
+  "time": "12-14 03:50 上海",
+  "heat": 268,
+  "tags": [
+   "价值观察",
+   "待核实"
+  ],
+  "verify": "对照阿纳多卢通讯社 12 月 13 日报道：伊朗革命卫队海军称当天共五艘商船触雷，未说明船名和船员情况；美国中央司令部否认，称在国际公认航道上从未有船只触雷，主要航道今年早些时候已由美军清除并保持畅通。双方说法矛盾，事件本身【待核实】。热度低于门槛，因涉及霍尔木兹航运安全作为价值观察收入。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "路透社：比利时首相因五党执政联盟未能就预算达成一致而辞职，可能提前选举，未来数月政局不确定。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132207711341211952",
+  "extra_urls": [
+   "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+  ],
+  "metrics": {
+   "likes": 14,
+   "reposts": 5,
+   "replies": 2,
+   "views": 32461,
+   "bookmarks": 1
+  },
+  "time": "12-14 04:15 上海",
+  "heat": 196,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照美联社：比利时首相巴特·德韦弗周六（12 月 12 日）辞职，此前一年多预算僵局未能打破，王宫发表声明确认。事件发生在本窗口开始前约一天，路透这条是窗口内发布的后续解读。"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "国际形势",
+  "edition": "早报",
+  "summary": "彭博：英国首相伯纳姆表示，如果普京通过视频接入迈阿密 G20 峰会，他会当面质问普京的乌克兰战争，这可能让欧洲领导人与东道主特朗普产生冲突。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132208951567499697",
+  "extra_urls": [
+   "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/"
+  ],
+  "metrics": {
+   "likes": 52,
+   "reposts": 22,
+   "replies": 15,
+   "views": 20487,
+   "bookmarks": 2
+  },
+  "time": "12-14 04:20 上海",
+  "heat": 238,
+  "verify": "对照 Politico 12 月 13 日报道：伯纳姆对记者说，如果普京通过视频参加迈阿密会议，他不会离场，因为那只是“姿态”，不如直接当面指出；他还说俄乌和谈应在“中立领土”进行，暗指特朗普据报建议泽连斯基前往莫斯科。",
+  "tags": [
+   "价值观察"
+  ]
+ }
+]
