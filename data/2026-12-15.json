@@ -1,0 +1,485 @@
+[
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "OpenAI 发布 Skydive：在 ChatGPT 的 Mac 桌面版里用语音或文字直接操作电脑，官方称速度比现有的电脑操作能力快 10 倍以上；今天先向欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium 用户推送。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2132557293476823050",
+  "extra_urls": [
+   "https://x.com/sama/status/2132570430586376613",
+   "https://x.com/OpenAI/status/2132548735767036077",
+   "https://openai.com/index/meet-skydive/"
+  ],
+  "metrics": {
+   "likes": 32259,
+   "reposts": 2545,
+   "replies": 1678,
+   "views": 3947803,
+   "bookmarks": 10968
+  },
+  "time": "12-15 03:24 上海",
+  "heat": 81583,
+  "tags": [
+   "值得收藏"
+  ],
+  "why": "OpenAI 把“用嘴指挥电脑干活”做成了正式产品，语音操作电脑可能成为下一代交互入口，也会加剧与 Google、Anthropic 在智能体上的竞争。",
+  "verify": "对照 OpenAI 官网 12 月 14 日发布的《Meet Skydive》：确认可在 Mac 版 ChatGPT 桌面应用中通过语音或文字操作电脑，速度比现有电脑操作能力快 10 倍以上，首批面向欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium 用户，Windows 版将尽快推出。奥尔特曼同日发帖称“Skydive 非常快”。未核实：实际使用中的稳定性和速度，以及中文用户何时可用。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "Google 推出新版 Gemini agent：在一个连续对话里主动整理日程、提示重要邮件、跨应用代办杂事；先在美国、加拿大、澳大利亚、韩国的 Gemini 应用开放，免费使用，Gemini Live 也新增了免手操作能力。",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2132541837277598174",
+  "extra_urls": [
+   "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  ],
+  "metrics": {
+   "likes": 38,
+   "reposts": 2,
+   "replies": 13,
+   "views": 9186,
+   "bookmarks": 40
+  },
+  "time": "12-15 02:22 上海",
+  "heat": 150
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "DeepSeek 发布 V4.1-Flash-1214：网页、App、API 已同步更新，API 调用方式不变；官方称通过并行工具调用明显缩短任务耗时，并强化了后台操作电脑的能力。",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2132540123375907306",
+  "extra_urls": [
+   "https://api-docs.deepseek.com/news/news261214/"
+  ],
+  "metrics": {
+   "likes": 11,
+   "reposts": 0,
+   "replies": 7,
+   "views": 4138,
+   "bookmarks": 4
+  },
+  "time": "12-15 02:16 上海",
+  "heat": 46,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "芬兰总统斯图布在 G20 峰会上警告，未来六个月内可能出现“某种形式的 AI 灾难”，提到“失控的 AI 智能体”和“泛滥的前沿模型”等风险。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2132580099547451678",
+  "extra_urls": [
+   "https://apnews.com/video/finnish-president-warns-of-ai-catastrophe-within-next-6-months-71d3929c6fa044d88d4e0e7df4783645"
+  ],
+  "metrics": {
+   "likes": 99,
+   "reposts": 39,
+   "replies": 10,
+   "views": 28550,
+   "bookmarks": 13
+  },
+  "time": "12-15 04:54 上海",
+  "heat": 357,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "彭博：AI 搜索初创公司 Perplexity 完成新一轮融资，估值 350 亿美元，消息来自 CEO 阿拉温德·斯里尼瓦斯。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132577634387112231",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 20,
+   "reposts": 1,
+   "replies": 6,
+   "views": 14008,
+   "bookmarks": 1
+  },
+  "time": "12-15 04:45 上海",
+  "heat": 108,
+  "tags": [
+   "价值观察",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "Cointelegraph 援引 Grayscale：已有五条区块链上线抗量子钱包支持，而比特币仍停留在提案阶段。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132551533053034953",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 190,
+   "reposts": 33,
+   "replies": 56,
+   "views": 32993,
+   "bookmarks": 37
+  },
+  "time": "12-15 03:01 上海",
+  "heat": 563,
+  "why": "量子计算对现有加密签名的威胁近期持续发酵，各链抗量子进度的差异可能影响资金在比特币和其他链之间的配置。",
+  "verify": "只找到转载 Cointelegraph 这条快讯的页面（CryptoPanic、AiCoin），没有找到 Grayscale 报告原文。未核实：Grayscale 原文表述、具体是哪五条链，以及比特币提案的进展。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：美国商品期货交易委员会（CFTC）将于 12 月 15 日召集行业专家，讨论衍生品市场转向 7×24 小时交易，议题包括代币化、保证金要求和运营准备。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132561505392488769",
+  "extra_urls": [
+   "https://www.cftc.gov/PressRoom/PressReleases/9327-26"
+  ],
+  "metrics": {
+   "likes": 172,
+   "reposts": 35,
+   "replies": 18,
+   "views": 30265,
+   "bookmarks": 14
+  },
+  "time": "12-15 03:40 上海",
+  "heat": 452,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "CoinDesk：英国议会启动对稳定币、数字英镑和代币化的正式调查，研究它们能否增强金融韧性、提升英国竞争力；意见征集截至 1 月 25 日。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2132551199341551778",
+  "extra_urls": [
+   "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/"
+  ],
+  "metrics": {
+   "likes": 90,
+   "reposts": 19,
+   "replies": 18,
+   "views": 20301,
+   "bookmarks": 11
+  },
+  "time": "12-15 03:00 上海",
+  "heat": 283,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：比特币算力已连续 133 天低于一年前水平，创下纪录，持续时间是 2021 年中国禁止挖矿之后那次的两倍多。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132559006744879466",
+  "extra_urls": [
+   "https://cryptobriefing.com/bitcoin-hashrate-record-133-days-below-average/"
+  ],
+  "metrics": {
+   "likes": 64,
+   "reposts": 4,
+   "replies": 22,
+   "views": 24161,
+   "bookmarks": 2
+  },
+  "time": "12-15 03:31 上海",
+  "heat": 234,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "立场账号：12 月 14 日 G20 会议现场，记者拍到美国国务卿鲁比奥与中国外交部长王毅之间气氛尴尬。（帖文配视频）",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132527902021279790",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 633,
+   "reposts": 54,
+   "replies": 55,
+   "views": 89259,
+   "bookmarks": 111
+  },
+  "time": "12-15 01:27 上海",
+  "heat": 1399,
+  "tags": [
+   "立场账号",
+   "待核实"
+  ],
+  "why": "中美元首 12 月 15 日将在 G20 期间会晤，双方外长在现场的互动被外界视为观察会晤气氛的信号。",
+  "verify": "帖子来自立场鲜明的账号，内容是对现场视频的解读。本次没有找到其他媒体对“气氛尴尬”的报道，视频内容也未逐帧核对。未核实：两人互动的具体经过，以及“尴尬”是否只是拍摄角度或剪辑造成的印象。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "立场账号：哈尔滨病死猪肉事件持续发酵。帖文转述一名网友的说法，称当地部分养殖场会在牲畜发病后、病死前屠宰并冷冻；另一条帖子提到，澎湃新闻公众号 12 月 14 日发布的《追踪濒死病猪宰销产业链》已无法查看。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132517220572106757",
+  "extra_urls": [
+   "https://x.com/whyyoutouzhele/status/2132547419225403796",
+   "https://news.qq.com/rain/a/20261211A0D3B100"
+  ],
+  "metrics": {
+   "likes": 292,
+   "reposts": 23,
+   "replies": 24,
+   "views": 25435,
+   "bookmarks": 55
+  },
+  "time": "12-15 00:45 上海",
+  "heat": 556,
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "立场账号：甘肃地震后，有网友指责受灾民众“怎么还住土房”，一名灾民发视频回应：“有条件的话，谁会愿意住土坯房？”",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132510020637974532",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 258,
+   "reposts": 28,
+   "replies": 37,
+   "views": 34038,
+   "bookmarks": 38
+  },
+  "time": "12-15 00:16 上海",
+  "heat": 587,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "路透社：习近平在 G20 峰会上表示，解决贸易失衡的正确方式不是限制贸易，而是加强合作。新华社报道，他还说保护主义创造不了新的产业、就业和竞争力。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132585169085489491",
+  "extra_urls": [
+   "https://english.news.cn/20261215/c6fcc797918c40b58885234ff623e766/c.html",
+   "https://x.com/SCMPNews/status/2132569078976139716"
+  ],
+  "metrics": {
+   "likes": 14,
+   "reposts": 2,
+   "replies": 2,
+   "views": 18387,
+   "bookmarks": 0
+  },
+  "time": "12-15 05:15 上海",
+  "heat": 113,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "美国之音中文：日本首相高市早苗在 G20 峰会上不点名批评中国，提到以武力胁迫单方面改变现状、过度补贴、不公平贸易和任意限制关键矿产出口；她还称非市场政策导致的产能过剩正在加剧全球失衡。",
+  "author": "@VOAChinese",
+  "url": "https://x.com/VOAChinese/status/2132579984191406293",
+  "extra_urls": [
+   "https://x.com/VOAChinese/status/2132558513461149816"
+  ],
+  "metrics": {
+   "likes": 12,
+   "reposts": 0,
+   "replies": 2,
+   "views": 1504,
+   "bookmarks": 0
+  },
+  "time": "12-15 04:54 上海",
+  "heat": 23,
+  "tags": [
+   "价值观察",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "特朗普在 G20 峰会开幕讲话中批评美联储“没有做好本职工作”“抑制增长”，称如果美联储降息，美国增速会达到前所未有的水平，并说美国增速快于其他主要发达经济体。",
+  "author": "@EricLDaugh",
+  "url": "https://x.com/EricLDaugh/status/2132511374412599415",
+  "extra_urls": [
+   "https://x.com/overton_news/status/2132514180787765555",
+   "https://econotimes.com/Trump-calls-for-lower-US-interest-rates-in-G20-summit-remarks-1786476"
+  ],
+  "metrics": {
+   "likes": 2155,
+   "reposts": 570,
+   "replies": 69,
+   "views": 67363,
+   "bookmarks": 101
+  },
+  "time": "12-15 00:21 上海",
+  "heat": 3899,
+  "why": "美国总统在多边峰会上公开施压美联储，关系到利率预期和美元资产，也会影响市场对美联储独立性的判断。",
+  "verify": "对照 EconoTimes 12 月 14 日报道（依据白宫发布的讲话）：确认特朗普在 G20 开幕讲话中要求美联储降息，称央行抑制了增长，并引用了 4.4% 的美国经济增速。未核实：原帖所称“美联储刚刚加息至 4–4.25%”与“预计还会继续加息”，没有找到对应来源。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "Spectator Index：巴菲特的遗嘱给妻子留下 1 亿美元，给每个子女 2000 万美元，给助理 300 万美元，给伯克希尔总部每位长期员工至少 10 万美元，并把约 1600 亿美元留给慈善事业。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2132573453387809156",
+  "extra_urls": [
+   "https://x.com/business/status/2132572594222075927",
+   "https://apnews.com/article/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-5d71aa2f48b47100e920600e673c1eae"
+  ],
+  "metrics": {
+   "likes": 4329,
+   "reposts": 699,
+   "replies": 132,
+   "views": 259354,
+   "bookmarks": 376
+  },
+  "time": "12-15 04:28 上海",
+  "heat": 8069,
+  "why": "巴菲特约 1600 亿美元财富的最终去向，关系到伯克希尔股权结构和其家族基金会未来的慈善资金规模。",
+  "verify": "对照美联社报道标题：遗嘱给助理 300 万美元，并给总部所有长期员工留了钱；彭博援引美联社称，助理 Debbie Bosanek 获得 300 万美元。Fortune 12 月 1 日报道，巴菲特已去世，其绝大部分财富将捐给子女管理的四个家族基金会。美联社正文打开超时。未核实：给妻子 1 亿美元、给每个子女 2000 万美元这两项具体金额。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "彭博：普京自下令入侵乌克兰以来首次向 G20 领导人发表讲话，为自己的行为辩护，并当场遭到多国领导人尖锐反驳。路透社报道，普京在视频讲话中称俄方愿意与乌克兰、美国和欧洲推动和平解决，但要求先确认乌克兰领导层的合法性。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132575869486920171",
+  "extra_urls": [
+   "https://www.reuters.com/5f374b32b07b/world/europe/putin-says-russia-is-ready-work-with-ukraine-us-europe-peace-settlement-2026-12-14/",
+   "https://x.com/ZelenskyyUa/status/2132583158457794681"
+  ],
+  "metrics": {
+   "likes": 32,
+   "reposts": 14,
+   "replies": 7,
+   "views": 16063,
+   "bookmarks": 5
+  },
+  "time": "12-15 04:38 上海",
+  "heat": 162,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "彭博：特朗普在 G20 峰会上对各国领导人表示将签署与印度的贸易协议，暗示双方经过数月谈判已达成某种协议。印度斯坦时报报道，莫迪与特朗普在峰会期间会晤后，印美签署了贸易协议。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132576623966802431",
+  "extra_urls": [
+   "https://www.hindustantimes.com/india-news/india-us-sign-trade-deal-after-pm-modi-meets-donald-trump-at-g20-summit-500-billion-101797279323389.html"
+  ],
+  "metrics": {
+   "likes": 27,
+   "reposts": 4,
+   "replies": 4,
+   "views": 15884,
+   "bookmarks": 3
+  },
+  "time": "12-15 04:41 上海",
+  "heat": 126,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "路透社：特朗普在 G20 峰会上表示，希望与北京达成一项协议，由美国向中国输送原油进行炼化。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132583909796044891",
+  "extra_urls": [
+   "https://www.channelnewsasia.com/world/trump-oil-jinping-china-us-deal-g20-6715966",
+   "https://x.com/VOAChinese/status/2132538024604954864"
+  ],
+  "metrics": {
+   "likes": 5,
+   "reposts": 1,
+   "replies": 9,
+   "views": 17304,
+   "bookmarks": 2
+  },
+  "time": "12-15 05:10 上海",
+  "heat": 109,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "甲骨文盘后公布的财季营收和利润均超预期，云业务收入增长 80% 至 143 亿美元，盘后股价上涨约 6%；Spectator Index 发帖时称涨幅超过 5%。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2132583745899446745",
+  "extra_urls": [
+   "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+  ],
+  "metrics": {
+   "likes": 251,
+   "reposts": 22,
+   "replies": 9,
+   "views": 51681,
+   "bookmarks": 5
+  },
+  "time": "12-15 05:09 上海",
+  "heat": 575
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "美联社：法官驳回针对前联邦调查局局长科米的泄密案，理由是检方起诉超过了诉讼时效。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2132581271255597527",
+  "extra_urls": [
+   "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98",
+   "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/"
+  ],
+  "metrics": {
+   "likes": 165,
+   "reposts": 49,
+   "replies": 21,
+   "views": 27109,
+   "bookmarks": 6
+  },
+  "time": "12-15 04:59 上海",
+  "heat": 469,
+  "tags": [
+   "价值观察"
+  ]
+ }
+]
