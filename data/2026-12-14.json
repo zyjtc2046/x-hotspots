@@ -417,5 +417,239 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "彭博援引冲突监测机构 ACLED：在饱受战争蹂躏的乌克兰之后，尼日利亚是世界上最致命的国家。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132269353387094522",
+  "extra_urls": [
+   "https://www.thebriefbrief.news/story/602888"
+  ],
+  "metrics": {
+   "likes": 1068,
+   "reposts": 941,
+   "replies": 140,
+   "views": 67845,
+   "bookmarks": 288
+  },
+  "time": "12-14 08:20 上海",
+  "heat": 4387,
+  "why": "本轮去重后热度最高的一条，浏览约 6.8 万、转发 941。它把尼日利亚的冲突死亡规模放到仅次于乌克兰的位置。",
+  "verify": "对照 The BriefBrief 12 月 13 日对彭博内容的转述：ACLED 将尼日利亚列为仅次于乌克兰的第二致命国家，但彭博材料没有给出死亡人数或排名依据。ACLED 原始报告未打开。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "立场账号：当地时间 12 月 13 日晚，习近平在迈阿密会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。据欧盟会后联合通报，两人强调迫切需要解决中欧经贸失衡，要求在市场准入、公平竞争和供应链可靠性方面取得切实且持久的成果，并重申维护乌克兰主权和领土完整，呼吁中国支持可信的和平进程。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132329734893900274",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2132324809765785998",
+   "https://www.firstpost.com/world/xi-jinping-eu-leaders-miami-trade-imbalances-market-access-14066472.html",
+   "https://www.kyivpost.com/post/92854"
+  ],
+  "metrics": {
+   "likes": 24,
+   "reposts": 5,
+   "replies": 6,
+   "views": 6369,
+   "bookmarks": 4
+  },
+  "time": "12-14 12:20 上海",
+  "heat": 79,
+  "tags": [
+   "立场账号",
+   "价值观察"
+  ],
+  "why": "12 月 13 日早报只报了这次会见的预告。这次是会见已经举行，欧盟公开要求解决贸易失衡，并谈到乌克兰。路透社同日另报，习近平说欧盟推动贸易多元化不应意味着排斥中国。",
+  "verify": "对照 Firstpost 12 月 14 日报道：双方讨论了贸易失衡、市场准入和供应链，欧盟领导人要求在市场准入、公平竞争和可靠供应链方面取得切实持久成果，联合声明称更平衡的伙伴关系符合双方利益。Kyiv Post 12 月 14 日援引欧盟新闻稿：科斯塔和冯德莱恩呼吁中国支持“可信的和平道路”，并重申支持乌克兰公正持久的和平。欧盟联合通报原文读取超时，未直接打开。热度低于其他条目，因是会晤结果的实质新进展作为价值观察收入。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "Kobeissi Letter：专业投资者变得极度乐观。标普全球投资经理指数 12 月升至 +48%，为 2021 年 4 月以来最高；该指标基于对近 300 家、管理资产超过 3.5 万亿美元的机构投资者的月度调查。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2132268079325352200",
+  "extra_urls": [
+   "https://www.tokenpost.com/news/investing/74347"
+  ],
+  "metrics": {
+   "likes": 1017,
+   "reposts": 107,
+   "replies": 74,
+   "views": 141408,
+   "bookmarks": 174
+  },
+  "time": "12-14 08:15 上海",
+  "heat": 2277,
+  "tags": [
+   "立场账号"
+  ],
+  "why": "机构风险偏好升至近五年多来最高，和用户关注的美股情绪相关。",
+  "verify": "对照 TokenPost 12 月 13 日报道：该指数 12 月升至 48%，过去三个月上升 34 个百分点，调查样本与帖文一致；约 45% 的机构投资者（净值）预计未来 30 天美股上涨，为该指标有记录以来最高。这是情绪调查，不是行情本身。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "美联社：据美联社查阅的文件，越南当局在异常迅速的审查后，批准了河内一座造价 9.2 亿美元的特朗普大厦方案。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2132329641314517123",
+  "extra_urls": [
+   "https://www.investing.com/news/economy-news/vietnam-licences-trump-tower-project-in-hanoi-5084275"
+  ],
+  "metrics": {
+   "likes": 75,
+   "reposts": 53,
+   "replies": 14,
+   "views": 26729,
+   "bookmarks": 6
+  },
+  "time": "12-14 12:19 上海",
+  "heat": 378,
+  "verify": "对照路透社 12 月 14 日报道：越南政府周一表示，已向 Trump International Vietnam Co. 颁发在河内开发特朗普大厦的许可；这座位于西湖附近、高 360 米的建筑造价约 23.87 万亿越南盾（约 9.15 亿美元），河内市财政厅此前称将于明年第三季度开工、2033 年完工。美联社所说“异常迅速的审查”，路透社这篇没有涉及。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "路透社：日本 12 月季度企业景气升至 35 年多来最高，巩固了日本央行继续加息的理由。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132329758062944508",
+  "extra_urls": [
+   "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156"
+  ],
+  "metrics": {
+   "likes": 7,
+   "reposts": 4,
+   "replies": 2,
+   "views": 21609,
+   "bookmarks": 0
+  },
+  "time": "12-14 12:20 上海",
+  "heat": 126,
+  "tags": [
+   "价值观察"
+  ],
+  "why": "短观是日本央行议息前的重要数据，和用户关注的日本市场相关。本周五结束的议息会议预计将政策利率上调至 1.5%。",
+  "verify": "对照路透社 12 月 14 日报道：大型制造业景气指数从 9 月的 +24 升至 12 月的 +27，连续第七个季度改善，为 1991 年 5 月以来最高，高于市场预测中值 +26；企业通胀预期仍处高位。日本央行预计在本周五结束的会议上把政策利率上调至 1.5%，为三十年高位。这是预期，不是已经加息。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "纽约时报中文网：中国严格限制稀土出口，威胁人工智能产业。某些金属的价格已飙升至中国国内价格的 100 多倍，供应中断可能威胁英伟达先进芯片的生产。帖文称北京定于 1 月 10 日实施更广泛的出口限制，美国官员正试图说服中方推迟。",
+  "author": "@nytchinese",
+  "url": "https://x.com/nytchinese/status/2132303143115583537",
+  "extra_urls": [
+   "https://economyradar.com/en/news/rare-earth-shortages-trump-xi-nvidia-chip-supply"
+  ],
+  "metrics": {
+   "likes": 31,
+   "reposts": 13,
+   "replies": 41,
+   "views": 15912,
+   "bookmarks": 12
+  },
+  "time": "12-14 10:34 上海",
+  "heat": 222,
+  "why": "稀土供应关系到英伟达先进芯片生产和中美贸易谈判，也和用户关注的英伟达相关。",
+  "verify": "对照 Economy Radar 12 月 13 日报道：某些稀土金属价格已超过中国国内价格的 100 倍，价差只针对特定金属，不是全部稀土；短缺可能拖累英伟达先进芯片生产，但价差本身不说明英伟达已经减产。1 月 10 日更广泛限制及美方劝推迟，未在该对照报道中看到，【待核实】。纽约时报原文未打开。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "纽约时报中文网：两名美国学者遭中国拘押，预计特朗普将在与习近平会面时就此施压。两人是地震学家陈友麟和政治学者敏辛。中国称两人涉嫌间谍活动，美国国务院则认定两人遭到非法拘押。",
+  "author": "@nytchinese",
+  "url": "https://x.com/nytchinese/status/2132299638170652840",
+  "extra_urls": [
+   "https://qz.com/trump-xi-detained-scholars-g20-summit-121326"
+  ],
+  "metrics": {
+   "likes": 15,
+   "reposts": 6,
+   "replies": 9,
+   "views": 9094,
+   "bookmarks": 3
+  },
+  "time": "12-14 10:20 上海",
+  "heat": 89,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照 Quartz 转述《纽约时报》：特朗普预计在迈阿密 G20 期间与习近平会面时，就地震学家 Youlin Chen 和政治学者 Min Zin 被控间谍一事施压；《纽约时报》称特朗普今年已两次向习近平提出两人案件，两人均否认指控。Quartz 写的会晤日期是 12 月 14 日，与此前报道的 12 月 15 日晚宴不完全一致。这是预计，不是已经提出。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "_FORAB：法拉第未来上午发布重大公告，称决定彻底退出造车业务，大力进军机器人和 AI 相关产业；帖文称贾跃亭 12 年烧掉近 40 亿美元，其汽车始终没有迎来规模化量产与稳定交付。",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2132298886563979316",
+  "extra_urls": [
+   "https://econotimes.com/Faraday-Future-Plans-to-Sell-Vehicle-Business-as-It-Shifts-to-Robotics-1786214"
+  ],
+  "metrics": {
+   "likes": 48,
+   "reposts": 2,
+   "replies": 41,
+   "views": 14464,
+   "bookmarks": 4
+  },
+  "time": "12-14 10:17 上海",
+  "heat": 202,
+  "verify": "对照 EconoTimes 12 月 14 日报道：贾跃亭周日说，公司计划为汽车业务寻找买家，把有限资源转向具身机器人；他称在美国造车 12 年投入近 40 亿美元。外部报道的说法是“计划出售汽车业务”，与帖文“彻底退出造车”不完全相同，出售尚未完成。公司公告原文未打开。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "吴说区块链独家：一名曾调查币安 2019 年被盗约 7000 枚 BTC 事件的前币安安全员工称，安全团队最早在当年 4 月就发现入侵迹象；报道标题称，一名员工的谎言和安全失守导致了这次被盗。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2132265961675977018",
+  "extra_urls": [
+   "https://wublock.substack.com/p/exclusive-inside-binances-2019-7000"
+  ],
+  "metrics": {
+   "likes": 34,
+   "reposts": 5,
+   "replies": 19,
+   "views": 14318,
+   "bookmarks": 12
+  },
+  "time": "12-14 08:06 上海",
+  "heat": 165,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "检索到吴说区块链同题独家文章，标题为“一名员工对 IT 的谎言如何导致安全防线失守”，与帖文一致。文章全文未打开，员工说法和细节未逐项核对。这是对 2019 年事件的回顾，不是新的被盗。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "The Information：由于内存芯片短缺迫使亚马逊更好地利用现有硬件，亚马逊正用 AI 把软件从 Java 改写成 Rust。AWS 高管 Dave Treadwell 称，大多数亚马逊服务可能在未来一两年内完成改写。",
+  "author": "@theinformation",
+  "url": "https://x.com/theinformation/status/2132234127306793365",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 3,
+   "reposts": 2,
+   "replies": 2,
+   "views": 4889,
+   "bookmarks": 3
+  },
+  "time": "12-14 06:00 上海",
+  "heat": 37,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "内容来自 The Information 帖文转述 AWS 高管说法。付费原文未打开，也没有找到第二家媒体对照。热度很低，因涉及 AI 改写大型软件系统作为价值观察收入。"
  }
 ]
