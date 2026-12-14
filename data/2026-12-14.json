@@ -651,5 +651,233 @@
    "价值观察"
   ],
   "verify": "内容来自 The Information 帖文转述 AWS 高管说法。付费原文未打开，也没有找到第二家媒体对照。热度很低，因涉及 AI 改写大型软件系统作为价值观察收入。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "MaxForAI：浙大博一学生孙俊涵 12 月 13 日晚在 X 发帖，称自己已“彻底解决”JEPA，新的多模态时代即将到来，并会开源；JEPA 提出者 Yann LeCun 在评论区回复了一个👀。MaxForAI 称孙俊涵当天在群里透露已实现 Scaling。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2132375681342578918",
+  "extra_urls": [
+   "https://www.beating.news/flash/382739"
+  ],
+  "metrics": {
+   "likes": 1330,
+   "reposts": 94,
+   "replies": 82,
+   "views": 215978,
+   "bookmarks": 772
+  },
+  "time": "12-14 15:22 上海",
+  "heat": 3571,
+  "tags": [
+   "值得收藏",
+   "待核实"
+  ],
+  "why": "本轮去重后热度最高的一条，浏览约 21.6 万、收藏 772。JEPA 是 LeCun 力推的世界模型路线，若真有突破会影响多模态和机器人方向；但目前只是个人宣称。",
+  "verify": "对照动察 Beating 12 月 14 日快讯：孙俊涵 12 月 13 日晚发帖自称彻底解决 JEPA 并计划开源，原帖近 80 万次浏览，LeCun 回复表情；他今年 7 月和 11 月以第一作者公开过两篇 JEPA 预印本并开源代码。但截至该快讯，他尚未放出任何新论文、代码或演示，也没说明具体突破和开源时间。“已实现 Scaling”只见于 MaxForAI 转述的群聊说法，【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "英文关键词来源：网络安全资讯账号 IntCyberDigest 称，曾协助曝光 Megaspeed 的华盛顿研究机构 C4ADS 表示，与富士康有关联的公司似乎也在把受出口管制的英伟达 AI 芯片经中间商转运到中国的链条中。",
+  "author": "@IntCyberDigest",
+  "url": "https://x.com/IntCyberDigest/status/2132373775857430766",
+  "extra_urls": [
+   "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+  ],
+  "metrics": {
+   "likes": 74,
+   "reposts": 12,
+   "replies": 4,
+   "views": 10657,
+   "bookmarks": 24
+  },
+  "time": "12-14 15:15 上海",
+  "heat": 187,
+  "tags": [
+   "待核实"
+  ],
+  "verify": "帖文称 C4ADS 表示与富士康有关联的公司“值得”进一步调查，原帖被截断。TechCrunch 12 月 13 日对 C4ADS 的报道只说 Megaspeed 事件“只是冰山一角”，未提及富士康；富士康关联公司涉入转运的说法未能从外部来源核实，【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "CoinDesk：新披露的 iPhone 漏洞“Hotd0g”可让应用读取其他应用的文件，可能暴露存放在苹果钥匙串之外的加密钱包数据；影响 iOS 15.0 至 27.3 RC，尚无确认的修复，也未报告现实中的加密资产被盗。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2132429704850292962",
+  "extra_urls": [
+   "https://www.privacyaffairs.com/hotd0g-ios-zero-day/"
+  ],
+  "metrics": {
+   "likes": 41,
+   "reposts": 12,
+   "replies": 19,
+   "views": 15165,
+   "bookmarks": 2
+  },
+  "time": "12-14 18:57 上海",
+  "heat": 201,
+  "verify": "对照 Privacy Affairs 12 月 13 日报道：研究者 lostfnm 称 7 月 24 日已报告苹果，近五个月未修复后于 12 月 11 日前后在 GitHub 公开说明和可用代码；漏洞可读写各应用容器、照片视频共享目录等，但钥匙串不在范围内。CoinDesk 提醒助记词离线保存、勿装不可信应用。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "立场账号：12 月 14 日习近平在迈阿密会见德国总理默茨。据德新社援引德国政府消息人士，默茨当面指出俄罗斯在乌克兰的战争没有前途，要求习近平发挥影响力向俄施压，并强调须消除贸易失衡、保障公平竞争；中国外交部通稿未提这些要求，而写默茨“钦佩中国经济社会发展取得重大成就”。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132425365184528682",
+  "extra_urls": [
+   "https://www.sueddeutsche.de/politik/g-20-gipfel-in-miami-merz-bittet-xi-beim-ukraine-krieg-einfluss-geltend-machen-li.3596086"
+  ],
+  "metrics": {
+   "likes": 63,
+   "reposts": 7,
+   "replies": 13,
+   "views": 12940,
+   "bookmarks": 6
+  },
+  "time": "12-14 18:40 上海",
+  "heat": 167,
+  "tags": [
+   "立场账号"
+  ],
+  "verify": "对照《南德意志报》转述德新社：默茨在峰会前一晚的迈阿密会见中提到俄罗斯战争“没有前途”，请习近平“发挥影响”；德方称默茨强调须消除贸易失衡、遵守公平竞争；中方通报只说双方就“乌克兰危机”交换了意见，并称习近平希望德国推动欧盟对中国作出让步。中方通稿中“钦佩中国”一句未在该报道中出现，【待核实】。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "Byron Wan：一名因间谍罪在中国服刑的日本商人 12 月 14 日回国；日本政府一直寻求让这名安斯泰来制药员工提前释放，但他是在服满三年半刑期后才获释。",
+  "author": "@Byron_Wan",
+  "url": "https://x.com/Byron_Wan/status/2132395409624752432",
+  "extra_urls": [
+   "https://english.kyodonews.net/articles/-/94432"
+  ],
+  "metrics": {
+   "likes": 2,
+   "reposts": 0,
+   "replies": 0,
+   "views": 869,
+   "bookmarks": 0
+  },
+  "time": "12-14 16:40 上海",
+  "heat": 12,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照共同社 12 月 14 日报道：日本驻华大使金杉宪治称，这名 60 多岁的安斯泰来员工 2023 年 3 月被拘、2025 年 7 月被北京市第二中级人民法院判刑，服满三年六个月后周一回国；大使对未能争取提前释放表示“深感遗憾”。仍有其他日本公民因涉嫌间谍在华被拘。热度很低，因涉及中日关系作为价值观察收入。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "彭博：中国公布调整部分商品消费税的方案。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132434189551083612",
+  "extra_urls": [
+   "https://www.chinanews.com.cn/cj/2026/12-14/10748354.shtml"
+  ],
+  "metrics": {
+   "likes": 3,
+   "reposts": 1,
+   "replies": 2,
+   "views": 11202,
+   "bookmarks": 0
+  },
+  "time": "12-14 19:15 上海",
+  "heat": 64,
+  "tags": [
+   "价值观察"
+  ],
+  "verify": "对照中新网 12 月 14 日报道：财政部、海关总署、税务总局公告，自 2027 年 1 月 1 日起，小汽车、摩托车、游艇、贵重首饰及珠宝玉石的消费税改在零售环节征收，取消木制一次性筷子税目，并调整部分征收范围；乘用车按排气量分档税率 1% 至 40%，超豪华小汽车加征 10%。热度低，因是国内税收政策变化作为价值观察收入。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "德国之声中文：出生于中国、受中国政府制裁的日本参议员石平称，其中文 X 账号“Sekihei5i”遭举报后被认定违反“禁止冒充他人”的规则而封禁；他强调账号是本人所有，已申诉，并认为可能与自己用中文批评中国政府的言论有关。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2132415320543428901",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 60,
+   "reposts": 13,
+   "replies": 29,
+   "views": 10593,
+   "bookmarks": 12
+  },
+  "time": "12-14 18:00 上海",
+  "heat": 206,
+  "verify": "内容来自石平本人说法和德国之声中文转述；封禁原因是否与举报有关、申诉结果，未见 X 平台方面的说明。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "美联社：英国首相伯纳姆表示，俄罗斯是今年 6 月针对英国能源行业网络攻击的幕后黑手。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2132376144297046237",
+  "extra_urls": [
+   "https://x.com/BBCWorld/status/2132377805350457586",
+   "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+  ],
+  "metrics": {
+   "likes": 193,
+   "reposts": 73,
+   "replies": 41,
+   "views": 37934,
+   "bookmarks": 9
+  },
+  "time": "12-14 15:24 上海",
+  "heat": 614,
+  "why": "英国政府称这是已知首起俄罗斯国家对英国发动的进攻性网络攻击，并与波兰共同作出归因、制裁俄联邦安全局第 16 中心；时间点正值伯纳姆抵达迈阿密 G20 峰会。",
+  "verify": "对照英国政府 12 月 14 日新闻稿：俄联邦安全局第 16 中心“几乎可以肯定”在今年 6 月对英国能源行业的一个目标实施了进攻性网络攻击，影响有限，始终没有威胁英国能源供应；同一单位被认为应对 2025 年 12 月针对波兰电网的攻击负责；英国已制裁该单位。BBC 同日报道的措辞也是“almost certainly”。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "BBC：微软云平台故障后，印度最大航空公司 IndiGo 取消了 200 多个航班。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2132384051436671253",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2132434174468563108",
+   "https://www.bbc.com/news/articles/cmlyd4k9gk25o"
+  ],
+  "metrics": {
+   "likes": 400,
+   "reposts": 100,
+   "replies": 27,
+   "views": 89881,
+   "bookmarks": 25
+  },
+  "time": "12-14 15:55 上海",
+  "heat": 1139,
+  "verify": "对照 BBC 报道：IndiGo 取消航班超过 280 个，德里和孟买受影响最重；印度民航部称约占 IndiGo 当天计划航班的 12%；航司称系统已恢复。微软称 Azure 存储故障由软件问题引起，没有网络攻击的证据。路透 19:15 的帖子给出的数字是取消 287 个航班、延误 699 个。"
+ },
+ {
+  "date": "2026-12-14",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Disclose.tv：英国一个跨党派议员小组的报告警告，英国在 1000 天内无法为战争做好准备，目前“依赖美国填补关键缺口”。",
+  "author": "@disclosetv",
+  "url": "https://x.com/disclosetv/status/2132426453900001591",
+  "extra_urls": [
+   "https://www.itv.com/news/2026-12-13/uk-will-not-be-ready-for-war-in-1000-days-parliamentary-group-warns"
+  ],
+  "metrics": {
+   "likes": 119,
+   "reposts": 24,
+   "replies": 28,
+   "views": 21609,
+   "bookmarks": 14
+  },
+  "time": "12-14 18:44 上海",
+  "heat": 346,
+  "verify": "对照 ITV 12 月 14 日报道：英国重整军备跨党派议员小组发布报告《War in 1,000 days? We will not be ready》，称英国“试图以欧洲的预算做全球大国”，依赖美国填补关键缺口，缺乏补充战时损耗所需的工厂和人员。"
  }
 ]
