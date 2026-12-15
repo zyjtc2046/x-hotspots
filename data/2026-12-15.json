@@ -481,5 +481,215 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "彭博：中国 11 月经济数据全面不及预期，工业增加值同比增速连续第二个月放缓。CNBC 报道，11 月规模以上工业增加值同比增长 4.6%（预期 5%），社会消费品零售总额增长 0.5%（预期 0.7%），1–11 月固定资产投资同比下降 8.9%，为 2020 年 4 月以来最大降幅。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132693392274477525",
+  "extra_urls": [
+   "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite",
+   "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "https://english.www.gov.cn/archive/statistics/202612/15/content_WS6b20a47ac6d00ca5f9a0eeaf.html"
+  ],
+  "metrics": {
+   "likes": 3,
+   "reposts": 1,
+   "replies": 0,
+   "views": 8086,
+   "bookmarks": 1
+  },
+  "time": "12-15 12:25 上海",
+  "heat": 46,
+  "tags": [
+   "价值观察"
+  ],
+  "why": "中国 11 月核心经济数据在午间公布，工业、消费、投资三项都弱于预期，直接影响 A 股、港股和对国内需求的判断。",
+  "verify": "对照 CNBC 12 月 15 日报道：工业增加值同比 +4.6%（预期 5%），零售同比 +0.5%（预期 0.7%），1–11 月固定资产投资同比 -8.9%，预期 -8.3%，为 2020 年 4 月以来最大降幅。国家统计局英文通稿页面已打开，但只读到开头的总体表述，分项数字未逐项对照原文。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Vitalik Buterin 主张以太坊长期把安全等级提升到 160 比特，理由是 AI 驱动的密码分析可能超出预期；他表示签名方案 leanSPHINCS 和 leanXMSS 已决定采用 160 比特。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132641728981041538",
+  "extra_urls": [
+   "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775"
+  ],
+  "metrics": {
+   "likes": 302,
+   "reposts": 30,
+   "replies": 43,
+   "views": 27730,
+   "bookmarks": 7
+  },
+  "time": "12-15 08:59 上海",
+  "heat": 584,
+  "why": "这是本轮去重后 Crypto 方向热度最高的一条。把全网安全等级从 128 比特提高到 160 比特，意味着哈希从 32 字节变成 40 字节，会影响以太坊后续升级的数据量和计算成本。",
+  "verify": "对照 Vitalik 12 月 14 日在 Ethereum Magicians 发布的《Why 160 bits should be Ethereum's long-term security level》：他主张把 160 比特作为以太坊长期安全目标，理由之一是对 AI 密码分析能力的不确定性；文中说最新提议的 leanSPHINCS、leanXMSS 参数把安全等级从上周提议的 144 比特提高到 160 比特。第三方报道称，截至 12 月 14 日 19:35 UTC，尚未看到把全网提升到 160 比特的正式决定。未核实：开发者社区是否已就此达成共识。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "路透社：Cloudflare 与一家未具名的美国 AI 公司签署为期 7 年、价值超过 86 亿美元的协议，其中 CPU 算力基础设施合同约 79 亿美元；公司同时上调了第四季度和全年营收预期。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132679626023457168",
+  "extra_urls": [
+   "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044",
+   "https://x.com/MaxForAI/status/2132663041305235811"
+  ],
+  "metrics": {
+   "likes": 14,
+   "reposts": 1,
+   "replies": 5,
+   "views": 26289,
+   "bookmarks": 3
+  },
+  "time": "12-15 11:30 上海",
+  "heat": 161,
+  "tags": [
+   "价值观察"
+  ],
+  "why": "大额 AI 算力合同里 CPU 占了绝大部分，说明 AI 智能体规模化运行带来的需求不只在 GPU。",
+  "verify": "对照路透社 12 月 14 日报道（Investing.com 转载）：协议为期 7 年、超过 86 亿美元，对手是未具名的美国 AI 公司；其中 CPU 算力基础设施合同 79 亿美元，云服务承诺扩大到 7.5 亿美元以上；第四季度营收目标上调至 8.75 亿至 8.76 亿美元。未核实：这家 AI 公司的身份。"
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Circle 向巴西央行申请虚拟资产服务商（VASP）牌照，以扩大稳定币在拉美最大经济体的业务；Circle 同时宣布将在圣保罗开设办公室。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132679603978146082",
+  "extra_urls": [
+   "https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil"
+  ],
+  "metrics": {
+   "likes": 96,
+   "reposts": 12,
+   "replies": 32,
+   "views": 19886,
+   "bookmarks": 6
+  },
+  "time": "12-15 11:30 上海",
+  "heat": 279
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "吴说区块链：安全研究员关注的一项研究分析了比特币、以太坊、Solana、Cardano 等链上约 107 亿个数字签名，因随机数生成缺陷和重复使用，恢复出 410,566 个私钥，涉及约 660 万美元加密资产。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2132683795769987368",
+  "extra_urls": [
+   "https://thedefiant.io/news/security/signing-flaws-exposed-6-6m-in-crypto-study-finds"
+  ],
+  "metrics": {
+   "likes": 12,
+   "reposts": 0,
+   "replies": 11,
+   "views": 8287,
+   "bookmarks": 1
+  },
+  "time": "12-15 11:46 上海",
+  "heat": 71,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "吴说区块链：韩国未来资产证券 12 月 15 日通过其香港持牌子公司的投资 App MAPS 推出代币化资产平台 RWA Arena，把股票、虚拟资产和现实世界资产（RWA）放进同一个平台，投资 RWA 产品的合资格投资者免平台费。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2132645050052202746",
+  "extra_urls": [
+   "https://www.wublockchain.xyz/news/mirae-asset-hk-brokerage-integrates-stocks-crypto-rwas-zero-fees-22026"
+  ],
+  "metrics": {
+   "likes": 47,
+   "reposts": 7,
+   "replies": 25,
+   "views": 13575,
+   "bookmarks": 7
+  },
+  "time": "12-15 09:12 上海",
+  "heat": 182,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "_FORAB 转述“大空头”原型 Michael Burry 的观点：中国科技股已便宜到历史级别。Burry 在港股持仓最多的是京东，称已清仓阿里、换成京东，并持有美团；帖文还称他准备等小米再跌一些后加仓。",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2132663782518501476",
+  "extra_urls": [
+   "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+   "https://finance.yahoo.com/markets/stocks/articles/michael-burry-hails-tesla-rival-073815405.html"
+  ],
+  "metrics": {
+   "likes": 89,
+   "reposts": 10,
+   "replies": 40,
+   "views": 26237,
+   "bookmarks": 29
+  },
+  "time": "12-15 10:27 上海",
+  "heat": 338,
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "华尔街日报中文版：中国 11 月房地产市场仍承压，70 个大中城市房价环比降幅小幅扩大至 0.16%，同比降幅收窄至 2.5%。",
+  "author": "@ChineseWSJ",
+  "url": "https://x.com/ChineseWSJ/status/2132672059507454252",
+  "extra_urls": [
+   "https://x.com/business/status/2132683335428104204",
+   "https://www.zaobao.com.sg/en/news/china/chinas-new-home-prices-fall-again-november"
+  ],
+  "metrics": {
+   "likes": 16,
+   "reposts": 3,
+   "replies": 1,
+   "views": 6838,
+   "bookmarks": 1
+  },
+  "time": "12-15 11:00 上海",
+  "heat": 59,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "路透社：周二清晨利雅得传出巨响，沙特领导的联军称拦截并摧毁了一枚也门胡塞武装射向沙特首都的弹道导弹。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132690888782414210",
+  "extra_urls": [
+   "https://www.straitstimes.com/world/middle-east/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile",
+   "https://www.spa.gov.sa/en/N2754710"
+  ],
+  "metrics": {
+   "likes": 7,
+   "reposts": 2,
+   "replies": 3,
+   "views": 16115,
+   "bookmarks": 0
+  },
+  "time": "12-15 12:15 上海",
+  "heat": 102
  }
 ]
