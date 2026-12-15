@@ -1,0 +1,483 @@
+[
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》：2025 年底以来 Anthropic 内部 AI 智能体的工作时长增加约 500 倍，研究员中位数同时使用多达 10 个智能体，38% 的智能体在 100 个以上的团队中协作；报告还讨论智能体团队对科研的影响及安全风险。",
+  "author": "@AnthropicAI",
+  "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+  "extra_urls": [
+   "https://www.anthropic.com/institute/scaling-agents"
+  ],
+  "metrics": {
+   "likes": 2575,
+   "reposts": 232,
+   "replies": 268,
+   "views": 317999,
+   "bookmarks": 1288
+  },
+  "time": "12-16 02:36 上海",
+  "heat": 6850,
+  "tags": [
+   "值得收藏"
+  ],
+  "why": "头部 AI 公司首次系统披露内部大规模智能体团队的使用规模，显示科研和研发方式正在被智能体协作改变，也关系到 AI 研发加速的安全讨论。",
+  "verify": "对照 Anthropic 官网 12 月 15 日发布的报告页《Evidence from scaling agents at Anthropic》：确认发布日期、报告主题为八个月的智能体使用情况，并提出“团队扩展系数”。帖中“500 倍”“10 个智能体”“38%”等数字来自帖文本身，报告正文未逐项核对。未核实：外部研究者对这些数据的评估。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "Google DeepMind 发布音乐模型 Lyria 4：可基于用户自己的录音构建歌曲，支持改写某一段、更换风格或单独替换乐器分轨；已在 Google Flow Music、Google AI Studio、Gemini API 上线，Gemini 应用面向符合条件的 Google AI Ultra 订阅用户开放。",
+  "author": "@GoogleDeepMind",
+  "url": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+  "extra_urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  ],
+  "metrics": {
+   "likes": 2677,
+   "reposts": 223,
+   "replies": 136,
+   "views": 182540,
+   "bookmarks": 857
+  },
+  "time": "12-16 02:01 上海",
+  "heat": 5529,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "OpenAI 发布 Enterprise Signals 报告：前沿企业（前 10%）经常用 AI 智能体浏览网页或操作软件的比例是普通企业的 7 倍；前沿企业与普通企业的 AI 使用量差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2132901997800239446",
+  "extra_urls": [
+   "https://openai.com/index/enterprise-ai-in-2027/"
+  ],
+  "metrics": {
+   "likes": 2187,
+   "reposts": 126,
+   "replies": 221,
+   "views": 196667,
+   "bookmarks": 602
+  },
+  "time": "12-16 02:13 上海",
+  "heat": 4476
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "Anthropic、OpenAI 和 Meta 联合披露：三家公司分别发现并处置了利用其服务、以欺骗方式招募外国人支持俄罗斯对乌战争的活动。Anthropic 称该行动由至少 52 人参与，背后是一家在莫斯科注册、充当掩护的软件公司，目标是津巴布韦、刚果（金）、厄瓜多尔等低收入国家经济困难的求职者。",
+  "author": "@AnthropicAI",
+  "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+  "extra_urls": [
+   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "https://x.com/Polymarket/status/2132939312417439767"
+  ],
+  "metrics": {
+   "likes": 1789,
+   "reposts": 207,
+   "replies": 117,
+   "views": 107808,
+   "bookmarks": 391
+  },
+  "time": "12-16 04:19 上海",
+  "heat": 3501
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "Polymarket 援引 The Information：一名 Anthropic 员工为“末日”囤积食物、水、医疗用品、枪支、太阳能板，并准备了离线 AI 模型。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2132933372120809908",
+  "extra_urls": [
+   "https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich"
+  ],
+  "metrics": {
+   "likes": 2383,
+   "reposts": 269,
+   "replies": 248,
+   "views": 186839,
+   "bookmarks": 557
+  },
+  "time": "12-16 04:18 上海",
+  "heat": 5114,
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "unusual_whales 援引路透社：Anthropic 联合创始人 Jack Clark 称人类跟不上 AI 的那个临界点已经开始，并说“奇点”基本上从今年夏天就已开始。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2132935727872606537",
+  "extra_urls": [
+   "https://www.bbc.com/news/articles/cq1436k00yvlo"
+  ],
+  "metrics": {
+   "likes": 973,
+   "reposts": 102,
+   "replies": 127,
+   "views": 124744,
+   "bookmarks": 95
+  },
+  "time": "12-16 04:28 上海",
+  "heat": 2188
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "Spectator Index 援引 Challenger, Gray & Christmas 报告：2026 年迄今美国雇主将 142,393 个裁员岗位归因于 AI，去年同期为 54,694 个。",
+  "author": "@spectatorindex",
+  "url": "https://x.com/spectatorindex/status/2132928064946581523",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 916,
+   "reposts": 148,
+   "replies": 45,
+   "views": 124854,
+   "bookmarks": 118
+  },
+  "time": "12-16 03:57 上海",
+  "heat": 2124
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "AI",
+  "summary": "向阳乔木（vista8）分享一段让 AI 自己找问题并修复产品体验的长提示词：要求 AI 以“首席工程师兼最挑剔用户”的身份，从用户任务出发、盯住最差体验、先量后改再量，并按数据安全、稳定、速度、易用、精致的顺序取舍。",
+  "author": "@vista8",
+  "url": "https://x.com/vista8/status/2132831658042888510",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 112,
+   "reposts": 12,
+   "replies": 29,
+   "views": 8344,
+   "bookmarks": 133
+  },
+  "time": "12-15 21:34 上海",
+  "heat": 357,
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "Cointelegraph 援引 K33 Research：尽管比特币结束了连续九周下跌，仍有超过 60% 的比特币供应处于亏损状态。The Block 报道该比例为 60.7%，超过 2018–2019 年和 2022 年熊市的峰值，为 11 年来最高。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132921199868985456",
+  "extra_urls": [
+   "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632"
+  ],
+  "metrics": {
+   "likes": 183,
+   "reposts": 11,
+   "replies": 35,
+   "views": 28229,
+   "bookmarks": 1
+  },
+  "time": "12-16 03:30 上海",
+  "heat": 424,
+  "tags": [
+   "价值观察"
+  ],
+  "why": "比特币跌到 4.4 万至 4.5 万美元附近，多数持币者处于亏损，反映市场情绪和抛压，对判断底部区域有参考意义。",
+  "verify": "对照 The Block 12 月 15 日报道：确认 K33 研究主管 Vetle Lunde 的数据为 60.7% 的流通供应处于亏损，且为 11 年多来最高；报道同时提到比特币周二跌至约 44,000 美元。未核实：K33 原始报告全文。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "unusual_whales 援引 Semafor：英伟达据报向甲骨文提供 157 亿美元供应商融资，用于购买数据中心设备；Semafor 称英伟达正为美国大客户提供优惠融资和付款条件，以弥补出口管制带来的海外销售损失。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2132935573610561550",
+  "extra_urls": [
+   "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow"
+  ],
+  "metrics": {
+   "likes": 764,
+   "reposts": 61,
+   "replies": 91,
+   "views": 121741,
+   "bookmarks": 58
+  },
+  "time": "12-16 04:27 上海",
+  "heat": 1734
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Circle 与 tZERO 合作，探索用 USDC 为代币化证券做结算。tZERO 公告称双方将把 USDC 结算引入代币化金融市场。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2132928893807944015",
+  "extra_urls": [
+   "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets"
+  ],
+  "metrics": {
+   "likes": 95,
+   "reposts": 16,
+   "replies": 22,
+   "views": 23860,
+   "bookmarks": 5
+  },
+  "time": "12-16 04:00 上海",
+  "heat": 290,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "立场账号：12 月 15 日迈阿密 G20 峰会直播期间，习近平突然起身，与王毅低声交代后离场。白俄罗斯媒体 Charter97 援引彭博称，习近平是在王毅示意后离场，离开约 13 分钟，当时肯尼亚总统鲁托正在发言。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132903684967460932",
+  "extra_urls": [
+   "https://charter97.org/en/news/2026/12/15/709054/"
+  ],
+  "metrics": {
+   "likes": 290,
+   "reposts": 18,
+   "replies": 57,
+   "views": 87057,
+   "bookmarks": 81
+  },
+  "time": "12-16 02:20 上海",
+  "heat": 928,
+  "tags": [
+   "立场账号",
+   "待核实"
+  ],
+  "why": "中美元首今年第四次会晤期间，习近平在峰会直播中短暂离场引发外界猜测，但目前没有官方说明原因。",
+  "verify": "对照 Charter97 12 月 15 日报道（援引彭博和白宫 YouTube 直播）：确认习近平在多数领导人发言后离场、离开约 13 分钟，以及当时鲁托在发言。未核实：离场原因，中方没有公开说明；彭博原文未直接读取。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "立场账号：一名拥有 220.9 万粉丝的小红书博主称，自己两条为遇害华裔厨师梁杰财发声的视频被屏蔽，其中一条被屏蔽前约有 501 万次播放；评论区不少网友称遇到同样的限流和下架。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2132864508917858486",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 541,
+   "reposts": 51,
+   "replies": 17,
+   "views": 37631,
+   "bookmarks": 55
+  },
+  "time": "12-15 23:45 上海",
+  "heat": 915,
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "自由亚洲电台：上海副市长卢山率团抵达台湾，参加双城论坛；帖文称台湾统独两派人士在松山机场外对峙。新华社报道上海市政府代表团抵达台北参加“2026 上海台北城市论坛”。",
+  "author": "@RFA_Chinese",
+  "url": "https://x.com/RFA_Chinese/status/2132748465574912304",
+  "extra_urls": [
+   "https://www.xinhuanet.com/20261215/a3f9ef358d9a4b218063cb1d943b3763/c.html"
+  ],
+  "metrics": {
+   "likes": 71,
+   "reposts": 12,
+   "replies": 8,
+   "views": 39310,
+   "bookmarks": 19
+  },
+  "time": "12-15 16:03 上海",
+  "heat": 263
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国内形势",
+  "summary": "德国之声中文：上交所公告显示，涉嫌走私英伟达芯片的利通电子董事长邵树伟已辞职。财新报道，邵树伟在遭美国司法部起诉一周后辞去董事长等职务，仍为公司实际控制人之一；公司未说明辞职是否与指控有关。",
+  "author": "@dw_chinese",
+  "url": "https://x.com/dw_chinese/status/2132860737160900922",
+  "extra_urls": [
+   "https://www.caixin.com/2026-12-15/102515816.html"
+  ],
+  "metrics": {
+   "likes": 18,
+   "reposts": 5,
+   "replies": 2,
+   "views": 7161,
+   "bookmarks": 3
+  },
+  "time": "12-15 23:30 上海",
+  "heat": 70,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "unusual_whales 援引 CNN：一名边境巡逻队特工被控在明尼阿波利斯枪杀 Alex Pretti。美联社报道，明尼苏达州检察官周二以二级谋杀罪起诉 44 岁的边境巡逻队特工 Jesus Ochoa，称他在 Pretti 被另外至少两名特工制服时，5 秒内开了八枪。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2132926812137328917",
+  "extra_urls": [
+   "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d",
+   "https://x.com/Reuters/status/2132933690871148859",
+   "https://x.com/Polymarket/status/2132928321176625215"
+  ],
+  "metrics": {
+   "likes": 3429,
+   "reposts": 226,
+   "replies": 106,
+   "views": 272773,
+   "bookmarks": 118
+  },
+  "time": "12-16 03:52 上海",
+  "heat": 5588,
+  "why": "这是针对今年 1 月明尼阿波利斯联邦移民执法致命枪击案的刑事起诉，涉及联邦执法人员问责和地方与联邦的冲突。",
+  "verify": "对照美联社报道：确认亨内平县以二级谋杀罪起诉 Jesus Ochoa，受害人是重症监护护士 Alex Pretti，案发于 1 月；路透社帖文也称明尼苏达州检察官以谋杀罪起诉 Jesus Ochoa。未核实：起诉书全文及另一名开枪特工是否会被起诉。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "泽连斯基发帖：美国特使威特科夫和库什纳正前往边境支持战俘交换之际，俄罗斯向乌克兰发射弹道导弹；截至发帖时基辅已有 5 人遇难，第聂伯罗也有一名女性遇难。基辅独立报随后更新称基辅至少 7 人死亡、12 人受伤，其中包括 4 名儿童。",
+  "author": "@ZelenskyyUa",
+  "url": "https://x.com/ZelenskyyUa/status/2132941811324993910",
+  "extra_urls": [
+   "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+  ],
+  "metrics": {
+   "likes": 1724,
+   "reposts": 522,
+   "replies": 111,
+   "views": 58377,
+   "bookmarks": 19
+  },
+  "time": "12-16 04:52 上海",
+  "heat": 3293
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "Kobeissi Letter：道琼斯工业平均指数年内涨幅正式转负，市场情绪极度恐慌。MarketWatch 报道，道指周二收跌 786 点（1.6%），跌破 48,000 点，年内下跌 0.7%，纳斯达克综指年内也转为下跌。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2132930722490953756",
+  "extra_urls": [
+   "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05"
+  ],
+  "metrics": {
+   "likes": 1471,
+   "reposts": 162,
+   "replies": 117,
+   "views": 129253,
+   "bookmarks": 58
+  },
+  "time": "12-16 04:08 上海",
+  "heat": 2774
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "马斯克发帖称，按中国太阳能发电量的增长速度，三四年后中国太阳能发电量将超过煤电。",
+  "author": "@elonmusk",
+  "url": "https://x.com/elonmusk/status/2132945397379375451",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1781,
+   "reposts": 241,
+   "replies": 369,
+   "views": 426813,
+   "bookmarks": 85
+  },
+  "time": "12-16 05:06 上海",
+  "heat": 5135,
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "立场账号 Visegrad 24：拉夫罗夫对波兰在本届 G20 峰会上取代南非的席位表示不满，并暗示俄罗斯将否决未来让波兰成为 G20 正式成员的任何尝试，称邀请新成员而非嘉宾需要协商一致。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2132937767554322718",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 305,
+   "reposts": 42,
+   "replies": 44,
+   "views": 42509,
+   "bookmarks": 47
+  },
+  "time": "12-16 04:36 上海",
+  "heat": 754,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "G20 领导人在联合宣言中采用“超级智能（Super Intelligence）”一词。联合早报报道，公报脚注写明，出于“尊重美国担任主席国”，各国领导人同意采用特朗普偏好的说法。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2132945945725895100",
+  "extra_urls": [
+   "https://x.com/zaobaosg/status/2132876015525326903",
+   "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+  ],
+  "metrics": {
+   "likes": 230,
+   "reposts": 25,
+   "replies": 25,
+   "views": 14123,
+   "bookmarks": 14
+  },
+  "time": "12-16 05:08 上海",
+  "heat": 417,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
+  "category": "国际形势",
+  "summary": "彭博：特朗普表示，他和习近平将讨论人工智能的潜在“护栏”，显示两个 AI 领先大国重新推动处理 AI 安全问题。",
+  "author": "@business",
+  "url": "https://x.com/business/status/2132926874242158988",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 17,
+   "reposts": 7,
+   "replies": 4,
+   "views": 19015,
+   "bookmarks": 2
+  },
+  "time": "12-16 03:52 上海",
+  "heat": 140,
+  "tags": [
+   "价值观察"
+  ]
+ }
+]
