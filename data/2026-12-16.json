@@ -173,6 +173,26 @@
  {
   "date": "2026-12-16",
   "edition": "早报",
+  "category": "AI",
+  "summary": "unusual_whales 援引 Semafor：英伟达据报向甲骨文提供 157 亿美元供应商融资，用于购买数据中心设备；Semafor 称英伟达正为美国大客户提供优惠融资和付款条件，以弥补出口管制带来的海外销售损失。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2132935573610561550",
+  "extra_urls": [
+   "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow"
+  ],
+  "metrics": {
+   "likes": 764,
+   "reposts": 61,
+   "replies": 91,
+   "views": 121741,
+   "bookmarks": 58
+  },
+  "time": "12-16 04:27 上海",
+  "heat": 1734
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "早报",
   "category": "Crypto",
   "summary": "Cointelegraph 援引 K33 Research：尽管比特币结束了连续九周下跌，仍有超过 60% 的比特币供应处于亏损状态。The Block 报道该比例为 60.7%，超过 2018–2019 年和 2022 年熊市的峰值，为 11 年来最高。",
   "author": "@Cointelegraph",
@@ -194,26 +214,6 @@
   ],
   "why": "比特币跌到 4.4 万至 4.5 万美元附近，多数持币者处于亏损，反映市场情绪和抛压，对判断底部区域有参考意义。",
   "verify": "对照 The Block 12 月 15 日报道：确认 K33 研究主管 Vetle Lunde 的数据为 60.7% 的流通供应处于亏损，且为 11 年多来最高；报道同时提到比特币周二跌至约 44,000 美元。未核实：K33 原始报告全文。"
- },
- {
-  "date": "2026-12-16",
-  "edition": "早报",
-  "category": "Crypto",
-  "summary": "unusual_whales 援引 Semafor：英伟达据报向甲骨文提供 157 亿美元供应商融资，用于购买数据中心设备；Semafor 称英伟达正为美国大客户提供优惠融资和付款条件，以弥补出口管制带来的海外销售损失。",
-  "author": "@unusual_whales",
-  "url": "https://x.com/unusual_whales/status/2132935573610561550",
-  "extra_urls": [
-   "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow"
-  ],
-  "metrics": {
-   "likes": 764,
-   "reposts": 61,
-   "replies": 91,
-   "views": 121741,
-   "bookmarks": 58
-  },
-  "time": "12-16 04:27 上海",
-  "heat": 1734
  },
  {
   "date": "2026-12-16",
