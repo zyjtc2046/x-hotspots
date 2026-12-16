@@ -459,5 +459,232 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "Polymarket 援引《纽约时报》：英伟达 CEO 黄仁勋在上周众议院情报委员会闭门听证会上承认，曾与除黄乐之外的至少两名外国女性有婚外关系，其中至少一人在台湾。联合早报援引《纽约时报》：议员正审查其证词是否矛盾，因他此前否认自 2023 年 1 月以来与黄乐之外的外国公民有婚外情；发言人辩称证词前后一致，暗示其他关系发生在 2023 年之前。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2132995491965153454",
+  "extra_urls": [
+   "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "https://www.zaobao.com.sg/news/world/story20261216-10160865",
+   "https://x.com/KobeissiLetter/status/2133002545165381762",
+   "https://x.com/zaobaosg/status/2133033278361768351"
+  ],
+  "metrics": {
+   "likes": 7657,
+   "reposts": 408,
+   "replies": 473,
+   "views": 562089,
+   "bookmarks": 550
+  },
+  "time": "12-16 08:25 上海",
+  "heat": 13911,
+  "tags": [],
+  "why": "英伟达在你的美股关注名单里。报道把黄仁勋的个人关系问题与国会证词是否矛盾、国家安全风险联系起来，可能继续影响英伟达股价和监管舆论。",
+  "verify": "对照联合早报 12 月 16 日报道（援引《纽约时报》12 月 15 日）：确认闭门听证会为 12 月 10 日众议院情报委员会，承认对象包括至少一名身在台湾的女性；议员审查证词是否矛盾，发言人 John Fisher 称证词前后一致。《纽约时报》原文页面只读到标题，正文未打开。未核实：相关女性身份，以及国会是否会进一步调查。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "OpenAI 发布研究：GPT-6 Cyber 在高负载下的 NGINX 测试服务器上，通过边运行边调整利用方式，稳定实现代码执行，而原有利用脚本在同样条件下失败。OpenAI 将这种由模型针对实时目标定制利用方式的新手法称为“动态奇异机器编程”（dynamic weird machine programming），并提醒防御方重新评估漏洞可利用性和修复优先级。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2132963443158511930",
+  "extra_urls": [
+   "https://openai.com/index/dynamic-weird-machine-programming/"
+  ],
+  "metrics": {
+   "likes": 2777,
+   "reposts": 262,
+   "replies": 249,
+   "views": 321804,
+   "bookmarks": 897
+  },
+  "time": "12-16 06:18 上海",
+  "heat": 6508,
+  "tags": [
+   "值得收藏"
+  ],
+  "why": "如果 AI 能把过去被认为难以利用的漏洞变成可稳定利用，漏洞修复的优先级和网络安全风险判断都会改变，也关系到 AI 网络安全能力的攻防两面。",
+  "verify": "对照 OpenAI 官网 12 月 15 日文章《Dynamic Weird Machine Programming》：确认针对 NGINX HTTP/2 漏洞的测试中，GPT-6 Cyber 在传统利用方式持续失败的条件下每次试验都实现了代码执行；文章建议防御方把 AI 辅助测试纳入漏洞分级，并在证据表明可利用性更高时修订 CVSS 评分。测试为 OpenAI 自述，外部复现未见。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "AI",
+  "summary": "Anthropic 发布经济指数报告：在美国，AI 似乎在提高生产率，软件、银行等 AI 暴露度高的行业劳动者自 2022 年以来生产率提高了 20%。报告正文的口径是：自 2025 年以来，AI 暴露度最高的四分之一行业，劳动生产率年增速比其他行业多加快 6 个百分点，并称 AI 可能不是唯一原因；报告还称 AI 尚未明显影响失业或工资。",
+  "author": "@AnthropicAI",
+  "url": "https://x.com/AnthropicAI/status/2132984863087059173",
+  "extra_urls": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report"
+  ],
+  "metrics": {
+   "likes": 1494,
+   "reposts": 164,
+   "replies": 228,
+   "views": 185630,
+   "bookmarks": 543
+  },
+  "time": "12-16 07:43 上海",
+  "heat": 3911,
+  "tags": [
+   "值得收藏"
+  ],
+  "why": "AI 是否真正提升生产率，关系到 AI 投资回报和就业影响的判断，也与早报所报美国因 AI 裁员的数据形成对照。",
+  "verify": "对照 Anthropic 官网 12 月 15 日报告《Anthropic Economic Index report: Undercurrents》：生产率加速、AI 暴露行业与其他行业相差 6 个百分点、失业和工资差异基本稳定，均见报告要点。帖中“自 2022 年以来提高 20%”在报告要点中未见到，口径可能不同，未核对。未核实：其他机构对这一生产率结论的评估。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Coinbase 将在未来几天把更多冷存储比特币转到一次性密钥地址，以防范量子攻击；交易所称不会出售任何资金，预计不会出现停机。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133019506255495458",
+  "extra_urls": [
+   "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/"
+  ],
+  "metrics": {
+   "likes": 215,
+   "reposts": 26,
+   "replies": 42,
+   "views": 25877,
+   "bookmarks": 4
+  },
+  "time": "12-16 10:00 上海",
+  "heat": 472,
+  "tags": []
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "Cointelegraph：Vitalik Buterin 表示，以太坊 Glamsterdam 升级将 gas 上限提高约 3 倍，有助于以太坊容纳更大、更昂贵的后量子签名。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133004419155345886",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 202,
+   "reposts": 17,
+   "replies": 26,
+   "views": 26464,
+   "bookmarks": 5
+  },
+  "time": "12-16 09:00 上海",
+  "heat": 433,
+  "tags": []
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "Crypto",
+  "summary": "吴说区块链：Zcash 基金会发布全节点客户端 Zebra 8.0.0，网络升级 NU8 定于主网区块高度 3,685,000 激活，预计北京时间 12 月 17 日 11:22；升级将引入支持 Bonsai 抗量子签名的透明支付地址和交易，采用明示手续费的 V7 交易格式，并停止新资金进入 Sapling 屏蔽池（已有资金仍可取出）。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2133010285955092922",
+  "extra_urls": [
+   "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/"
+  ],
+  "metrics": {
+   "likes": 46,
+   "reposts": 8,
+   "replies": 20,
+   "views": 10590,
+   "bookmarks": 9
+  },
+  "time": "12-16 09:24 上海",
+  "heat": 160,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "国内形势",
+  "summary": "联合早报：韩国总统李在明在迈阿密 G20 峰会期间与习近平单独会面约 16 分钟。李在明会后称，韩中两国作为近邻能如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果；据韩联社引述青瓦台，双方一致同意以明年韩中建交 35 周年为契机加强各领域交流。",
+  "author": "@zaobaosg",
+  "url": "https://x.com/zaobaosg/status/2133036053216768322",
+  "extra_urls": [
+   "https://www.zaobao.com.sg/news/china/story20261216-10160966"
+  ],
+  "metrics": {
+   "likes": 13,
+   "reposts": 0,
+   "replies": 2,
+   "views": 9829,
+   "bookmarks": 0
+  },
+  "time": "12-16 11:06 上海",
+  "heat": 65,
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "立场账号 Visegrad 24 援引 NBC News：美国计划向古巴关塔那摩湾派遣数百名美军士兵。NBC 报道称，五角大楼计划在未来几周向关塔那摩基地调动可能多达数百名士兵进行训练演习，官员称尚未下令对古巴采取军事行动。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2132997026325705083",
+  "extra_urls": [
+   "https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743"
+  ],
+  "metrics": {
+   "likes": 454,
+   "reposts": 51,
+   "replies": 15,
+   "views": 24076,
+   "bookmarks": 18
+  },
+  "time": "12-16 08:31 上海",
+  "heat": 735,
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "美联社：古巴政府宣布将作为圣诞假期安排赦免 709 名在押人员，这一决定也已通报梵蒂冈。",
+  "author": "@AP",
+  "url": "https://x.com/AP/status/2133003871131709463",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 179,
+   "reposts": 62,
+   "replies": 11,
+   "views": 56162,
+   "bookmarks": 23
+  },
+  "time": "12-16 08:58 上海",
+  "heat": 647,
+  "tags": []
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "午报",
+  "category": "国际形势",
+  "summary": "路透社：伊拉克总理加大对有伊朗背景的强大民兵的打击力度。报道标题对应的内容是总理下令解散三个与真主旅（Kataib Hezbollah）有关联的旅。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2132996766949597464",
+  "extra_urls": [
+   "https://www.reuters.com/world/middle-east/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades-2026-12-15/"
+  ],
+  "metrics": {
+   "likes": 38,
+   "reposts": 7,
+   "replies": 1,
+   "views": 30008,
+   "bookmarks": 6
+  },
+  "time": "12-16 08:30 上海",
+  "heat": 210,
+  "tags": [
+   "价值观察"
+  ]
  }
 ]
