@@ -1,0 +1,418 @@
+[
+  {
+    "date": "2026-12-17",
+    "category": "AI",
+    "summary": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium，称其在 CWE-Bench v2（修补代码漏洞）和 WebExploitBench v1.2（渗透测试）等外部基准上达到 SOTA，定位是跑赢自动化攻击。",
+    "author": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 9469,
+      "reposts": 792,
+      "replies": 395,
+      "views": 609221,
+      "bookmarks": 1310
+    },
+    "edition": "早报",
+    "why": "继前几日三大实验室披露 AI 被用于网络犯罪后，头部实验室开始把网络攻防做成专门的前沿模型，安全成了 AI 竞争的新主战场。",
+    "verify": "对照 GoogleDeepMind 官方账号原帖，确认了模型名和两个基准名；基准分数和对比对象没有打开官方博客核实。"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "AI",
+    "summary": "Anthropic 推出播客节目：介绍一批试图用 AI 把“一百年的科学进步压缩到十年”的科学家，并展示他们的首批发现之一。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2133219165183918547",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2736,
+      "reposts": 244,
+      "replies": 241,
+      "views": 448330,
+      "bookmarks": 874
+    },
+    "edition": "早报",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "AI",
+    "summary": "Google DeepMind 推出 Gemini Live Duplex 1：能同时看、听、说的全双工实时模型，与升级版音频模型 Gemini Live 1 一起在 Google AI Studio 上线，面向开发者做实时语音应用。",
+    "author": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 894,
+      "reposts": 53,
+      "replies": 73,
+      "views": 55840,
+      "bookmarks": 166
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "AI",
+    "summary": "Polymarket 称：估值 200 亿美元的 AI 数据标注公司 Mercor 据报遭重大网络攻击，可能波及 OpenAI 和 Google（原帖为“据报”，未给出一手来源）。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2133301806256013700",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 440,
+      "reposts": 61,
+      "replies": 39,
+      "views": 30376,
+      "bookmarks": 40
+    },
+    "edition": "早报",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "AI",
+    "summary": "宝玉推荐长文《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》，拆解 Codex 桌面端电脑操控的实现思路。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2133228456020254807",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 174,
+      "reposts": 24,
+      "replies": 20,
+      "views": 19092,
+      "bookmarks": 214
+    },
+    "edition": "早报",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "AI",
+    "summary": "The Information 独家：Anthropic 股价较 IPO 价上涨 56% 后，OpenAI 高管已讨论明年春季上市。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2133244707798941904",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 41,
+      "reposts": 7,
+      "replies": 7,
+      "views": 21965,
+      "bookmarks": 9
+    },
+    "edition": "早报",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Crypto",
+    "summary": "CoinDesk：Coinbase 在 Base 链上推出 11 只贝莱德 iShares ETF 的代币化版本，加密用户可 7×24 小时交易国际股票、美债等资产敞口。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2133200499063017806",
+    "extra_urls": [
+      "https://x.com/CoinDesk/status/2133140744714027366"
+    ],
+    "metrics": {
+      "likes": 289,
+      "reposts": 50,
+      "replies": 51,
+      "views": 32389,
+      "bookmarks": 21
+    },
+    "edition": "早报",
+    "why": "传统资产“上链”从单只基金走向成批 ETF，Coinbase 和 Base 生态可能因此受益，与同日 SEC 批准 WisdomTree 代币化份额是同一股趋势。",
+    "verify": "只对照了 CoinDesk 原帖；Coinbase、贝莱德官方公告和具体 ETF 清单都没有核实。"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Crypto",
+    "summary": "CoinDesk：SEC 批准 WisdomTree 在同一只 ETF 内同时发行传统份额和代币化份额，属首例，可能重塑 16 万亿美元规模的美国 ETF 行业。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2133140744714027366",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 234,
+      "reposts": 46,
+      "replies": 49,
+      "views": 31193,
+      "bookmarks": 18
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Crypto",
+    "summary": "Phyrex Ni 长文：Circle（$CRCL）创历史新低，而 Visa、Mastercard 距历史高点仅差 5%；他不讨论 CRCL 值不值得买，重点分析 USDC 在支付领域的进展为何没有反映到股价上。",
+    "author": "@PhyrexNi",
+    "url": "https://x.com/PhyrexNi/status/2133100538476871892",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 169,
+      "reposts": 13,
+      "replies": 60,
+      "views": 53737,
+      "bookmarks": 80
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Crypto",
+    "summary": "Cointelegraph 援引 Glassnode：比特币持有者已连续八个月亏本卖出，而前三轮熊市这一阶段都持续了一年以上。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2133268672751747239",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 193,
+      "reposts": 28,
+      "replies": 53,
+      "views": 31650,
+      "bookmarks": 17
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Crypto",
+    "summary": "余烬：一个 ETH 借贷巨鲸 1 小时内又被清算 11,878 枚 ETH（约 1607 万美元）；自 12 月 5 日以来 11 天累计被清算 22.1 万枚 ETH（约 3 亿美元），Aave 上仍抵押着约 10.29 万枚 ETH。",
+    "author": "@EmberCN",
+    "url": "https://x.com/EmberCN/status/2133147752234401880",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 51,
+      "reposts": 3,
+      "replies": 35,
+      "views": 14771,
+      "bookmarks": 7
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Crypto",
+    "summary": "Cointelegraph：Robinhood 向美国货币监理署（OCC）申请全国性信托银行牌照，以扩大加密资产托管等业务。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2133291362514522206",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 147,
+      "reposts": 24,
+      "replies": 41,
+      "views": 25180,
+      "bookmarks": 9
+    },
+    "edition": "早报",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国内形势",
+    "summary": "立场账号：自称前腾讯总监的网友曝光谷爱凌母女在商务舱占座，谷母对被占座者无动于衷；爆料人称视频此前多次被举报、下架。事件发酵后，安踏、波司登被指已撤下谷爱凌代言物料（品牌方未见正式回应）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2133230675163533452",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2133236879193686143",
+      "https://x.com/whyyoutouzhele/status/2133220605193511170"
+    ],
+    "metrics": {
+      "likes": 1801,
+      "reposts": 116,
+      "replies": 66,
+      "views": 246167,
+      "bookmarks": 339
+    },
+    "edition": "早报",
+    "why": "这件事从个人争议发展到品牌撤代言，反映出谷爱凌在国内舆论中的形象明显转向，以及平台删帖与民间舆论的拉锯。",
+    "verify": "主帖和后续两帖都来自立场账号 whyyoutouzhele；占座经过只有爆料人单方说法，品牌撤物料的说法没有对照天猫页面或品牌声明核实。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国内形势",
+    "summary": "立场账号：甘肃陇西一处露天劳务市场，100 多名中老年妇女在零下气温中席地分拣黄芪，日薪 130 元，开工 5 小时后才吃第一顿饭，午饭多为馒头和辣条。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2133200477667966998",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 767,
+      "reposts": 75,
+      "replies": 49,
+      "views": 73304,
+      "bookmarks": 154
+    },
+    "edition": "早报",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国内形势",
+    "summary": "联合早报：甘肃本周 5.8 级地震造成至少 62 人遇难，舆论关注“震级不算特别高，伤亡却如此严重”的原因；港媒认为这一伤亡比例折射出中国发展中国家的底色。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2133216217825517971",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2133270392466989338"
+    ],
+    "metrics": {
+      "likes": 98,
+      "reposts": 7,
+      "replies": 42,
+      "views": 33305,
+      "bookmarks": 11
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国内形势",
+    "summary": "联合早报：去年因“双手插兜”面对日本外交官被贴上“战狼”标签的刘劲松，出任驻澳大利亚大使后换上休闲装下乡，与当地农民同吃同住同劳动，展示亲民形象。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2133200840051548573",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 65,
+      "reposts": 3,
+      "replies": 17,
+      "views": 66446,
+      "bookmarks": 7
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "Kobeissi Letter：标普 500 有望连续第 4 个月下跌，将是 2011 年以来最长的月度连跌，期间累计跌 10.6%，创 4 月以来新低。Spectator Index：自 10 月 6 日高点以来，标普 500 市值已蒸发逾 7.5 万亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2133280573611557191",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2133285900075540865"
+    ],
+    "metrics": {
+      "likes": 920,
+      "reposts": 110,
+      "replies": 108,
+      "views": 127761,
+      "bookmarks": 88
+    },
+    "edition": "早报",
+    "why": "美股正在系统性下跌，直接影响你关注的美股和指数期货。",
+    "verify": "对照了 Kobeissi、spectatorindex、unusual_whales 三个账号，数据方向一致（10 月 6 日见顶，之后回落约一成）；具体数值没有和行情终端核对。"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "unusual_whales：英伟达本季度市值腰斩，股价从 10 月 6 日的 243.37 美元跌到 122.24 美元，蒸发超过 2 万亿美元。Kobeissi 补充：近 20 个交易日费城半导体指数平均单日波动达 4.1%。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2133287888939073600",
+    "extra_urls": [
+      "https://x.com/KobeissiLetter/status/2133296878439804928"
+    ],
+    "metrics": {
+      "likes": 936,
+      "reposts": 127,
+      "replies": 145,
+      "views": 89664,
+      "bookmarks": 58
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "泽连斯基发帖反驳：美国总统说“俄罗斯总统想结束战争、乌克兰总统不想”是“胡说”，表明他站在俄罗斯一边；另一帖把普京政权比作纳粹政权。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2133311560793669824",
+    "extra_urls": [
+      "https://x.com/ZelenskyyUa/status/2133310428700667931"
+    ],
+    "metrics": {
+      "likes": 580,
+      "reposts": 138,
+      "replies": 50,
+      "views": 25397,
+      "bookmarks": 6
+    },
+    "edition": "早报",
+    "why": "这是泽连斯基罕见地直接公开批评特朗普，美乌关系和停火谈判可能进一步紧张。",
+    "verify": "原帖来自泽连斯基本人认证账号，措辞已确认；特朗普那句话的原始出处和具体场合没有找到。"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "unusual_whales：美国银行业进入熊市，KBW 银行指数较 8 月高点下跌 24.6%，美国十大银行全部陷入熊市。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2133291824567710125",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 383,
+      "reposts": 66,
+      "replies": 72,
+      "views": 80331,
+      "bookmarks": 49
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "Spectator Index：高盛把 2027 年美国 GDP 增速预测从 2.3% 下调到 2%，并把未来 12 个月衰退概率上调到 20%。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2133297438530433512",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 196,
+      "reposts": 32,
+      "replies": 12,
+      "views": 59303,
+      "bookmarks": 17
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "Polymarket：三星把在美国半导体制造的计划投资提高到 1330 亿美元，打算在得州再建 3 座芯片厂。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2133287546167988377",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 561,
+      "reposts": 53,
+      "replies": 23,
+      "views": 28790,
+      "bookmarks": 18
+    },
+    "edition": "早报"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "国际形势",
+    "summary": "立场账号 Visegrad 24：法国国民联盟主席巴尔德拉称，法国有 139 座激进清真寺被穆斯林兄弟会控制，必须关闭。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2133287294652281152",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 643,
+      "reposts": 108,
+      "replies": 11,
+      "views": 20851,
+      "bookmarks": 22
+    },
+    "edition": "早报",
+    "tags": [
+      "立场账号"
+    ]
+  }
+]
