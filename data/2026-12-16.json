@@ -686,5 +686,232 @@
   "tags": [
    "价值观察"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "国内形势",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2133104087319396830",
+  "metrics": {
+   "likes": 1333,
+   "reposts": 70,
+   "replies": 64,
+   "views": 107464,
+   "bookmarks": 68
+  },
+  "time": "12-16 15:37 上海",
+  "heat": 2219,
+  "summary": "Polymarket：习近平与日本首相高市早苗在迈阿密 G20 峰会上交谈约 90 秒，是台湾问题引发两国关系紧张以来两人最长的一次对话。李老师转述高市记者会：她向习近平询问甘肃地震救灾进展，并问“是否需要日本提供援助”。",
+  "extra_urls": [
+   "https://x.com/whyyoutouzhele/status/2133147626346610981",
+   "https://www.scmp.com/news/china/diplomacy/article/3378227/xi-jinping-and-japans-takaichi-speak-90-seconds-rare-encounter-g20-summit"
+  ],
+  "why": "中日关系因台湾问题持续紧张，两国领导人一年多来少有直接交流；这次短暂交谈及日方披露的内容，是观察双方是否释放缓和信号的一个节点。",
+  "verify": "对照南华早报：确认交谈约 90 秒，是 2025 年 11 月台湾问题争议以来两人最长的一次交流；高市在记者会上说，她询问甘肃地震后日本能否提供支援，习近平感谢日方慰问并介绍了救灾情况。南华早报称甘肃地震至少造成 61 人死亡。“连续第二天主动走向习近平”来自立场账号李老师的转述，未另行核实。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "国际形势",
+  "author": "@FT",
+  "url": "https://x.com/FT/status/2133103447993987490",
+  "metrics": {
+   "likes": 56,
+   "reposts": 18,
+   "replies": 10,
+   "views": 20256,
+   "bookmarks": 13
+  },
+  "time": "12-16 15:34 上海",
+  "heat": 236,
+  "summary": "英国《金融时报》：中方称特朗普与习近平同意在芯片问题上“合作”。彭博：中方称特朗普在与习近平的晚宴上表示愿在芯片方面“合作”。南华早报援引北京发布的 readout：晚宴持续两个半小时以上，特朗普表示美方对扩大对华芯片出口持开放态度，并称美国对台政策不变、不支持台湾地区领导人的想法和行动。",
+  "extra_urls": [
+   "https://x.com/business/status/2133153946449367179",
+   "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
+  ],
+  "tags": [
+   "价值观察"
+  ],
+  "why": "12 月 15 日已报英伟达暂停向中国供应多款合规 AI 芯片；中方此时称美方对扩大芯片出口持开放态度，关系到英伟达等芯片公司的对华销售预期。这是中方的表述，美方是否有同样说法尚未看到。",
+  "verify": "对照南华早报报道标题及正文：确认北京的 readout 称特朗普表示华盛顿对扩大对华芯片出口持开放态度，并确认美国对台政策不变。彭博和金融时报页面未能打开，其标题与“同意合作”的说法来自 X 帖文。未核实：美方 readout 是否提到芯片。"
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "AI",
+  "author": "@dotey",
+  "url": "https://x.com/dotey/status/2133108957191287057",
+  "metrics": {
+   "likes": 55,
+   "reposts": 2,
+   "replies": 43,
+   "views": 17801,
+   "bookmarks": 31
+  },
+  "time": "12-16 15:56 上海",
+  "heat": 256,
+  "summary": "宝玉转述：字节跳动 CEO 梁汝波在火山引擎原动力大会上说，视频生成模型 Seedance 不需要抢顶级显卡，用五年前为搜索、推荐设计的淘汰芯片重新组合就能运行，单颗成本约 30 美元；公司最紧缺的高性能算力目前几乎全部留给大语言模型。",
+  "extra_urls": [
+   "https://www.tokenpost.com/news/technology/76376"
+  ],
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "AI",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2133097302923284816",
+  "metrics": {
+   "likes": 24,
+   "reposts": 4,
+   "replies": 20,
+   "views": 27818,
+   "bookmarks": 8
+  },
+  "time": "12-16 15:10 上海",
+  "heat": 221,
+  "summary": "路透社：Meta 在印度推出 Muse AI 智能体，可通过应用和 WhatsApp 帮用户购物、订行程、发邮件；数日前 Meta 刚把竞争对手的 AI 智能体挡在 WhatsApp 之外。",
+  "extra_urls": [
+   "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "AI",
+  "author": "@ChineseWSJ",
+  "url": "https://x.com/ChineseWSJ/status/2133132649937969535",
+  "metrics": {
+   "likes": 5,
+   "reposts": 0,
+   "replies": 2,
+   "views": 5065,
+   "bookmarks": 0
+  },
+  "time": "12-16 17:30 上海",
+  "heat": 33,
+  "summary": "华尔街日报中文网：台积电已在得州选定一处厂址，把美国制造业务扩展到亚利桑那州以外，该芯片制造园区投资额为 226 亿美元。",
+  "extra_urls": [
+   "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
+   "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "Crypto",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133147855296647663",
+  "metrics": {
+   "likes": 127,
+   "reposts": 20,
+   "replies": 48,
+   "views": 25249,
+   "bookmarks": 6
+  },
+  "time": "12-16 18:30 上海",
+  "heat": 383,
+  "summary": "Cointelegraph：Strategy 持有的比特币账面亏损已比其约 250 亿美元的市值高出最多 265 亿美元。",
+  "extra_urls": [],
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "Crypto",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2133092578979709397",
+  "metrics": {
+   "likes": 35,
+   "reposts": 4,
+   "replies": 35,
+   "views": 13547,
+   "bookmarks": 3
+  },
+  "time": "12-16 14:51 上海",
+  "heat": 172,
+  "summary": "吴说区块链援引 SoSoValue：美国东部时间 12 月 15 日，比特币现货 ETF 合计净流出 2.51 亿美元，连续第四个交易日净流出；以太坊现货 ETF 当日净流入约 1399 万美元，全部来自贝莱德 ETHA。",
+  "extra_urls": [
+   "https://phemex.com/news/article/bitcoin-spot-etfs-bleed-251m-as-outflow-streak-hits-four-days-ibit-leads-losses-106763"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "Crypto",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133102521623228688",
+  "metrics": {
+   "likes": 49,
+   "reposts": 6,
+   "replies": 34,
+   "views": 30092,
+   "bookmarks": 2
+  },
+  "time": "12-16 15:30 上海",
+  "heat": 270,
+  "summary": "Cointelegraph：加密保险商 Relm 的 CEO 表示，没有量子就绪计划的加密公司，可能在几个月内面临更严格的续保审查。",
+  "extra_urls": [
+   "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals"
+  ],
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "国内形势",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2133109875404308776",
+  "metrics": {
+   "likes": 166,
+   "reposts": 19,
+   "replies": 35,
+   "views": 24083,
+   "bookmarks": 14
+  },
+  "time": "12-16 16:00 上海",
+  "heat": 403,
+  "summary": "立场账号：国际特赦组织发布新疆人权报告，称中国政府持续迫害维吾尔族、哈萨克族等以穆斯林为主的群体，相关行为构成危害人类罪。",
+  "extra_urls": [
+   "https://www.amnestyusa.org/reports/they-have-achieved-what-they-wanted-government-persecution-of-uyghurs-kazakhs-and-other-predominantly-muslim-groups-in-xinjiang-china-from-2023-to-2026/"
+  ],
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "edition": "晚报",
+  "category": "国际形势",
+  "author": "@FT",
+  "url": "https://x.com/FT/status/2133103455820530034",
+  "metrics": {
+   "likes": 130,
+   "reposts": 61,
+   "replies": 21,
+   "views": 31905,
+   "bookmarks": 17
+  },
+  "time": "12-16 15:34 上海",
+  "heat": 559,
+  "summary": "英国《金融时报》：德国一名极右翼州州长推动拆除公共广播机构。德国之声中文：萨克森-安哈尔特州长西格蒙德表示，该州将很快设立“再移民”办公室，加速驱逐无权留在德国的移民。",
+  "extra_urls": [
+   "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+   "https://x.com/dw_chinese/status/2133118739801382972"
+  ]
  }
 ]
