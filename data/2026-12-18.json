@@ -1,0 +1,527 @@
+[
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "OpenAI 发布首份《公共利益影响报告》，按四个目标汇报进展：推进 AI 前沿、普及 AI 收益、保护人类并保持人类控制、负责任地增长。",
+  "author": "@OpenAI",
+  "url": "https://x.com/OpenAI/status/2133672576673026071",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 677,
+   "reposts": 59,
+   "replies": 79,
+   "views": 56060,
+   "bookmarks": 142
+  },
+  "edition": "早报",
+  "why": "OpenAI 已是公益公司（PBC），这份报告是它对外交代“使命进度”的第一份正式文件，后续 IPO 讨论中会被反复引用。",
+  "verify": "对照 OpenAI 官方账号原帖及其链接 openai.com/index/pbc-impact-report-2026；报告具体数据未逐条核对。"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "MaxForAI：普林斯顿教授刘壮（DenseNet 作者、ConvNeXt 一作）开源十年 AI 论文写作经验，两份 Markdown 分别讲写论文和画图表，还附了用 AI 写论文的工作流。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2133542360424300854",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 854,
+   "reposts": 147,
+   "replies": 14,
+   "views": 75131,
+   "bookmarks": 1136
+  },
+  "edition": "早报",
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "Anthropic 公布 Claude 提出的约 270 个生物学猜想，其中包括解释鲨鱼超强嗅觉的机制、疑似新的古老生物线索等。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2133659073031659934",
+  "extra_urls": [
+   "https://x.com/MaxForAI/status/2133652951256461651"
+  ],
+  "metrics": {
+   "likes": 931,
+   "reposts": 42,
+   "replies": 56,
+   "views": 46445,
+   "bookmarks": 70
+  },
+  "edition": "早报",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "Ethan Mollick 实验室新论文：AI 产出的点子会扎堆，GPT 系和 Gemini 系各成一片，开源模型与 Claude 思路相近；混用不同“簇”的模型能提高点子多样性。",
+  "author": "@emollick",
+  "url": "https://x.com/emollick/status/2133641926641668201",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 184,
+   "reposts": 25,
+   "replies": 54,
+   "views": 15087,
+   "bookmarks": 110
+  },
+  "edition": "早报",
+  "tags": [
+   "值得收藏"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "Polymarket：特朗普警告，如果国会通过 AI 监管法案，美国可能“几个月内”在 AI 竞赛中落后于中国。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2133665158895480859",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 131,
+   "reposts": 19,
+   "replies": 33,
+   "views": 18731,
+   "bookmarks": 10
+  },
+  "edition": "早报",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "TechCrunch：法国 Mistral 发布两款更小的开放权重模型，称性能和效率可与中国同类模型竞争。",
+  "author": "@TechCrunch",
+  "url": "https://x.com/TechCrunch/status/2133631586675388855",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 132,
+   "reposts": 21,
+   "replies": 5,
+   "views": 18753,
+   "bookmarks": 23
+  },
+  "edition": "早报",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "Google DeepMind 年终播客：回顾 2026 年的大问题，包括人脑是否可计算、能否模拟活细胞、离递归自我改进还有多远。",
+  "author": "@GoogleDeepMind",
+  "url": "https://x.com/GoogleDeepMind/status/2133668566084002058",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 241,
+   "reposts": 20,
+   "replies": 21,
+   "views": 16000,
+   "bookmarks": 97
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "AI",
+  "summary": "MaxForAI：米哈游 CEO 刘伟在飞书群透露与网红“本质哥”的往来，称曾主动给他打过 7 分钟电话，内容涉及台积电产能、英伟达对华出口等。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2133534928738587111",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 570,
+   "reposts": 16,
+   "replies": 48,
+   "views": 168381,
+   "bookmarks": 179
+  },
+  "edition": "早报",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "Vitalik 发帖感谢各方加速推进以太坊抗量子（PQAI）迁移，称共识层、执行层、密码学至少三条线在不同机构并行推进。",
+  "author": "@VitalikButerin",
+  "url": "https://x.com/VitalikButerin/status/2133499513226539240",
+  "extra_urls": [
+   "https://x.com/Cointelegraph/status/2133630872473440712",
+   "https://x.com/Cointelegraph/status/2133623469518590453"
+  ],
+  "metrics": {
+   "likes": 7990,
+   "reposts": 1125,
+   "replies": 590,
+   "views": 634830,
+   "bookmarks": 418
+  },
+  "edition": "早报",
+  "why": "量子威胁是本周币圈最大的叙事（摩根大通称 BTC 仓位因量子担忧极度看空），以太坊创始人亲自表态迁移进度，直接影响 ETH 的风险定价。",
+  "verify": "对照 Vitalik 原帖及其后续长文（执行层只需 EIP-8141 Frames 加少量配套 EIP）；Base 成立 33 家成员的后量子工作组见 Cointelegraph 相关帖；迁移时间表未核实。"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "量子担忧继续发酵：摩根大通称比特币仓位因量子担忧转向极度看空；Adam Back 则反驳，称新提出的量子 ECDL 算法在现有密钥长度下并不比 Pollard's rho 更快。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133663308137836914",
+  "extra_urls": [
+   "https://x.com/Cointelegraph/status/2133487566024286277",
+   "https://x.com/Cointelegraph/status/2133653579848163633"
+  ],
+  "metrics": {
+   "likes": 91,
+   "reposts": 11,
+   "replies": 27,
+   "views": 23960,
+   "bookmarks": 4
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "CoinDesk 独家：Kraken 母公司 Payward 推出 xPO 平台，让未上市公司通过代币化融资而不必 IPO，1 月已有三家公司排队发行。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2133548926846267764",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 428,
+   "reposts": 53,
+   "replies": 47,
+   "views": 67099,
+   "bookmarks": 84
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "Arkham 数据：Tether 自 2022 年 9 月以来通过 Bitfinex 分 21 次累计买入 111,561 枚 BTC。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133494984632402090",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 876,
+   "reposts": 73,
+   "replies": 66,
+   "views": 63753,
+   "bookmarks": 21
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "“一多就底、一空就顶”的聪明钱巨鲸 0x15a4 在 Hyperliquid 全部平掉空单（3 万枚 ETH、200 枚 BTC、1000 股纳指 100），获利约 2735 万美元，市场解读为看反弹。",
+  "author": "@lookonchain",
+  "url": "https://x.com/lookonchain/status/2133501232589467945",
+  "extra_urls": [
+   "https://x.com/EmberCN/status/2133497290673557672"
+  ],
+  "metrics": {
+   "likes": 242,
+   "reposts": 12,
+   "replies": 47,
+   "views": 53184,
+   "bookmarks": 31
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "Glassnode：比特币 4 万美元附近的买单墙升至四个月最大，价格下跌时大户继续挂单接盘。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133457287196885061",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 443,
+   "reposts": 36,
+   "replies": 67,
+   "views": 58070,
+   "bookmarks": 28
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "Crypto",
+  "summary": "标普全球评级给四条区块链打风险分：以太坊风险最低，其次 Solana、Arbitrum，Base 风险最高。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133618266132107622",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 174,
+   "reposts": 19,
+   "replies": 19,
+   "views": 29091,
+   "bookmarks": 15
+  },
+  "edition": "早报",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国内形势",
+  "summary": "苹果中国收紧 Apple 账户换区：外区转国区须绑定 +86 手机号，转入后 90 天内不能再换；明年 1 月 21 日起，国区转外区后也要等满 90 天才能切回，客服无法解冻。",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2133553867837276338",
+  "extra_urls": [
+   "https://x.com/whyyoutouzhele/status/2133577964902322234"
+  ],
+  "metrics": {
+   "likes": 1435,
+   "reposts": 143,
+   "replies": 170,
+   "views": 744783,
+   "bookmarks": 903
+  },
+  "edition": "早报",
+  "why": "很多人靠切美区/港区下载 ChatGPT、加密钱包等应用，新规后来回切换成本大增，直接影响 iPhone 用户的日常使用。",
+  "verify": "对照 IT之家、每日经济新闻报道及苹果中国支持页（support.apple.com/zh-cn/118283），+86 绑定和 90 天等待期一致；1 月 21 日生效日期以苹果官网为准。"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国内形势",
+  "summary": "特习晚宴细节：特朗普称暗示愿意向中国出售非顶级芯片，还谈及 AI 安全护栏、伊朗和朝鲜；路透引述特朗普称“台湾谈得不多”。陪同习近平访美的有蔡奇、何立峰、王毅等。",
+  "author": "@fxtrader",
+  "url": "https://x.com/fxtrader/status/2133379670536298573",
+  "extra_urls": [
+   "https://x.com/Reuters/status/2133496177836396968",
+   "https://x.com/resoundnews/status/2133573653514310003"
+  ],
+  "metrics": {
+   "likes": 113,
+   "reposts": 4,
+   "replies": 5,
+   "views": 75607,
+   "bookmarks": 23
+  },
+  "edition": "早报",
+  "tags": [
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国内形势",
+  "summary": "立场账号：网友分享拼多多一块钱药品下的残疾买家评价，“中国人的苦难文学在拼多多评价区”引发大量转发。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2133572927161319646",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1948,
+   "reposts": 214,
+   "replies": 81,
+   "views": 227028,
+   "bookmarks": 435
+  },
+  "edition": "早报",
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国内形势",
+  "summary": "立场账号：甘肃地震后，会宁县融媒体发布救援人员从废墟中挖出《马克思恩格斯文选》“难掩激动”的视频，被批不顾灾民缺物资。",
+  "author": "@whyyoutouzhele",
+  "url": "https://x.com/whyyoutouzhele/status/2133593064526455232",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 947,
+   "reposts": 74,
+   "replies": 182,
+   "views": 108390,
+   "bookmarks": 246
+  },
+  "edition": "早报",
+  "tags": [
+   "立场账号",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国内形势",
+  "summary": "耐克财报：大中华区销售额下降 29%，北美下降 8%，所有主要地区都在下滑，盘后股价下跌。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2133674846479589546",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 89,
+   "reposts": 17,
+   "replies": 31,
+   "views": 29474,
+   "bookmarks": 11
+  },
+  "edition": "早报",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "爱泼斯坦文件法案成为法律：众议院 415:5、参议院 98:1 推翻特朗普否决；特朗普随后称“不反对”公开，但司法部长 Todd Blanche 表示司法部将起诉挑战该法，Polymarket 称政府计划起诉国会。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2133655058583589102",
+  "extra_urls": [
+   "https://x.com/unusual_whales/status/2133654524200210738",
+   "https://x.com/AP/status/2133670745876082983",
+   "https://x.com/unusual_whales/status/2133672583232971208"
+  ],
+  "metrics": {
+   "likes": 2046,
+   "reposts": 141,
+   "replies": 226,
+   "views": 237613,
+   "bookmarks": 205
+  },
+  "edition": "早报",
+  "why": "共和党控制的国会以压倒性票数推翻总统否决，十分罕见；行政部门再起诉国会，可能演变为三权冲突。",
+  "verify": "对照美联社帖与 WSJ、Forbes 报道，否决被推翻、法案生效属实；“司法部将起诉”目前来自 unusual_whales 和 Polymarket 转述，未找到司法部原始声明。"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "美光财报创纪录：季度营收 636 亿美元高于预期，同比增约 360%，EPS 39.9 美元；回购授权增加 360 亿美元，远超预期的 150 亿。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2133670095876714535",
+  "extra_urls": [
+   "https://x.com/KobeissiLetter/status/2133672094290571607",
+   "https://x.com/unusual_whales/status/2133670272095961294"
+  ],
+  "metrics": {
+   "likes": 932,
+   "reposts": 91,
+   "replies": 56,
+   "views": 60157,
+   "bookmarks": 40
+  },
+  "edition": "早报",
+  "why": "美光是 AI 存储景气的风向标，营收和回购双超预期，直接影响半导体板块和 SK 海力士等关联股。",
+  "verify": "对照美光官方新闻稿（Yahoo Finance 转载《Record Results for the First Quarter of Fiscal 2027》）和 StockTitan，营收大幅增长一致；EPS 和回购金额以官方公告为准，未逐项核对。"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "美股大反弹：标普 500 收涨 3.2%，市值单日增加超 2 万亿美元，是 11 月 23 日以来最大单日涨幅；英伟达大涨 11.9%。",
+  "author": "@KobeissiLetter",
+  "url": "https://x.com/KobeissiLetter/status/2133668712972763486",
+  "extra_urls": [
+   "https://x.com/spectatorindex/status/2133668992065880409"
+  ],
+  "metrics": {
+   "likes": 806,
+   "reposts": 72,
+   "replies": 34,
+   "views": 65677,
+   "bookmarks": 30
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "据 Punchbowl：众议院道德委员会以涉嫌虚构 32 万美元竞选贷款等刑事违规，把众议员 Andy Ogles 移交司法部。",
+  "author": "@unusual_whales",
+  "url": "https://x.com/unusual_whales/status/2133660944479989870",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 810,
+   "reposts": 88,
+   "replies": 28,
+   "views": 97399,
+   "bookmarks": 32
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "立场账号 Disclose.tv：特朗普称支持鲁比奥与万斯搭档竞选 2028 年总统，“两人一起跑会很棒”。",
+  "author": "@disclosetv",
+  "url": "https://x.com/disclosetv/status/2133656992124391630",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 478,
+   "reposts": 75,
+   "replies": 71,
+   "views": 80004,
+   "bookmarks": 52
+  },
+  "edition": "早报",
+  "tags": [
+   "立场账号"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "Polymarket：加州今年人口减少 128,853 人，是全美最多，移民流入转为净流出。",
+  "author": "@Polymarket",
+  "url": "https://x.com/Polymarket/status/2133653206072803817",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 1157,
+   "reposts": 109,
+   "replies": 92,
+   "views": 40194,
+   "bookmarks": 43
+  },
+  "edition": "早报"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "Cointelegraph：特朗普称到目前为止对美联储主席沃什的表现“感到失望”。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133656270766797204",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 120,
+   "reposts": 13,
+   "replies": 21,
+   "views": 22512,
+   "bookmarks": 6
+  },
+  "edition": "早报",
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "category": "国际形势",
+  "summary": "SpaceX 宣布股份锁定期豁免，允许马斯克向每个拥有“特朗普账户”的合格儿童赠送一股 A 类股。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133442150587117716",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 307,
+   "reposts": 25,
+   "replies": 19,
+   "views": 53386,
+   "bookmarks": 9
+  },
+  "edition": "早报",
+  "tags": [
+   "价值观察"
+  ]
+ }
+]
