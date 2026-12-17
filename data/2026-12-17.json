@@ -639,5 +639,226 @@
    "bookmarks": 12
   },
   "edition": "午报"
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "CoinDesk：以太坊基金会研究员 Justin Drake 称，EF 发现了一种尚未公开的椭圆曲线密码攻击，比已披露的“破坏性大得多”，敦促公钥已暴露的大机构尽快转移资金，同时称“没有理由恐慌，但必须极其认真对待”。此前 Cointelegraph 援引 FT 称，一名中国研究员说自己用 GPT-6.3 Astra 找到了针对比特币椭圆曲线加密的理论攻击；Adam Back 则回应，目前提出的量子 ECDL 算法在现有密钥长度下并不比 Pollard rho 更强。Vitalik 同时发帖称以太坊抗量子、抗 AI 的迁移（PQAI）正由多方推进，他“极有信心”很快完成。",
+  "author": "@CoinDesk",
+  "url": "https://x.com/CoinDesk/status/2133508801290506701",
+  "extra_urls": [
+   "https://x.com/Cointelegraph/status/2133419496656277636",
+   "https://x.com/Cointelegraph/status/2133487566024286277",
+   "https://x.com/VitalikButerin/status/2133499513226539240"
+  ],
+  "metrics": {
+   "likes": 42,
+   "reposts": 9,
+   "replies": 28,
+   "views": 15541,
+   "bookmarks": 9
+  },
+  "why": "16:15 巡查已报 Drake 呼吁 Tornado Cash 用户撤资；这次升级为 EF 称有更严重的未公开攻击、并点名大机构转移资金，比特币一侧也出现 AI 找到理论攻击的说法，椭圆曲线安全正从以太坊局部问题扩散为全行业风险。",
+  "verify": "四条都是原帖文字：CoinDesk 转述 Drake、Cointelegraph 转述 FT、Cointelegraph 转述 Adam Back、Vitalik 本人帖。攻击细节未公开，FT 原文和 Drake 原话出处没有打开核对；“理论攻击”不等于已有资金被盗。",
+  "tags": [
+   "值得收藏",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "【待核实】MaxForAI 称 Nature 今天一次发表三篇高温超导论文（吉林大学两个团队、中科院物理所与德国马普所合作团队），在镧钪氢材料中观测到接近 0℃ 的超导转变，吉大刘广韬团队称升温到 14℃ 仍零电阻；材料结构由吉大马琰铭团队 2024 年用 AI 算法预测、今年用机器学习解析。前提是约 200 万个大气压。",
+  "author": "@MaxForAI",
+  "url": "https://x.com/MaxForAI/status/2133466049005981837",
+  "extra_urls": [
+   "https://x.com/i/status/2133265655545688217"
+  ],
+  "metrics": {
+   "likes": 709,
+   "reposts": 99,
+   "replies": 53,
+   "views": 104211,
+   "bookmarks": 229
+  },
+  "why": "三个独立团队在同一材料体系看到相近转变温度，比 LK-99 那类单一来源可信得多；同时是 AI 参与材料发现的具体案例。但需要超高压，离常温常压应用还很远。",
+  "verify": "该帖引用的 Nature 论文帖标题为“Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H”，与“接近 0℃”一致；三篇论文、14℃ 零电阻和 AI 预测的说法来自博主转述，没有打开 Nature 原文核对。",
+  "tags": [
+   "值得收藏",
+   "待核实"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "AI",
+  "summary": "路透社：中国企业在与美国的“猫鼠游戏”中千方百计获取 AI 芯片。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2133462209900523819",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 54,
+   "reposts": 13,
+   "replies": 9,
+   "views": 37270,
+   "bookmarks": 9
+  },
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "Cointelegraph 援引 Forbes Ukraine：币安计划在乌克兰推出本地交易所，并在该国加密法 2027 年 7 月生效后申请牌照。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133432480451453125",
+  "extra_urls": [
+   "https://x.com/WuBlockchain/status/2133426000541434227"
+  ],
+  "metrics": {
+   "likes": 246,
+   "reposts": 41,
+   "replies": 30,
+   "views": 39828,
+   "bookmarks": 8
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "Crypto",
+  "summary": "吴说：以太坊二层网络 Scroll 发布修订版治理提案，拟从公共网络转型为面向 AI 的私有许可网络，并结束对 DeFi 应用的支持。",
+  "author": "@WuBlockchain",
+  "url": "https://x.com/WuBlockchain/status/2133491787243430019",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 33,
+   "reposts": 2,
+   "replies": 26,
+   "views": 12120,
+   "bookmarks": 2
+  },
+  "tags": [
+   "价值观察"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国内形势",
+  "summary": "_FORAB：网易丁磊转发一封员工深夜写给他的邮件，称用 GPT-6.3 Astra 圈定网易现有音效素材库后就能自动产出高质量游戏音效；邮件把 GPT 写成了 GTP，截图在网上流传。",
+  "author": "@_FORAB",
+  "url": "https://x.com/_FORAB/status/2133504644018258380",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 151,
+   "reposts": 0,
+   "replies": 32,
+   "views": 73927,
+   "bookmarks": 36
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "路透社：北欧国家正在组建一支事实上的区域空军，约 250 架先进战机，是为可能与俄罗斯冲突做准备的最明显信号之一。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2133469019340497119",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 235,
+   "reposts": 72,
+   "replies": 7,
+   "views": 37297,
+   "bookmarks": 23
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "路透社：欧盟领导人同意乌克兰入盟进程再往前推进一步。",
+  "author": "@Reuters",
+  "url": "https://x.com/Reuters/status/2133464732686315848",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 82,
+   "reposts": 20,
+   "replies": 26,
+   "views": 30071,
+   "bookmarks": 4
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "Cointelegraph：北京方面称，中美正推动再次延长贸易休战，以维持稳定的营商环境。",
+  "author": "@Cointelegraph",
+  "url": "https://x.com/Cointelegraph/status/2133506761969529060",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 78,
+   "reposts": 17,
+   "replies": 24,
+   "views": 24215,
+   "bookmarks": 4
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "BBC：TikTok 被罚 19 亿欧元，并被要求停止“成瘾性功能”。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2133519203504165304",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 20,
+   "reposts": 10,
+   "replies": 10,
+   "views": 29221,
+   "bookmarks": 5
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "BBC：莎拉·杜特尔特被罢免菲律宾副总统职务，并被禁止从政。",
+  "author": "@BBCWorld",
+  "url": "https://x.com/BBCWorld/status/2133523192509612244",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 39,
+   "reposts": 11,
+   "replies": 2,
+   "views": 19272,
+   "bookmarks": 2
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "edition": "晚报",
+  "category": "国际形势",
+  "summary": "立场账号 Visegrad 24：瑞典新组建的中右翼政府（首相克里斯特松）计划剥夺犯有严重罪行或骗取入籍的双重国籍者的瑞典国籍，并扩大吊销犯罪外国人居留许可的权力；帖称瑞典年度庇护申请从 2015 年约 16.3 万降到 2026 年约 4,200。",
+  "author": "@visegrad24",
+  "url": "https://x.com/visegrad24/status/2133469243580805140",
+  "extra_urls": [],
+  "metrics": {
+   "likes": 814,
+   "reposts": 153,
+   "replies": 22,
+   "views": 24182,
+   "bookmarks": 23
+  },
+  "tags": [
+   "立场账号"
+  ]
  }
 ]
