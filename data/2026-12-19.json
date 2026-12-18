@@ -1,0 +1,452 @@
+[
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "Anthropic 更新可验证推理原型 FlashProve：效率最高提升 30 倍，可向外部证明服务商确实运行了所宣称的模型并启用了安全护栏，同时对模型架构保密。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2584,
+      "reposts": 179,
+      "replies": 244,
+      "views": 202565,
+      "bookmarks": 778
+    },
+    "why": "为 AI 推理“防降配/防偷工减料”和合规审计提供了更低成本的密码学验证方案，直击企业与监管对云端模型信任的核心痛点。",
+    "verify": "对照 Anthropic 官方账号 @AnthropicAI 一手公告，确认 FlashProve 更新方向与主要特性；30 倍效率提升的测试环境与第三方独立复现结果尚待验证。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "OpenAI 分享内部 AI 辅助研究的人类监督早期发现：即便在 OpenAI 内部，研究人员也不总是容易看清 Codex 做出了哪些选择，团队正衡量人类对 Codex 会话的理解度及 Agent 对科研设计决策的影响。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2134016302587035725",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1143,
+      "reposts": 90,
+      "replies": 179,
+      "views": 132048,
+      "bookmarks": 333
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "Anthropic CEO Dario Amodei 表示，如果将旗下 Mythos 模型商业化，公司本可以“疯狂印钞”并击溃竞争对手，但出于网络安全顾虑选择继续暂缓商业发布。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134027329487949945",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 295,
+      "reposts": 34,
+      "replies": 56,
+      "views": 78873,
+      "bookmarks": 36
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "Google 发布 Gemini Helium 接替发布仅一个多月的 Gemini 4 Hydrogen：定位高速高性价比轻量主力模型，API 价格不变、跑分更高、Token 更省且 Gemini App 免费用户可用；沃顿教授 Ethan Mollick 实测称其仅凭一段旧视频便一次性生成可玩的 3D 城市建造游戏。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2133973655617150994",
+    "extra_urls": [
+      "https://x.com/dotey/status/2133971856021434780"
+    ],
+    "metrics": {
+      "likes": 273,
+      "reposts": 17,
+      "replies": 74,
+      "views": 16983,
+      "bookmarks": 43
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "中文 AI 博主转述《金融时报》长文：称 Google 创始人 Sergey Brin 曾召集周六算力分配电话会，Gemini 三位技术负责人 Jeff Dean、Noam Shazeer 与 Oriol Vinyals 均未参会，核心项目算力被抽走成为 Noam Shazeer 辞职转投 OpenAI 的最后一根稻草。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2133867511653552148",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 179,
+      "reposts": 22,
+      "replies": 18,
+      "views": 31011,
+      "bookmarks": 89
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "AI 博主推荐聚合 AI 生成网页游戏的 Web 游戏平台，认为目前散落各处的优质 AI 网页游戏急需统一分发入口与素材复用机制，并表示将提交自己制作的游戏体验。",
+    "author": "@op7418",
+    "url": "https://x.com/op7418/status/2133915728751583584",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 111,
+      "reposts": 14,
+      "replies": 30,
+      "views": 20274,
+      "bookmarks": 119
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "开发者 Tom Turney 借助 Claude 辅助，仅用 7 天将 Google 未开源代码的 KV 缓存压缩论文复现并移植到 llama.cpp 及 Metal GPU 内核，自测推理速度从 739 tok/s 提至 2,747 tok/s（提速 3.7 倍），并加入长上下文跳过 90% value 解压等改进。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2133924806970290354",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 71,
+      "reposts": 8,
+      "replies": 11,
+      "views": 5841,
+      "bookmarks": 78
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "慢雾创始人余弦转发并肯定腾讯科技与 MiniMax 安全负责人关于“AI 对比特币威胁”的问答，认为该段技术讨论颇具水平。",
+    "author": "@evilcos",
+    "url": "https://x.com/evilcos/status/2133875056656933062",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 199,
+      "reposts": 16,
+      "replies": 25,
+      "views": 50748,
+      "bookmarks": 80
+    },
+    "why": "在大模型与量子计算进展加速的当下，一线安全团队对 AI 威胁比特币安全边界的拆解，有助于市场区分真实攻防风险与情绪化恐慌。",
+    "verify": "来源于慢雾创始人 @evilcos 一手评述；原访谈完整内容及具体技术假设需结合其附带链接查看，尚未对照其他加密安全机构报告。"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "美国国税局（IRS）与财政部发布临时税务宽免措施，允许外国投资者在免缴 30% 美国预扣税的情况下获取符合条件的加密货币质押奖励。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134012462634836466",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 45,
+      "reposts": 11,
+      "replies": 11,
+      "views": 23479,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "DFINITY 表示互联网计算机（ICP）已有两个子网运行抗量子加密方案，并预计全网升级后还将提升网络速度。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134016143199211641",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 201,
+      "reposts": 37,
+      "replies": 22,
+      "views": 23784,
+      "bookmarks": 8
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "链上监测显示 USDC Treasury 新铸造 2.5 亿枚 USDC（约 2.5005 亿美元），大额稳定币增发引发市场流动性关注。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2134008765351330283",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 90,
+      "reposts": 6,
+      "replies": 5,
+      "views": 35833,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "加密宏观博主梳理本周纽约联储主席威廉姆斯（偏鹰）与美联储监管副主席鲍曼（偏鸽）的讲话分歧，分析两人对 2027 年美国通胀走势的不同判断及对风险资产的潜在影响。",
+    "author": "@qinbafrank",
+    "url": "https://x.com/qinbafrank/status/2133900250716987601",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 70,
+      "reposts": 8,
+      "replies": 15,
+      "views": 22338,
+      "bookmarks": 64
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "链上分析博主对比 BTC 突破 45,000 美元前后 Binance 与 Coinbase 的现货订单簿与成交数据，指出突破前 44,500–45,000 美元区间挂有 3,037 万美元卖单，其中仅 Binance 就占 2,156 万美元。",
+    "author": "@PhyrexNi",
+    "url": "https://x.com/PhyrexNi/status/2133940286237872415",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 38,
+      "reposts": 0,
+      "replies": 16,
+      "views": 25991,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "12 月 18 日《沙丘 3》中国内地多地高价点映取消，网友晒出票价 150–200 元却几近满座的截图并吐槽“影视寒冬下因噎废食”；台媒中央社报道称取消或与片中服装灵感涉达赖喇嘛有关。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2133940371390423446",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 724,
+      "reposts": 45,
+      "replies": 77,
+      "views": 231587,
+      "bookmarks": 120
+    },
+    "why": "既反映出内地观众在影视寒冬期对优质进口大片的强劲消费意愿，也凸显审查红线对商业排片与院线票房预期的突发冲击。",
+    "verify": "已对照中央社（CNA）12 月 18 日报道，确认《沙丘 3》中国试映/点映取消及服装灵感争议传闻；但中国官方及片方未发布正式说明，具体取消原因尚未核实。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "网友依据上海地铁官方微博数据统计，12 月 1 日涨价后上海地铁周客流量连续两周下降，从涨价前一周的 7,514 万人次降至第一周 7,254 万、第二周 6,831 万人次，减少 683 万人次（降幅 9.09%）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2133959222102802815",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 273,
+      "reposts": 18,
+      "replies": 32,
+      "views": 68011,
+      "bookmarks": 49
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "做空机构 Culper Research 再发针对英伟达的新指控，称英伟达正自掏腰包向客户放贷以购买自家 GPU（涉及向亚马逊提供最高 800 亿美元融资便利）来支撑营收。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2133938114938773981",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 139,
+      "reposts": 11,
+      "replies": 23,
+      "views": 34657,
+      "bookmarks": 72
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "纽约地铁遇害 42 岁华裔移民厨师梁杰财葬礼周五在布鲁克林举行，特朗普批准其亲属签证后 11 岁儿子及家人从中国等地赶赴美国，纽约市长马姆达尼与州长霍楚尔亲临吊唁并承诺照顾其家人。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2134007871994319201",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2133957059280605269",
+      "https://x.com/bbcchinese/status/2133983024488550870"
+    ],
+    "metrics": {
+      "likes": 102,
+      "reposts": 20,
+      "replies": 9,
+      "views": 15282,
+      "bookmarks": 9
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "德国之声报道称，在美国监管趋严及黄仁勋争议后，英伟达现已暂停向中国供应多款符合出口管制要求的 AI 芯片，打乱多家中国领先开发商发布新模型的计划，同时也为华为提供了替代机遇。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2133938334494044345",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 17,
+      "reposts": 3,
+      "replies": 2,
+      "views": 8980,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "3 架美制最新型 F-16V（Block 70）战机 12 月 18 日飞抵台湾台东志航基地，系台湾今年接收的第三批该型战机，目前台湾已累计拥有 8 架。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2133951557117018210",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 33,
+      "reposts": 1,
+      "replies": 3,
+      "views": 6424,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "Anthropic（股票代码 $ANT）市值正式突破 2 万亿美元，较 11 月 25 日低点暴涨 112%，距离超越 SpaceX 成为全球第六大上市公司仅差 200 亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2134034045109784760",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2134036407983452250"
+    ],
+    "metrics": {
+      "likes": 551,
+      "reposts": 50,
+      "replies": 55,
+      "views": 67634,
+      "bookmarks": 33
+    },
+    "why": "纯大模型公司在二级市场跨入 2 万亿美元阵营，意味着华尔街对头部 AI 模型厂商商业化壁垒与估值锚的定价进入新阶段。",
+    "verify": "已对照 StockAnalysis 与《经济时报》（The Economic Times）确认 $ANT 上市后强劲上涨并冲击 2 万亿美元市值；实时精确收盘市值及与 SpaceX 的差额以交易所最终收盘数据为准。"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "美股强劲收涨，标普 500 指数单日收涨 1.5%，单日市值增加约 1 万亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2134031414014136726",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 711,
+      "reposts": 52,
+      "replies": 42,
+      "views": 59038,
+      "bookmarks": 17
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "美国国会参众两院罕见投票推翻特朗普对爱泼斯坦档案法案的否决；据路透社报道，特朗普随后回应称自己“没什么可隐瞒的”。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2134023646637175190",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 396,
+      "reposts": 15,
+      "replies": 57,
+      "views": 90196,
+      "bookmarks": 11
+    },
+    "why": "共和党掌控的国会罕见跨党派推翻本党总统的否决权，不仅将推动爱泼斯坦相关档案进一步公开，也折射特朗普与国会在敏感议题上的裂痕。",
+    "verify": "已对照路透社（Reuters）、BBC 与 CNN 报道，确认美国参众两院已推翻特朗普对爱泼斯坦法案的否决；后续司法部档案披露具体时间表与范围仍待观察。"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "刺杀联合健康（UnitedHealthcare）CEO Brian Thompson 的被告 Luigi Mangione 被美国联邦法院判处 35 年以上监禁（检方此前寻求无期徒刑，辩方请求 25 年）。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2134037578743459881",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2134037930671038643"
+    ],
+    "metrics": {
+      "likes": 209,
+      "reposts": 36,
+      "replies": 21,
+      "views": 37163,
+      "bookmarks": 13
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "《纽约时报》调查报道指出，估值 100 亿美元的基因工程公司 Colossal Biosciences 宣称“复活灭绝恐狼（dire wolf）”，但在其培育的动物属性问题上误导了公众。",
+    "author": "@nytimes",
+    "url": "https://x.com/nytimes/status/2134028077026144534",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 191,
+      "reposts": 68,
+      "replies": 15,
+      "views": 71511,
+      "bookmarks": 24
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "耐克（Nike, NKE）股价跌至 2013 年以来最低水平，在业绩不及预期后正迈向自 1984 年以来最差年度表现之一。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134032124353323462",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 334,
+      "reposts": 38,
+      "replies": 18,
+      "views": 56573,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "据以色列媒体报道，以色列总理加迪·艾森科特（Gadi Eisenkot）下周二在佛罗里达会晤特朗普时，将寻求美国再提供十年期军事援助。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2134022837786595744",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 140,
+      "reposts": 44,
+      "replies": 46,
+      "views": 31443,
+      "bookmarks": 11
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  }
+]
