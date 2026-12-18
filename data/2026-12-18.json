@@ -740,5 +740,214 @@
     },
     "extra_urls": [],
     "edition": "午报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "国际形势",
+    "summary": "日本央行将政策利率上调至 1.50%，创 31 年新高，并释放后续仍有加息空间的信号。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2133828862966485300",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2133832159462928878"
+    ],
+    "metrics": {
+      "likes": 407,
+      "reposts": 52,
+      "replies": 25,
+      "views": 27634,
+      "bookmarks": 10
+    },
+    "edition": "晚报",
+    "why": "日本通胀升至 2.5% 后央行正式加息至 1.50%，将直接抬升日元套息交易（carry trade）融资成本，牵动年末低流动性窗口下美股、日股与加密资产走势。",
+    "verify": "已通过路透社（Reuters）与《华尔街日报》（WSJ）12 月 18 日报道交叉核验，确认加息至 1.50%（31 年高位）并暗示可能继续加息。"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "AI",
+    "summary": "路透独家：华为计划 2027 年将 AI 芯片出货量翻倍至 200 万颗以上，以在中国市场抢占英伟达份额，但存储芯片短缺可能威胁该目标。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2133828381460377630",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 81,
+      "reposts": 28,
+      "replies": 15,
+      "views": 154943,
+      "bookmarks": 21
+    },
+    "edition": "晚报",
+    "why": "若华为 2027 年出货量迈过 200 万颗门槛，国产 AI 算力供给将显著放量，直接影响英伟达在华份额以及 HBM/存储芯片供应链格局。",
+    "verify": "已核验路透社 12 月 18 日独家报道原文，消息源自知情人士，华为未公开确认，实际产能仍受存储芯片供应制约。"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "AI",
+    "summary": "宝玉整理：斯坦福 20 岁学生 Thijs Simonian 用 GPT-6.3 Astra 搭配多 Agent 拼接爱泼斯坦案公开碎纸扫描图，称约 9,772 块碎片中放回 8,768 块（近九成），远超 FBI 2021 年约 22% 的还原度。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2133785388678336711",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 49,
+      "reposts": 5,
+      "replies": 22,
+      "views": 39976,
+      "bookmarks": 33
+    },
+    "edition": "晚报",
+    "tags": [
+      "值得收藏",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "AI",
+    "summary": "《金融时报》：在 AI 驱动的网络攻击激增背景下，美国网络保险索赔额创下历史新高。",
+    "author": "@FT",
+    "url": "https://x.com/FT/status/2133829374562517253",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 33,
+      "reposts": 12,
+      "replies": 9,
+      "views": 18130,
+      "bookmarks": 10
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Crypto",
+    "summary": "韩国法院维持对加密网红“EtherFather”的四年监禁判决，其因在 Pumpfun 上操纵 CATFI 迷因币 Rug Pull，导致约 200 名投资者损失 67.3 万美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2133850031178293328",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1108,
+      "reposts": 86,
+      "replies": 80,
+      "views": 217233,
+      "bookmarks": 122
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Crypto",
+    "summary": "Chainalysis 报告显示，2026 年加密货币被盗总额突破 100 亿美元创纪录，超 2025 年（43.4 亿美元）两倍，其中币安被盗案单起占比达 65%。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2133796982510563504",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 81,
+      "reposts": 13,
+      "replies": 40,
+      "views": 31985,
+      "bookmarks": 4
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Crypto",
+    "summary": "法国零售巨头家乐福（Carrefour）完成首次 USDC 跨境转账，从法国总部向亚洲子公司汇款。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2133804559491322365",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 151,
+      "reposts": 16,
+      "replies": 49,
+      "views": 33296,
+      "bookmarks": 9
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Crypto",
+    "summary": "Bitget 获迪拜虚拟资产监管局（VARA）颁发的完整 VASP 牌照，计划向合规阿联酋用户提供现货及最高 5 倍杠杆交易，并扩充迪拜本地合规与高管团队。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2133846735424286875",
+    "extra_urls": [
+      "https://x.com/_FORAB/status/2133856827628798453"
+    ],
+    "metrics": {
+      "likes": 144,
+      "reposts": 17,
+      "replies": 35,
+      "views": 30487,
+      "bookmarks": 11
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "国内形势",
+    "summary": "美国国会通过法案，禁止中国汽车在美进口与销售至 2042 年以保护本土车厂，法案已送交特朗普决定是否签署生效。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2133850025323086045",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 34,
+      "reposts": 4,
+      "replies": 6,
+      "views": 13181,
+      "bookmarks": 3
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "国内形势",
+    "summary": "台媒 TVBS 与路透社报道称，鸿海（富士康）台湾服务器工厂近百颗英伟达 AI 芯片疑遭内部人员盗窃并转售香港及中国大陆，至少 10 名主管及员工涉案，富士康已开除涉事人员并配合警方调查。",
+    "author": "@IntCyberDigest",
+    "url": "https://x.com/IntCyberDigest/status/2133830121349853322",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 121,
+      "reposts": 25,
+      "replies": 4,
+      "views": 8352,
+      "bookmarks": 7
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "国内形势",
+    "summary": "立场账号（BBC 中文印证）：华裔厨师梁杰财纽约地铁遇害案中，布鲁克林家事法庭批准 15 岁涉案少女有条件获释回家候审（涉较轻罪名），另两名男性青少年仍被还押并面临谋杀罪指控。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2133849776785400009",
+    "extra_urls": [
+      "https://x.com/bbcchinese/status/2133875938911723578"
+    ],
+    "metrics": {
+      "likes": 151,
+      "reposts": 11,
+      "replies": 27,
+      "views": 33965,
+      "bookmarks": 15
+    },
+    "edition": "晚报",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "国际形势",
+    "summary": "路透独家：美国司法部曾寻求讯问商务部高官 Jeffrey Kessler（商务部长卢特尼克助手），因其曾要求获取一起英伟达芯片走私调查的相关信息。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2133884607779016936",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 52,
+      "reposts": 6,
+      "replies": 9,
+      "views": 38833,
+      "bookmarks": 4
+    },
+    "edition": "晚报"
   }
 ]
