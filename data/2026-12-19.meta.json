@@ -3,5 +3,14 @@
   "queries": 18,
   "ok": 18,
   "failed": [],
-  "note": "18 次 search_posts_all（大号组合 8、关键词 8、机动 2：Crypto 英文与国内形势非立场大号补搜），全部一次成功，无限流；采用 relevancy 排序。另用网页搜索核验 Anthropic 市值与 Mythos、Gemini Helium、国会推翻特朗普否决、Luigi Mangione 判刑、Culper 做空英伟达、IRS 质押税宽免、沙丘 3 点映取消、耐克股价等重点事件，不占 X 额度。已与 12-18 早午晚报去重。"
+  "note": "18 次 search_posts_all（大号组合 8、关键词 8、机动 2：Crypto 英文与国内形势非立场大号补搜），全部一次成功，无限流；采用 relevancy 排序。另用网页搜索核验 Anthropic 市值与 Mythos、Gemini Helium、国会推翻特朗普否决、Luigi Mangione 判刑、Culper 做空英伟达、IRS 质押税宽免、沙丘 3 点映取消、耐克股价等重点事件，不占 X 额度。已与 12-18 早午晚报去重。",
+  "editions": {
+    "午报": {
+      "window": "北京时间 2026-12-19 05:30 — 12:35（UTC 2026-12-18T21:30Z — 2026-12-19T04:35Z）",
+      "queries": 12,
+      "ok": 12,
+      "failed": [],
+      "note": "轻量午报；search_posts_all×12（AI英文/中文大号各1、Crypto英文/中文大号各1、国内媒体/观察立场组各1、国际媒体组与市场观察组各分前后两段共4、中英文关键词热搜2；relevancy 排序，max_results=25，排除转发与回复），12 次全部一次成功，无重试、无限流。另用网页搜索核验 8 项重点事件（SEC 官网 Reg NMS 声明、OpenAI+Etched、Anthropic LLM 预训练限制、Binance/KuCoin 欧盟制裁、Gala Games 桥攻击、市场监管总局江淮尊界召回、THR《沙丘3》报道、路透社特朗普驻韩美军表态），不占 X 额度。已与今日早报（26 条）去重：FlashProve、Codex 人类监督、Mythos、Gemini Helium 发布本身、梁杰财葬礼、爱泼斯坦法案推翻否决等均不再重复收入（BTC 突破 4.7 万美元、《沙丘 3》国家电影局直接叫停为实质新进展）。共追加 12 条。"
+    }
+  }
 }

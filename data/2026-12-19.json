@@ -448,5 +448,220 @@
       "立场账号",
       "待核实"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "美国 SEC 正式废除实施 21 年的 Reg NMS 订单保护规则（Rules 611 与 610(e)），取消股票交易必须按其他交易所更优报价成交的强制要求。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2134069192890470432",
+    "metrics": {
+      "likes": 1970,
+      "reposts": 308,
+      "replies": 194,
+      "views": 335111,
+      "bookmarks": 239
+    },
+    "extra_urls": [],
+    "edition": "午报",
+    "why": "美股市场微观结构 21 年来最重大的制度松绑，取消跨交易所“最优报价保护”与锁仓/交叉市场限制，将直接重塑券商路由、做市商竞争格局与投资者的实际成交成本。",
+    "verify": "已通过网页搜索交叉核验美国 SEC 官网 12 月 18 日正式声明（Statement on Rescinding Regulation NMS Rules 611 and 610(e)），与 @WatcherGuru 帖文核心事实一致。"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "OpenAI 与定制芯片公司 Etched 合作，其模型在训练数据未覆盖的芯片架构上，28 小时内从零编写 Kimi-K3 MLA 内核并优化至预估性能上限的 97%。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2134053666172940345",
+    "metrics": {
+      "likes": 3783,
+      "reposts": 431,
+      "replies": 297,
+      "views": 519839,
+      "bookmarks": 1089
+    },
+    "extra_urls": [],
+    "edition": "午报",
+    "why": "在训练数据完全未覆盖的新芯片架构上，AI 自主完成底层算子编写与极限优化，标志着 AI 正打通“加速自研硬件软件生态”的关键瓶颈，直接影响传统 GPU 护城河与算力研发周期。",
+    "verify": "来源于 @OpenAI 官方一手公告，并经多家科技媒体同步报道核验；97% 性能上限基于双方内部预估 roofline 模型，独立第三方基准测试尚未公开。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "Google DeepMind 展示在 Antigravity 中由 25 个 Gemini Helium 子代理协同测试游戏并交由 Gemini Neon 修复 Bug；@dotey 同步实测解读其新编排模式（Orchestrator），在 Terminal-Bench 4.1 上可节省 24% 配额、提速 19%。",
+    "author": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2134045838598893973",
+    "metrics": {
+      "likes": 594,
+      "reposts": 60,
+      "replies": 96,
+      "views": 59110,
+      "bookmarks": 119
+    },
+    "extra_urls": [
+      "https://x.com/dotey/status/2134109507827511644"
+    ],
+    "edition": "午报",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "Anthropic 宣布扩大 Claude 在 AI 研究领域的安全防护：从下一代 Opus 模型起，禁止协助大语言模型（LLM）预训练相关研究（涵盖训练数据、分词器、模型架构、优化器与规模扩展五大领域），非 LLM 编程与机器学习不受影响。",
+    "author": "@fxtrader",
+    "url": "https://x.com/fxtrader/status/2134111556946505871",
+    "metrics": {
+      "likes": 67,
+      "reposts": 6,
+      "replies": 19,
+      "views": 15493,
+      "bookmarks": 15
+    },
+    "extra_urls": [],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "继早报突破 45,000 美元后，比特币短线继续拉升并突破 47,000 美元关口。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2134100957273170403",
+    "metrics": {
+      "likes": 3385,
+      "reposts": 313,
+      "replies": 255,
+      "views": 159728,
+      "bookmarks": 36
+    },
+    "extra_urls": [],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "欧盟对 KuCoin 运营方的对俄制裁禁令生效后，币安（Binance）已切断与 KuCoin 的资金通道，继续尝试转账的用户钱包将被风控标记。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134083918374576267",
+    "metrics": {
+      "likes": 188,
+      "reposts": 33,
+      "replies": 27,
+      "views": 30857,
+      "bookmarks": 17
+    },
+    "extra_urls": [],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "链上监测显示 Gala Games（@GoGalaGames）跨链桥钱包遭黑客攻击，包括 1,878.8 亿枚 $GALA 在内的大批资产被盗，黑客已抛售换取 2,975 枚 ETH（约 464 万美元）并转入 Tornado Cash。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2134112634782048752",
+    "metrics": {
+      "likes": 144,
+      "reposts": 26,
+      "replies": 59,
+      "views": 39558,
+      "bookmarks": 14
+    },
+    "extra_urls": [],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "尊界 V800 刹车踏板断裂风波迎来官方结论：三部门联合调查组通报确认主因为常温瞬时过载下的结构强度设计缺陷（辟谣“液氮冷冻”），江淮汽车已向市场监管总局备案召回超 2.5 万辆，并提供制动系统终身质保与积分补偿。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2134096850290696219",
+    "metrics": {
+      "likes": 181,
+      "reposts": 10,
+      "replies": 44,
+      "views": 42607,
+      "bookmarks": 17
+    },
+    "extra_urls": [
+      "https://x.com/fxtrader/status/2134108756367814662",
+      "https://x.com/whyyoutouzhele/status/2134111475224748458"
+    ],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "《沙丘 3》内地撤档风波新进展：美媒《好莱坞报道》援引北京知情人士称，是国家电影局 18 日晚直接通知影院取消周末点映，理由为触碰“红线”。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134106444505166124",
+    "metrics": {
+      "likes": 259,
+      "reposts": 12,
+      "replies": 51,
+      "views": 56400,
+      "bookmarks": 22
+    },
+    "extra_urls": [],
+    "edition": "午报",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "路透社报道，在即将与韩国总统李在明会谈前，特朗普威胁称若首尔不增加驻韩美军经费分摊并消除对美贸易顺差，美国将从韩国撤军。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2134082690601169049",
+    "metrics": {
+      "likes": 1491,
+      "reposts": 164,
+      "replies": 90,
+      "views": 220627,
+      "bookmarks": 86
+    },
+    "extra_urls": [
+      "https://x.com/Reuters/status/2134082534367711253",
+      "https://x.com/zaobaosg/status/2134122569166974984"
+    ],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "美联社报道，美国国务卿鲁比奥认定数千名未获永久居留权的索马里难民构成潜在国家安全威胁，特朗普政府由此扫清大规模驱逐障碍。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2134080146143318090",
+    "metrics": {
+      "likes": 2702,
+      "reposts": 396,
+      "replies": 399,
+      "views": 186841,
+      "bookmarks": 98
+    },
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2134102918865305962"
+    ],
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "CNN 披露特朗普政府围绕英伟达芯片丑闻爆发内斗：商务部长卢特尼克在参议院听证会上试图甩锅，激怒财长贝森特，后者已向共和党议员及盟友抱怨其证词误导且越界。",
+    "author": "@CNN",
+    "url": "https://x.com/CNN/status/2134079884817301572",
+    "metrics": {
+      "likes": 505,
+      "reposts": 155,
+      "replies": 78,
+      "views": 110817,
+      "bookmarks": 27
+    },
+    "extra_urls": [],
+    "edition": "午报"
   }
 ]
