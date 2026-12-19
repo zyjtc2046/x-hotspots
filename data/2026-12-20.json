@@ -1,0 +1,376 @@
+[
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "Google DeepMind 机械可解释性团队负责人 Neel Nanda 宣布离职，称 AI 发展过快、安全研究跟不上，并转投非营利评估机构 METR；他表示自己不是因公司隐瞒重大问题而辞职的吹哨人。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2134212801107521836",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1577,
+      "reposts": 271,
+      "replies": 85,
+      "views": 146162,
+      "bookmarks": 772
+    },
+    "why": "一线可解释性研究负责人公开以“安全跟不上能力”为由离开头部实验室，是 AI 安全治理争论里少见的内部人士表态。",
+    "verify": "对照 AI Weekly 2026-12-19 报道，确认 Neel Nanda 辞去 DeepMind 可解释性团队负责人并加入 METR，主张协调放慢发展而非永久停止。未直接打开他本人的离职长帖和《卫报》评论文原文。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "Spectator Index 援引 OpenAI 说法：其产品每周用户超过 12 亿，覆盖 180 个国家和地区，其中超过 90% 为免费用户。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134360637996495177",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 608,
+      "reposts": 54,
+      "replies": 66,
+      "views": 94981,
+      "bookmarks": 38
+    },
+    "why": "周活规模和免费占比直接关系到 OpenAI 的商业化空间，也是外界评估其上市讨论的背景数据。",
+    "verify": "检索到第三方汇总页复述“12 亿周活、约 90% 免费”，与帖文一致；未找到 OpenAI 官方原始披露页面，统计口径（是否含 API 等）未核实。"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "中文 AI 博主称英伟达以 Apache 2.0 协议开源电脑操作底座 NOCA，不绑定自家模型，可供桌面 Agent 使用。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2134279452477546979",
+    "extra_urls": [
+      "https://github.com/NVIDIA/NOCA"
+    ],
+    "metrics": {
+      "likes": 114,
+      "reposts": 17,
+      "replies": 16,
+      "views": 9122,
+      "bookmarks": 145
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "中文 AI 博主介绍美国 AI 安全中心（CAIS）提出的“感知工程”（Sentience Engineering）研究方向，讨论若未来 AI 产生意识、能感受痛苦，是否应赋予其相应权利。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2134306585543577784",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 102,
+      "reposts": 10,
+      "replies": 18,
+      "views": 9787,
+      "bookmarks": 72
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "The Information 独家：OpenAI 高管讨论最早明年春天上市，背景是 Anthropic 股价较 IPO 价格高出 56%；若成行，这将是不到一年内第三宗万亿美元以上 IPO。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2134303242980901009",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 28,
+      "reposts": 4,
+      "replies": 2,
+      "views": 8577,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "The Information 独家：据内部备忘录，Meta 将从明年 1 月起给员工的 AI 使用设上限，此前推动全员用 AI 导致开支激增，甚至有员工在内部排行榜比拼谁烧掉的 token 最多。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2134287688500912199",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 15,
+      "reposts": 2,
+      "replies": 10,
+      "views": 6297,
+      "bookmarks": 5
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Crypto",
+    "summary": "Cointelegraph：以太坊核心开发者已将 EIP-7851 与 EIP-8151 排入 Hegotá 升级，允许账户永久停用旧的 ECDSA 密钥，让现有钱包在保留同一地址的情况下迁移离开易受量子攻击的密钥。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134235464924045498",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 537,
+      "reposts": 92,
+      "replies": 80,
+      "views": 54516,
+      "bookmarks": 25
+    },
+    "why": "这是以太坊为量子风险准备的账户迁移路径，影响钱包和合约如何处理旧签名，但目前只是排入升级，并非已经上线。",
+    "verify": "对照 BlockchainReporter 2026-12-19 报道：12 月 17 日 ACDE #251 将两项提案标为计划纳入 Hegotá；EIP-7851 可永久禁用账户 ECDSA 密钥，EIP-8151 阻止 ecRecover 继续认可已切换账户的签名。具体主网上线日期未定。"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Crypto",
+    "summary": "Cointelegraph：过去 24 小时空头爆仓超过 3.29 亿美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134318072597000688",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 337,
+      "reposts": 46,
+      "replies": 57,
+      "views": 37035,
+      "bookmarks": 7
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Crypto",
+    "summary": "链上分析博主 Phyrex 开放自己做的免费可视化站点，可看 Binance 与 Coinbase 的 BTC 现货挂单分布、买卖热力图、自选价格区间统计和 0–100 的买卖盘强弱指数。",
+    "author": "@PhyrexNi",
+    "url": "https://x.com/PhyrexNi/status/2134309047017054410",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 179,
+      "reposts": 35,
+      "replies": 29,
+      "views": 20441,
+      "bookmarks": 169
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Crypto",
+    "summary": "吴说区块链：美国东部时间 12 月 18 日，比特币现货 ETF 录得 1255 万美元净流入，结束连续六个交易日净流出。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2134182102098932195",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 64,
+      "reposts": 7,
+      "replies": 48,
+      "views": 17213,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "乌鲁木齐疾控 12 月 18 日通报：自 11 月 30 日起发现的 3 名不明原因肺炎患者，于 12 月 17 日确诊为中东呼吸综合征（MERS），其中一名 79 岁女性死亡。这是中国自 2015 年以来再次报告 MERS。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134230614589243392",
+    "extra_urls": [
+      "https://www.wlmq.gov.cn/wlmqs/c119054/202612/1f17bf8f205e42b7b5b2755fafce4a09.shtml"
+    ],
+    "metrics": {
+      "likes": 608,
+      "reposts": 54,
+      "replies": 44,
+      "views": 131959,
+      "bookmarks": 140
+    },
+    "why": "时隔约 11 年再次出现 MERS 病例并有死亡，涉及公共卫生透明度和输入性传染病风险。",
+    "verify": "对照乌鲁木齐市政府网站刊载的市疾控中心 12 月 18 日通报：3 例、12 月 17 日确诊、79 岁女性死亡、54 岁男性临床治愈、83 岁女性病情好转；通报称截至当时无新增病例，密切接触者监测无异常，未发现社区持续传播。感染来源通报未说明。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "中文博主称美国众议院通过“豪猪法案”，将台湾列为“北约+”伙伴。台北时报 12 月 17 日报道，众议院已以口头表决通过该法案并送交白宫；帖文所称军售审查由 30 天缩至 15 天、期限 7 年等细节未在该报道摘要中核对。",
+    "author": "@mingyueyekong",
+    "url": "https://x.com/mingyueyekong/status/2134161533697511821",
+    "extra_urls": [
+      "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869640"
+    ],
+    "metrics": {
+      "likes": 586,
+      "reposts": 70,
+      "replies": 87,
+      "views": 65324,
+      "bookmarks": 70
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "《沙丘 3》中国发行商传奇东方 12 月 19 日发声明道歉，称服装设计师关于男主角造型灵感源自达赖喇嘛的说法属于个人艺术诠释，不代表片方立场，并称影片本身不涉及现实政治议题。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134343000826536196",
+    "extra_urls": [
+      "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad"
+    ],
+    "metrics": {
+      "likes": 159,
+      "reposts": 2,
+      "replies": 32,
+      "views": 47387,
+      "bookmarks": 22
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "华尔街日报中文网本周热读：特朗普与习近平周二晚共进晚餐，为两人今年第四次会晤，2026 年两人相处时间超过历史上任何时期的中美领导人；文章同时认为岁末中美关系比年初更脆弱。",
+    "author": "@ChineseWSJ",
+    "url": "https://x.com/ChineseWSJ/status/2134273159381606627",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 24,
+      "reposts": 1,
+      "replies": 6,
+      "views": 30234,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "据《纽约时报》，美国情报机构评估认为俄罗斯间谍与塞尔维亚一家炸药厂的爆炸有关。帖文称爆炸造成 14 人死亡、逾 1700 人受伤；路透 12 月 18 日报道死亡人数已升至 16 人。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134355062340341960",
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2134363417167216819",
+      "https://x.com/Polymarket/status/2134357374962213283"
+    ],
+    "metrics": {
+      "likes": 3071,
+      "reposts": 390,
+      "replies": 285,
+      "views": 289552,
+      "bookmarks": 220
+    },
+    "why": "若美方评估属实，这是俄罗斯情报机构被指在欧洲实施致命破坏的重大指控，牵动塞尔维亚与俄欧关系。",
+    "verify": "路透标题确认：美国将俄罗斯格鲁乌（GRU）与塞尔维亚工厂爆炸联系起来，消息来源为《纽约时报》报道。帖文中的 14 人死亡与路透 12 月 18 日“死亡人数升至 16 人”不一致，伤亡数字以更新报道为准。未读到《纽约时报》原文，也未见俄罗斯方面回应。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "古巴国家主席迪亚斯-卡内尔表示，如果古巴遭到美国攻击，将把岛国变成“人间地狱”；他同时说古巴不寻求与美国开战，并愿意通过严肃对话解决分歧。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2134378254983111033",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1543,
+      "reposts": 191,
+      "replies": 298,
+      "views": 103512,
+      "bookmarks": 83
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "俄克拉何马州成为首个依据新的爱泼斯坦档案法起诉司法部的州。共和党籍州检察长 Gentner Drummond 要求公开被扣留的记录。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2134376713513521460",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1912,
+      "reposts": 184,
+      "replies": 40,
+      "views": 152620,
+      "bookmarks": 61
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "肯塔基州共和党众议员 Thomas Massie 在播客中猜测爱泼斯坦档案里有令梅拉尼娅难堪、特朗普不愿公开的内容；梅拉尼娅回应称 Massie 的指责和影射是谎言。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2134361344212443166",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1453,
+      "reposts": 80,
+      "replies": 90,
+      "views": 218859,
+      "bookmarks": 63
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "已卸任的内塔尼亚胡攻击以色列新政府，称将“在议会、街头、路口和广场”为身份和生存而战。CNN 报道，他下台约 10 天后，右翼支持者 12 月 19 日在特拉维夫集会反对艾森科特政府。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134380215342440601",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 605,
+      "reposts": 96,
+      "replies": 59,
+      "views": 103310,
+      "bookmarks": 40
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "《华尔街日报》：副总统 JD Vance 在一场大型保守派集会上多次被打断并遭到嘘声，显示共和党对未来路线存在深刻分歧。",
+    "author": "@WSJ",
+    "url": "https://x.com/WSJ/status/2134390435699114084",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 199,
+      "reposts": 50,
+      "replies": 44,
+      "views": 39901,
+      "bookmarks": 15
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "路透社：也门胡塞武装称袭击了沙特阿拉伯吉赞地区的发电站。这是胡塞方面的说法，袭击是否造成实际损毁尚未独立确认。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134387055861932036",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 51,
+      "reposts": 15,
+      "replies": 21,
+      "views": 65749,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察",
+      "待核实"
+    ]
+  }
+]
