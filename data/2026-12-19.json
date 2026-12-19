@@ -663,5 +663,216 @@
     },
     "extra_urls": [],
     "edition": "午报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "SEC 注册的代币化货币市场基金（Tokenized MMF）总规模首次突破 30 亿美元，单月暴涨 20.4%，贝莱德、摩根大通与富达均已深度布局。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134189607054917782",
+    "metrics": {
+      "likes": 261,
+      "reposts": 61,
+      "replies": 79,
+      "views": 37445,
+      "bookmarks": 18
+    },
+    "extra_urls": [],
+    "why": "RWA（现实世界资产上链）正从概念验证加速走向主流机构资金池，华尔街头部资管全线入场叠加单月超 20% 增速，标志着合规链上现金管理工具进入放量拐点。",
+    "verify": "已交叉核验 CryptoBriefing 等媒体援引的 SEC 追踪数据报道，突破 30 亿美元及主要机构参与情况属实。",
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "波兰上调全国网络警戒级别，此前一场大规模网络攻击导致跨三国加油站支付系统中断（波兰能源巨头 ORLEN 旗下站点受波及）。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2134209370200428925",
+    "metrics": {
+      "likes": 449,
+      "reposts": 102,
+      "replies": 21,
+      "views": 23230,
+      "bookmarks": 37
+    },
+    "extra_urls": [],
+    "why": "能源零售与支付基础设施遭遇跨境网络瘫痪，叠加今日德国同步批准大幅扩大情报机构权限以应对俄罗斯威胁，欧洲关键基础设施面临的安全风险正实质性升级。",
+    "verify": "已交叉核验 Ransomnews 等安全媒体关于波兰能源巨头 ORLEN 遭网络攻击致加油站支付中断的报道，事件属实（部分媒体目前核实波及两国站点，三国范围待进一步确认）。",
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "深度解读 Claude Devs 新文：随着模型更聪明、任务执行周期拉长，人机协作正从堆砌“必须/绝不”提示词与全程盯梢，转向搭建安全护栏与自动化验收体系。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2134211770386407852",
+    "metrics": {
+      "likes": 65,
+      "reposts": 9,
+      "replies": 44,
+      "views": 9737,
+      "bookmarks": 92
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "OpenAI 内部公开自研多人协作视频剪辑工具 Cutroom，主打多人协同与 Agent 接活改片（区别于单人对话出片）；作者用 GPT 6.3 Astra 复刻了可演示原型。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2134194673623224419",
+    "metrics": {
+      "likes": 54,
+      "reposts": 5,
+      "replies": 31,
+      "views": 8385,
+      "bookmarks": 52
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "AI",
+    "summary": "OpenAI 的 Skydive 正式上线 Windows，Plus 及 Business 基础版用户每周可免费体验 1 小时，活动持续至 2027 年 1 月 2 日。",
+    "author": "@op7418",
+    "url": "https://x.com/op7418/status/2134150614682923480",
+    "metrics": {
+      "likes": 37,
+      "reposts": 5,
+      "replies": 41,
+      "views": 12571,
+      "bookmarks": 21
+    },
+    "extra_urls": [],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "赵长鹏（CZ）发出行业安全警示：黑客正在全渠道雇佣多家真实猎头公司，借正常招聘流程渗透加密企业。",
+    "author": "@cz_binance",
+    "url": "https://x.com/cz_binance/status/2134149324074520784",
+    "metrics": {
+      "likes": 1092,
+      "reposts": 124,
+      "replies": 125,
+      "views": 334361,
+      "bookmarks": 129
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Crypto",
+    "summary": "链上数据对比 Circle（$CRCL）自研公链 Arc 与以太坊、波场近 30 天表现：Arc 均笔手续费仅 $0.0087（30 天约 9.3 万美元），短期难靠 Gas 费贡献利润，但 Circle 通过预售 ARC 已创收 2.42 亿美元并自留 25% 份额，2027 年转 PoS 后的质押收益成估值关键变量。",
+    "author": "@PhyrexNi",
+    "url": "https://x.com/PhyrexNi/status/2134232779269242914",
+    "metrics": {
+      "likes": 17,
+      "reposts": 1,
+      "replies": 15,
+      "views": 4543,
+      "bookmarks": 2
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "哈尔滨濒死病猪事件迎来四部门联合追责：国务院食安办、市场监管总局、公安部、农业农村部 12 月 19 日约谈哈尔滨市政府主要负责人，要求深挖彻查、严惩重处（此前媒体披露仅涉事企业发往山东的猪胴体就达 917.4 吨）。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2134235344635617664",
+    "metrics": {
+      "likes": 20,
+      "reposts": 6,
+      "replies": 4,
+      "views": 3001,
+      "bookmarks": 4
+    },
+    "extra_urls": [],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国内形势",
+    "summary": "郑州市民朱双喜拆迁案改判无罪 1,227 天后，曾两次判其有罪的郑州市金水区法院于 12 月 17 日在《河南法治报》刊登公开赔礼道歉声明（当事人曾被羁押 541 天，获国家赔偿约 38 万元）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134186972780659168",
+    "metrics": {
+      "likes": 408,
+      "reposts": 32,
+      "replies": 32,
+      "views": 65376,
+      "bookmarks": 57
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "德国批准赋予情报机构大幅扩张的新权限，以应对与俄罗斯持续升级的紧张局势及极端主义威胁。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2134237807640006732",
+    "metrics": {
+      "likes": 195,
+      "reposts": 31,
+      "replies": 14,
+      "views": 14783,
+      "bookmarks": 7
+    },
+    "extra_urls": [],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "继午报披露特朗普政府围绕英伟达芯片丑闻爆发内斗后，特朗普最新表态称财长贝森特与商务部长卢特尼克已“理顺/解决”双方在对华芯片出口上的分歧。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134236061026959579",
+    "metrics": {
+      "likes": 19,
+      "reposts": 9,
+      "replies": 5,
+      "views": 27012,
+      "bookmarks": 2
+    },
+    "extra_urls": [],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "国际形势",
+    "summary": "美国财政部宣布解除对 6 家公司及 9 艘油轮的制裁。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134217198839238784",
+    "metrics": {
+      "likes": 29,
+      "reposts": 7,
+      "replies": 6,
+      "views": 33182,
+      "bookmarks": 1
+    },
+    "extra_urls": [],
+    "edition": "晚报"
   }
 ]
