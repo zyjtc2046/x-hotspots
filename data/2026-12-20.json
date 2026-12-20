@@ -574,5 +574,202 @@
     "tags": [
       "价值观察"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "路透社：中国海关数据显示，11 月中国向美国出口未锻轧及锻轧镓共 505 公斤，是 2023 年 6 月以来首次对美出口镓。路透 12 月初曾率先报道中方批准了这批对美镓出口。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134583353764393157",
+    "extra_urls": [
+      "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023"
+    ],
+    "metrics": {
+      "likes": 78,
+      "reposts": 16,
+      "replies": 11,
+      "views": 39935,
+      "bookmarks": 8
+    },
+    "why": "镓用于半导体、通信和国防，中国是主要供应国。海关数据确认对美出口实际发生，是中美关键矿产管制松动的一个具体信号，但出口许可仍逐案审批，不等于禁令取消。",
+    "verify": "对照《海峡时报》转载的路透 12 月 20 日报道：11 月对美出口 505 公斤，为 2023 年 6 月以来首次；路透 12 月初已报道中方批准首批对美镓出口。CASRAI 12 月 8 日报道也称当时批准的货物不到 1 吨，与 505 公斤相符。",
+    "tags": [
+      "价值观察"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "Polymarket 称，日本将向乌克兰追加 35 亿美元财政援助。泽连斯基周六在 Telegram 表示，这笔钱将通过世界银行机制用于乌克兰国家预算项目，且是在日本近期冬季能源援助之外的追加。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2134595162307547501",
+    "extra_urls": [
+      "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/"
+    ],
+    "metrics": {
+      "likes": 344,
+      "reposts": 53,
+      "replies": 29,
+      "views": 21190,
+      "bookmarks": 19
+    },
+    "why": "乌克兰 2027 年资金缺口此前被其总理估计约 170 亿欧元，日本这笔预算援助直接关系到乌方财政支撑。这是新闻转述，不是赔率。",
+    "verify": "对照《日本时报》12 月 20 日转载的彭博报道：泽连斯基称日本将通过世界银行机制向乌克兰国家预算项目追加 35 亿美元，并感谢高市早苗。金额与帖文一致。援助宣布不等于资金已经拨付。",
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "联合早报：多份情报显示，伊朗可能筹划以化学武器、生物武器甚至“脏弹”袭击华盛顿特区高级官员，促使特朗普政府近期紧急调整安保，多名高官转入军方住所并加强防卫。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2134559850654740893",
+    "extra_urls": [
+      "https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc"
+    ],
+    "metrics": {
+      "likes": 9,
+      "reposts": 3,
+      "replies": 4,
+      "views": 10288,
+      "bookmarks": 1
+    },
+    "tags": [
+      "待核实",
+      "价值观察"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "泽连斯基称，俄罗斯打击后七个地区仍在抢修：俄方打击了居民楼、尼科波尔的铁路、罗夫诺州的移动通信设施以及能源设施。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2134568882811592719",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1883,
+      "reposts": 527,
+      "replies": 169,
+      "views": 85543,
+      "bookmarks": 35
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "BBC：伊朗国家电脑游戏基金会称，因暴力和裸露等内容，伊朗禁止销售和发行《GTA 6》。BBC 称该基金会还提到性内容、吸毒等不适合儿童的内容；本月早些时候伊拉克也已禁止该游戏。",
+    "author": "@BBCWorld",
+    "url": "https://x.com/BBCWorld/status/2134584720474222858",
+    "extra_urls": [
+      "https://www.bbc.co.uk/news/articles/ckddd77d0769o"
+    ],
+    "metrics": {
+      "likes": 347,
+      "reposts": 72,
+      "replies": 63,
+      "views": 248150,
+      "bookmarks": 34
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "路透社：美国参议院阻止了国防政策法案，同时批准延长 FISA。有中文帖称，参议院程序性投票 56 票赞成、42 票反对，距通过差 4 票，争执之一是是否限制特朗普未经国会授权对伊朗动武。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134572032046064075",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 31,
+      "reposts": 16,
+      "replies": 7,
+      "views": 40636,
+      "bookmarks": 7
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "路透社：法国检方告诉《回声报》，Crédit Mutuel Arkéa 网络抢劫案的被盗金额已上调至约 2.2 亿欧元，约为最初公开估计的两倍；九人已被起诉。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134582120748102118",
+    "extra_urls": [
+      "https://www.lesechos.fr/finance-marches/banque-assurances/cyberbraquage-a-plus-de-100-millions-deuros-du-credit-mutuel-arkea-neuf-jeunes-mis-en-examen-2268835"
+    ],
+    "metrics": {
+      "likes": 12,
+      "reposts": 7,
+      "replies": 6,
+      "views": 30178,
+      "bookmarks": 1
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "路透社：印度因边境事件召见巴基斯坦外交官。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134574582900076787",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 53,
+      "reposts": 10,
+      "replies": 4,
+      "views": 34775,
+      "bookmarks": 1
+    },
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "立场账号李老师转发称，中国近千所高校获准有限度访问部分境外网站。东南大学 12 月 18 日宣布向全校师生开放“国际学术资源访问通道”，可访问谷歌学术、谷歌邮箱及维基百科等；帖文援引《联合早报》称目前已有近千所高校接入。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134604730563244339",
+    "extra_urls": [
+      "https://www.zaobao.com.sg/news/china/story20261219-10179655"
+    ],
+    "metrics": {
+      "likes": 69,
+      "reposts": 4,
+      "replies": 19,
+      "views": 13669,
+      "bookmarks": 24
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "edition": "晚报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Crypto",
+    "summary": "Cointelegraph 援引链上分析师 Axel Adler Jr.：比特币矿工日收入降至 2000 万美元，为 2023 年初以来最低；只有 2022 年熊市底部的 1300 万美元更低。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134597368888655957",
+    "extra_urls": [
+      "https://cryptobriefing.com/bitcoin-miners-daily-revenue-lowest-since-2023/"
+    ],
+    "metrics": {
+      "likes": 60,
+      "reposts": 7,
+      "replies": 39,
+      "views": 24803,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "edition": "晚报"
   }
 ]
