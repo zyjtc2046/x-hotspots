@@ -1,0 +1,353 @@
+[
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "summary": "Spectator Index 援引 EY 一项覆盖 21,500 名员工的全球调查：58% 的受访者认为，检查 AI 智能体的产出比自己动手做更费劲。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134724896005767643",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 885,
+      "reposts": 68,
+      "replies": 49,
+      "views": 125005,
+      "bookmarks": 76
+    },
+    "why": "企业大规模引入 AI 智能体后，“审核成本”正在成为落地效果的关键变量，直接影响生产力收益的评估。",
+    "verify": "对照 Crypto Briefing 等对 EY 调查的转述，确认“58% 的员工认为检查 AI 智能体产出比自己做更费力”这一说法。未找到并阅读 EY 原始报告，样本构成和提问方式未核实。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 回顾 2026 年：AI 能力大幅提升，同时也变得更易用；提示词公式变成了对话，上下文管理走向自动化，用户不再需要精通“怎么问”，而是由主动的智能体来接手。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2134668655048741087",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 320,
+      "reposts": 17,
+      "replies": 186,
+      "views": 20375,
+      "bookmarks": 44
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "summary": "Mollick 认为 2026 年被低估的教训是：政府对 AI 实验室能做什么、能发布什么有相当大的权力；他预计医生、律师、教师等受政府影响较大的行业会放慢 AI 使用，并要求某些工作必须由人来完成。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2134702631868321927",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 316,
+      "reposts": 19,
+      "replies": 99,
+      "views": 20509,
+      "bookmarks": 33
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "summary": "中文 AI 博主介绍基于 MIT 协议修改的 MITNC 协议：允许所有人免费使用代码，但禁止 Anthropic 用于训练和研究。起因是 Anthropic 12 月 18 日宣布，下一代 Opus 将限制公众开展大模型预训练研究。",
+    "author": "@xiaohu",
+    "url": "https://x.com/xiaohu/status/2134594692692197528",
+    "extra_urls": [
+      "https://x.com/qinbafrank/status/2134641213500223531"
+    ],
+    "metrics": {
+      "likes": 181,
+      "reposts": 9,
+      "replies": 24,
+      "views": 26276,
+      "bookmarks": 24
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "summary": "德国之声中文报道：一个国际研究团队开发出名为 InvisiSpeech 的微型口腔内传感器，用户不用出声或动嘴唇就能与 AI 交流。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2134634421269745666",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 131,
+      "reposts": 26,
+      "replies": 17,
+      "views": 24719,
+      "bookmarks": 87
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "summary": "Cointelegraph：Kaspa 计划在 2027 年 1 月下旬进行抗量子硬分叉。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134710704863088747",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 749,
+      "reposts": 239,
+      "replies": 91,
+      "views": 43768,
+      "bookmarks": 28
+    },
+    "why": "量子计算对现有加密签名的威胁正推动多个项目提前做抗量子升级，比特币社区也在讨论沉睡币的风险。",
+    "verify": "对照 Crypto Briefing 与 kaspa.news 的报道，确认 Kaspa 计划在 2027 年 1 月下旬进行采用哈希签名方案的抗量子硬分叉。具体激活日期和升级细节未核实。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "summary": "Polymarket 转述：比特币早期贡献者 Adam Back 预测，随着量子计算担忧升温，中本聪会转移其沉睡的比特币。这是个人预测，并非已发生的链上动作。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2134741376172437545",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 409,
+      "reposts": 34,
+      "replies": 52,
+      "views": 42548,
+      "bookmarks": 31
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "summary": "Cointelegraph 援引彭博数据：今年美国加密概念股的中位数跌幅接近 45%，同期标普 500 上涨 6.7%；Coinbase 跌 59%，Circle 跌 43%，Strategy 跌超 60%，已回吐特朗普当选以来的全部涨幅。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134627566124208160",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 175,
+      "reposts": 26,
+      "replies": 62,
+      "views": 43027,
+      "bookmarks": 6
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "summary": "链上分析博主 Ember 称，a16z crypto（已改名 a16z Frontier）从质押中申请赎回 510,230 枚 HYPE（约 3,418 万美元）；其 10 到 12 个月前以约 28 美元质押了 189.7 万枚 HYPE，按现价约 66 美元仍浮盈约 7,200 万美元。",
+    "author": "@EmberCN",
+    "url": "https://x.com/EmberCN/status/2134459612976046169",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 55,
+      "reposts": 3,
+      "replies": 35,
+      "views": 18256,
+      "bookmarks": 7
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国内形势",
+    "summary": "美国参议院以一致同意方式打包通过加强对华先进 AI 芯片出口管制的法案，内容涉及 AI Overwatch Act、Chip Security Act 和 MATCH Act，包括给芯片加装位置核验等安全功能；法案接下来交众议院表决。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2134700125125783983",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2134751979976966502",
+      "https://x.com/SCMPNews/status/2134705877227831641"
+    ],
+    "metrics": {
+      "likes": 58,
+      "reposts": 11,
+      "replies": 9,
+      "views": 9728,
+      "bookmarks": 9
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "why": "若众议院也通过，对华先进芯片出口和转运的限制会进一步收紧，并可能要求盟友同步管制，直接影响中国 AI 算力供给和英伟达等厂商。",
+    "verify": "对照路透“US Senate passes export-control legislation amid Nvidia concerns”、美国之音中文“参议院通过新法案，限制向中国出口先进人工智能芯片”、SCMP“US Senate passes chip export restrictions in wake of Nvidia scandal”，以及网易转载文章“美参议院打包通过三项芯片出口法案”和自由时报相关报道，确认参议院已通过。X 新闻汇总称以一致同意通过、众议院可能周一快速表决，这一点未找到原始出处核实；最终文本范围和生效时间也未核实。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国内形势",
+    "summary": "立场账号李老师转发多条帖子：上海大规模清退不合规网约车后出现“打车难”，有司机称虹桥站千人叫车只有 56 名司机，也有网友反映加价仍难打到车；另有合规司机称订单增多、生意好转。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134690289298403722",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2134650027381567874",
+      "https://x.com/whyyoutouzhele/status/2134670157490356608",
+      "https://x.com/whyyoutouzhele/status/2134675189745242607"
+    ],
+    "metrics": {
+      "likes": 276,
+      "reposts": 15,
+      "replies": 49,
+      "views": 109869,
+      "bookmarks": 82
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "why": "新规落地直接影响上海出行供给和价格，也反映平台合规整治对司机和乘客的不同影响。",
+    "verify": "对照澎湃新闻“记者凌晨探访上海虹桥枢纽：出租汽车新规落地”和搜狐转载“上海出租汽车新规实施首日”，确认上海出租汽车新规已落地实施。帖中“虹桥站千人叫车仅 56 名司机”“6 公里追加 195 元仍打不到车”等说法来自网友，未独立核实。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国内形势",
+    "summary": "立场账号李老师转发：12 月 19 日尊界 V800 刹车踏板支架断裂事件调查结果公布后，有网友整理了一份为大V言论“黑榜”，列出被认为替华为极力辩护的博主。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134624859233690077",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 846,
+      "reposts": 78,
+      "replies": 54,
+      "views": 150319,
+      "bookmarks": 255
+    },
+    "tags": [
+      "立场账号",
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "泽连斯基感谢加拿大作出财政决定，使乌克兰能够获得约 31.5 亿美元的 2027 年预算支持；他称全面入侵以来加拿大已提供超过 60 亿美元预算支持，乌方还从加拿大冻结的俄罗斯资产收益中获得超过 35 亿美元。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2134723721738805630",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 8057,
+      "reposts": 1107,
+      "replies": 1430,
+      "views": 299619,
+      "bookmarks": 203
+    },
+    "why": "乌克兰 2027 年预算依赖外部援助，加拿大这笔资金与日本、欧盟的援助一起，关系到乌克兰财政能否持续运转。",
+    "verify": "对照乌克兰通讯社 Ukrinform“Canada approves $3.15B in budget support for Ukraine in 2027 – Zelensky”，并参考 X 新闻汇总中“Canada added $3.15 billion for 2027”的说法，确认金额和用途。加拿大政府方面的原始公告未直接查阅。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "马斯克宣布星舰发射推迟到明天，理由包括天气不佳、部分船只离飞行航道太近以及发射台故障。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2134756778826990060",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2134761702897946658"
+    ],
+    "metrics": {
+      "likes": 8289,
+      "reposts": 831,
+      "replies": 759,
+      "views": 570252,
+      "bookmarks": 184
+    },
+    "why": "此次飞行计划首次尝试同时回收超重型助推器和星舰上面级，推迟会影响 SpaceX 完全复用路线的进度。",
+    "verify": "对照 CNN 直播报道“SpaceX aborts Starship megarocket launch attempt due to ‘groundside issue’”，确认发射尝试中止。马斯克列出的天气、船只和发射台原因未逐项核实。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "unusual_whales 援引加拿大统计局数据：过去三年加拿大新增 621,600 个就业岗位，但加拿大出生的劳动者估计减少了 536,000 个岗位，移民则增加了 665,800 个；本土出生者就业率从 61.7% 降至 59.1%。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2134740872679846394",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2305,
+      "reposts": 310,
+      "replies": 107,
+      "views": 131364,
+      "bookmarks": 285
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "Kobeissi Letter：美国 11 月成屋销售环比下降 6.2%，折年率 349 万套，为有记录以来第三低；同比下降 14.7%，是 2023 年 9 月以来最大年度降幅。西部成屋销售折年率 59 万套，为 1999 年有数据以来最低。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2134747885094793331",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 567,
+      "reposts": 74,
+      "replies": 60,
+      "views": 80803,
+      "bookmarks": 71
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "Spectator Index：马斯克表示，X 主信息流将移除所有互动数据（点赞、转发等计数）。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134752933233479732",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 532,
+      "reposts": 101,
+      "replies": 125,
+      "views": 113487,
+      "bookmarks": 84
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "立场账号 Disclose.tv 称，以色列防长阿维格多·利伯曼告诉“和平委员会”官员，如果哈马斯不在 90 天内解除武装，以色列将“用一切可用手段”解除哈马斯武装。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2134749783747444919",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 350,
+      "reposts": 72,
+      "replies": 21,
+      "views": 35864,
+      "bookmarks": 23
+    },
+    "tags": [
+      "立场账号"
+    ],
+    "why": "以色列给哈马斯设定解除武装期限，关系到加沙停火安排能否推进。",
+    "verify": "对照彭博“Israel Gives Hamas Three Months to Disarm or Face Action”及另一篇标题“Liberman gives Hamas three-month deadline to disarm”，确认以色列方面给出了三个月期限。彭博原文未能打开，“防长”头衔和原话细节未核实。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "路透社援引消息人士：伊拉克巴士拉港口有两艘油轮遭无人机击中。袭击方和损失情况尚未说明。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134735607867847125",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 25,
+      "reposts": 15,
+      "replies": 4,
+      "views": 34393,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "summary": "路透社：美国参议院禁止议员与其下属工作人员发生性关系。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134721766408761545",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 73,
+      "reposts": 16,
+      "replies": 26,
+      "views": 179489,
+      "bookmarks": 16
+    }
+  }
+]
