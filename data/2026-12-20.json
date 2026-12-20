@@ -372,5 +372,207 @@
       "价值观察",
       "待核实"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "立场账号 Visegrad 24 称，乌克兰向俄罗斯发动由 600 多架远程无人机组成的大规模集群攻击。巴士的报援引俄国防部称，过去一日俄防空击落 582 架乌克兰固定翼无人机；乌军总参谋部称夜间击中克拉斯诺达尔地区一座炼油厂和一个无人机基地。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2134456040393769149",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2046,
+      "reposts": 170,
+      "replies": 34,
+      "views": 42501,
+      "bookmarks": 30
+    },
+    "edition": "午报",
+    "why": "若规模属实，这是对俄纵深的一次大规模远程无人机打击，并与乌方所称击中炼油厂、无人机基地同日出现，关系到俄乌打击范围和能源设施风险。",
+    "verify": "巴士的报 12 月 20 日援引俄国防部：过去一日击落 582 架乌克兰固定翼无人机；乌军总参谋部称击中克拉斯诺达尔炼油厂和无人机基地。俄方说的是击落数，不等于确认乌方发射了 600 多架。未见独立清点发射总数。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "路透社：也门胡塞武装在拉斯伊萨行动之后威胁沙特港口。早报已报胡塞自称袭击沙特吉赞发电站；这次新的是针对港口的威胁。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134473881788219549",
+    "extra_urls": [
+      "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+    ],
+    "metrics": {
+      "likes": 61,
+      "reposts": 11,
+      "replies": 10,
+      "views": 37855,
+      "bookmarks": 8
+    },
+    "edition": "午报",
+    "why": "威胁从发电站扩到港口，可能影响红海航运和沙特能源出口预期。威胁不是已经袭击港口。",
+    "verify": "路透社标题与帖文一致：Yemen's Houthis threaten Saudi ports after Ras Isa operation。路透正文未能打开。半岛电视台 12 月 19 日标题亦写胡塞声称袭击沙特电站并敦促撤离港口。港口是否已遭袭击未见确认。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI",
+    "summary": "中文博主称，前 OpenAI 研究员 Leopold 创办的对冲基金所持 Anthropic 股份，在 Anthropic 11 月上市后约一个月内，价值从 IPO 时约 50 亿美元升至 93.4 亿美元。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2134451108236161461",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 128,
+      "reposts": 6,
+      "replies": 46,
+      "views": 23565,
+      "bookmarks": 13
+    },
+    "edition": "午报",
+    "tags": [
+      "待核实",
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Crypto",
+    "summary": "吴说区块链：Hyperliquid 12 月 19 日宣布，截至 12 月 17 日曾向 KuCoin 转入或从 KuCoin 收款的钱包，将无法再访问其官方前端，原因与欧盟对 KuCoin 的制裁有关。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2134485749852717301",
+    "extra_urls": [
+      "https://defiprime.com/hyperliquid-blocks-kucoin-linked-wallets"
+    ],
+    "metrics": {
+      "likes": 29,
+      "reposts": 1,
+      "replies": 25,
+      "views": 9883,
+      "bookmarks": 1
+    },
+    "edition": "午报",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "联合早报：美国商务部工业与安全局 12 月 18 日将 47 个实体列入出口管制实体清单，涉及 12 个国家和地区，当天生效，其中包括 13 家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2134461578317566349",
+    "extra_urls": [
+      "https://www.zaobao.com.sg/finance/singapore/story20261219-10179626"
+    ],
+    "metrics": {
+      "likes": 16,
+      "reposts": 2,
+      "replies": 2,
+      "views": 11199,
+      "bookmarks": 1
+    },
+    "edition": "午报",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国内形势",
+    "summary": "中文博主称，摩根中国公告显示，面向内地散户的多只标普 500、纳斯达克 100 指数关联基金已暂停申购；含台积电、三星、海力士权重的全球新兴市场基金则被限制为每天最多买入 100 元份额。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2134468403050271215",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 44,
+      "reposts": 3,
+      "replies": 25,
+      "views": 13245,
+      "bookmarks": 12
+    },
+    "edition": "午报",
+    "tags": [
+      "待核实",
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "立场账号 Visegrad 24 称，俄罗斯无人机在罗马尼亚领海袭击一艘民用货船，土耳其籍船长 Koray Öztürk 已死亡。12 月 18 日半岛电视台援引罗马尼亚总统说法，当时是三艘商船遇袭、一艘起火、船长失踪。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2134431495217647902",
+    "extra_urls": [
+      "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    ],
+    "metrics": {
+      "likes": 580,
+      "reposts": 80,
+      "replies": 17,
+      "views": 28767,
+      "bookmarks": 34
+    },
+    "edition": "午报",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "《华尔街日报》：普京喜欢美国最近一份和平方案，欧洲则在问美国是否还站在欧洲一边。",
+    "author": "@WSJ",
+    "url": "https://x.com/WSJ/status/2134480988436590932",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 65,
+      "reposts": 14,
+      "replies": 28,
+      "views": 95440,
+      "bookmarks": 9
+    },
+    "edition": "午报",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "路透社：约旦国家电视台称，约旦已处决教堂致命袭击案的作案者。路透标题显示涉案三名男子。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2134486472107454473",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 29,
+      "reposts": 8,
+      "replies": 3,
+      "views": 34212,
+      "bookmarks": 7
+    },
+    "edition": "午报"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "国际形势",
+    "summary": "彭博社：香港多年来最大的一轮融资热潮正在降温，市场在问这座城市能否在人工智能交易走弱、监管审查加强的情况下，维持其作为全球上市中心的复苏。",
+    "author": "@business",
+    "url": "https://x.com/business/status/2134475647510544570",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 32,
+      "reposts": 6,
+      "replies": 6,
+      "views": 24726,
+      "bookmarks": 4
+    },
+    "edition": "午报",
+    "tags": [
+      "价值观察"
+    ]
   }
 ]
