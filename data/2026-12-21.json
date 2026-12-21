@@ -568,5 +568,217 @@
     "tags": [
       "价值观察"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "Spectator Index：马来西亚国民阵线撤回对政府的支持后，林吉特兑美元跌至一年多来最弱水平。《海峡时报》报道，林吉特一度跌至 1 美元兑 4.194，为 2025 年 11 月初以来最低；吉隆坡股市盘中最多跌 0.9%，收于 1,510.71 点。这是午报所报国阵退出联合政府一事之后的市场反应。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134921369334984762",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2134962099411431686"
+    ],
+    "metrics": {
+      "likes": 1552,
+      "reposts": 458,
+      "replies": 50,
+      "views": 179160,
+      "bookmarks": 97
+    },
+    "tags": [
+      "价值观察"
+    ],
+    "why": "国阵退出后，政治风险开始反映到汇率和股市；路透社另报首相安瓦尔称政府仍有“舒适多数”，局势是否走向提前大选仍待观察。",
+    "verify": "已对照《海峡时报》12 月 21 日报道，确认林吉特跌至 2025 年 11 月初以来最低、股市盘中创 2025 年 6 月以来低点。安瓦尔“舒适多数”一说来自路透社标题，未读全文。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "Spectator Index：伊朗革命卫队称将很快突破美国的封锁。半岛电视台 12 月 21 日直播报道，一名革命卫队指挥官称伊朗已做好充分准备打破美国海上封锁，并称多数美军已撤出海湾以避免“受损”。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134968287473856563",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 309,
+      "reposts": 48,
+      "replies": 31,
+      "views": 50171,
+      "bookmarks": 17
+    },
+    "tags": [
+      "待核实"
+    ],
+    "why": "若伊朗方面采取行动，美伊海上对峙可能升级，并牵动油价和中东航运。",
+    "verify": "半岛电视台直播标题与革命卫队“威胁打破美国封锁”的说法一致，并写明是“whenever we decide”。这是伊方单方面表态，尚无实际突破封锁的行动报道。"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "宝玉推荐：斯坦福新课 CS329Z《Engineering AI Agents》结课后，全部课件、18 节课堂录像和开源作业免费公开，YouTube 总播放超过 200 万。课程主讲包括杨笛一、SWE-bench 核心作者 John Yang 和 DSPy 贡献者 Michael Ryan，重点讲智能体的工程化落地与评测。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2134900191434096957",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 706,
+      "reposts": 151,
+      "replies": 103,
+      "views": 37681,
+      "bookmarks": 1080
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "Kobeissi Letter：美国最大的比特币现货 ETF IBIT 的空头持仓升至流通份额的约 4.2%，为 2024 年 1 月上市以来最高；过去三个月几乎翻了三倍。看跌/看涨期权未平仓比升至约 0.9，接近历史最高，比特币的看空仓位正在变得拥挤。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2134869993648984136",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1156,
+      "reposts": 103,
+      "replies": 153,
+      "views": 171247,
+      "bookmarks": 157
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "链上分析账号 Lookonchain：一个神秘巨鲸在过去 27 天里累计把 3,504 枚 BTC（现价约 1.609 亿美元）换成 114,745 枚 ETH（现价约 1.744 亿美元），平均 ETH/BTC 汇率 0.03054。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2134923116837286234",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 306,
+      "reposts": 36,
+      "replies": 51,
+      "views": 45963,
+      "bookmarks": 12
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "Cointelegraph：Hyperliquid 在其 HyperCore 测试网上启用后量子签名，用户可以给现有地址加一把抗量子密钥。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2134938880818524228",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 174,
+      "reposts": 23,
+      "replies": 50,
+      "views": 29901,
+      "bookmarks": 9
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "立场账号李老师转发网友投稿：12 月 21 日广州番禺万达广场，有商户称城管、特警等部门强拆街边商铺，现场有人用黑布遮挡并制止拍摄。商户质疑店铺证照齐全却被突然认定为违建，同一条街其他店铺仍正常经营。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2134926848144400594",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 92,
+      "reposts": 13,
+      "replies": 12,
+      "views": 25245,
+      "bookmarks": 9
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "BBC：中国威胁对美国限制 AI 芯片出口的法律采取“措施”。中国日报报道，外交部发言人郭嘉昆 12 月 21 日回应美国参议院通过相关法案，称中方将采取坚决措施维护自身利益，并敦促美方停止将经贸问题政治化、武器化。这是早报所报参议院通过芯片出口管制法案之后，中方的正式回应。",
+    "author": "@BBCWorld",
+    "url": "https://x.com/BBCWorld/status/2134972958191841518",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2134906829356356015"
+    ],
+    "metrics": {
+      "likes": 10,
+      "reposts": 9,
+      "replies": 4,
+      "views": 24266,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "Kobeissi Letter：英伟达上涨超过 3%，重回每股 145 美元，较 6 天前的低点上涨 25%；自上周二低点以来市值增加约 7,000 亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2134946309593301093",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2265,
+      "reposts": 177,
+      "replies": 108,
+      "views": 139450,
+      "bookmarks": 71
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "Spectator Index：韩国 12 月前 20 天出口达创纪录的 789 亿美元，同比增长 83.5%，其中芯片出口升至 393 亿美元。韩联社援引韩国关税厅数据称，这是历年单月前 20 天的最高值，芯片出口同比增长 237.3%。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2134945226938880076",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 316,
+      "reposts": 33,
+      "replies": 19,
+      "views": 71356,
+      "bookmarks": 16
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "立场账号 Visegrad 24 称，塞尔维亚前总理米洛什·武切维奇被捕。诺维萨德高等检察院宣布逮捕 9 人，涉嫌滥用职权、洗钱和逃税，其中包括武切维奇。路透社同日报道了这名前总理因腐败调查被捕。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2134949890484572643",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 226,
+      "reposts": 36,
+      "replies": 12,
+      "views": 18317,
+      "bookmarks": 8
+    },
+    "tags": [
+      "立场账号"
+    ]
   }
 ]
