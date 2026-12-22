@@ -448,5 +448,247 @@
     "tags": [
       "立场账号"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "Spectator Index：伊朗革命卫队称袭击了科威特一处空军基地。科威特军方称正在应对“敌对导弹和无人机威胁”；革命卫队称目标是阿里萨利姆空军基地内的美国“爱国者”防空系统，并称这是回应美方侵犯伊朗领空。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135172214106488880",
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2135165736087904290",
+      "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+    ],
+    "metrics": {
+      "likes": 940,
+      "reposts": 111,
+      "replies": 18,
+      "views": 99486,
+      "bookmarks": 25
+    },
+    "why": "伊朗革命卫队公开宣称打击科威特境内的美国防空系统，科威特军方也确认遭遇导弹和无人机威胁，海湾冲突出现直接外溢，可能影响地区安全和能源运输。",
+    "verify": "南华早报 12 月 22 日援引法新社：科威特军方称防空力量正在应对敌对导弹和无人机威胁；革命卫队称打击了科威特阿里萨利姆空军基地的美国爱国者系统。以色列时报称科威特军方未指明威胁来源，也未公布损伤或伤亡。打击是否命中、造成何种损失，目前只有伊朗方面的说法。"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "Anthropic 公布 AI 自我改进“限速”试点结果：14 天内，一个新的内部前沿模型可用于安全等工作，但不能用于研发更强的模型。公司称分享经验是为了给其他实验室和政策制定者参考。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+    "extra_urls": [
+      "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "https://x.com/Polymarket/status/2135170242569720019"
+    ],
+    "metrics": {
+      "likes": 2288,
+      "reposts": 185,
+      "replies": 348,
+      "views": 269290,
+      "bookmarks": 727
+    },
+    "tags": [
+      "值得收藏"
+    ],
+    "why": "这是前沿实验室主动限制“用 AI 研发更强 AI”的一次公开试点，关系到递归自我改进的节奏，以及人类能否保留监督空间。",
+    "verify": "Anthropic 官网 12 月 21 日文章确认：11 月 30 日宣布的试点是 14 天等待期，期间新前沿模型可用于安全工作，但不能用于能力研究；首次等待期已经完成，文章分享了经验。帖文所说“最近试点”与官方表述一致。"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "Polymarket：加州各地护士因医疗领域使用人工智能举行罢工。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135187709870358749",
+    "extra_urls": [
+      "https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai"
+    ],
+    "metrics": {
+      "likes": 2269,
+      "reposts": 249,
+      "replies": 341,
+      "views": 175791,
+      "bookmarks": 242
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "Polymarket：堪萨斯州州长因 AI 网络攻击宣布进入灾难状态。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135179514955313571",
+    "extra_urls": [
+      "https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+    ],
+    "metrics": {
+      "likes": 2128,
+      "reposts": 346,
+      "replies": 105,
+      "views": 198152,
+      "bookmarks": 195
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "宝玉推荐 Claude Code 负责人 Boris Cherny 的文章《我们正在进入软件奇点》：他认为做软件的重心已从写代码转到把“该做什么”讲清楚，执行可以交给 Claude。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2135167469924872431",
+    "extra_urls": [
+      "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "https://x.com/_FORAB/status/2135187513719611889"
+    ],
+    "metrics": {
+      "likes": 300,
+      "reposts": 53,
+      "replies": 102,
+      "views": 37878,
+      "bookmarks": 373
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "吴说援引路透：币安通过爱尔兰实体在 2025 年录得税前利润 28 亿欧元（约 30 亿美元），约为 Coinbase 的两倍。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2135183535585788072",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135209401090752699",
+      "https://cryptobriefing.com/binance-2025-pre-tax-profit-double-coinbase/"
+    ],
+    "metrics": {
+      "likes": 66,
+      "reposts": 11,
+      "replies": 29,
+      "views": 9698,
+      "bookmarks": 16
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "Cointelegraph 援引彭博：Michael Novogratz 的 Galaxy Digital 因取消 12 亿美元收购 BitGo 的交易，被判支付 1 亿美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135161585110769687",
+    "extra_urls": [
+      "https://www.bloomberg.com/news/articles/2026-12-21/novogratz-s-galaxy-must-pay-100-million-for-busted-crypto-deal"
+    ],
+    "metrics": {
+      "likes": 92,
+      "reposts": 13,
+      "replies": 21,
+      "views": 28125,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "纽约时报中文网：美国众议院以 331 票赞成、0 票反对通过收紧芯片出口管制的法案，随后将提交特朗普签署。这是 12 月 20 日参议院通过之后的下一步。",
+    "author": "@nytchinese",
+    "url": "https://x.com/nytchinese/status/2135192161654018453",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2135177499617239294",
+      "https://www.cnn.com/2026/12/21/politics/chip-smuggling-bill-passed"
+    ],
+    "metrics": {
+      "likes": 85,
+      "reposts": 8,
+      "replies": 21,
+      "views": 18883,
+      "bookmarks": 13
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "立场账号李老师转发：12 月 21 日北京某学校发布《拒绝过洋节从我做起》倡议书，要求学生不过圣诞节、平安夜等国外传统节日。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135173473228210259",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 733,
+      "reposts": 38,
+      "replies": 185,
+      "views": 129428,
+      "bookmarks": 103
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "Spectator Index 援引 Axios：周日在德黑兰遇刺的人当时负责伊朗的化学武器项目。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135200955197243704",
+    "extra_urls": [
+      "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons"
+    ],
+    "metrics": {
+      "likes": 1785,
+      "reposts": 215,
+      "replies": 49,
+      "views": 132248,
+      "bookmarks": 83
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "Polymarket：美国联邦贸易委员会据报起诉 Roblox，指其在平台安全问题上误导家长。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135224559951634593",
+    "extra_urls": [
+      "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/"
+    ],
+    "metrics": {
+      "likes": 190,
+      "reposts": 14,
+      "replies": 16,
+      "views": 18160,
+      "bookmarks": 11
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "Polymarket：特朗普政府同意以 2500 万美元，把美国红十字会总部卖给特朗普总统图书馆基金会。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135167494747009497",
+    "extra_urls": [
+      "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    ],
+    "metrics": {
+      "likes": 1688,
+      "reposts": 219,
+      "replies": 108,
+      "views": 170361,
+      "bookmarks": 160
+    }
   }
 ]
