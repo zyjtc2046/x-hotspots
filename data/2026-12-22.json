@@ -729,42 +729,6 @@
  },
  {
   "date": "2026-12-22",
-  "category": "AI",
-  "summary": "【待核实】Polymarket：英国正考虑征收“代币税”（tax on tokens），以弥补 AI 取代人类工作后流失的税收。",
-  "author": "@Polymarket",
-  "url": "https://x.com/Polymarket/status/2135331262915342813",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 83,
-   "reposts": 10,
-   "replies": 37,
-   "views": 11173,
-   "bookmarks": 14
-  },
-  "why": "AI 替代就业开始进入税收政策讨论，可能成为各国跟进的方向。",
-  "verify": "仅 Polymarket 简讯，未附官方文件；是否为正式提案待核实。",
-  "edition": "晚报"
- },
- {
-  "date": "2026-12-22",
-  "category": "Crypto",
-  "summary": "Lookonchain：Genesis Trading 最大债权人收到 136,705 枚 ETH（约 4.287 亿美元）还款后持续抛售，过去一周卖出 29,850 枚（约 4,353 万美元），仍持有 72,535 枚（约 1.05 亿美元）。",
-  "author": "@lookonchain",
-  "url": "https://x.com/lookonchain/status/2135282557545754880",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 124,
-   "reposts": 12,
-   "replies": 50,
-   "views": 40084,
-   "bookmarks": 4
-  },
-  "why": "大额持有者持续砍仓，是 ETH 短期抛压来源之一。",
-  "verify": "链上数据来自 Lookonchain 的统计，可在其附图或链上浏览器自行核对。",
-  "edition": "晚报"
- },
- {
-  "date": "2026-12-22",
   "category": "Crypto",
   "summary": "Cointelegraph 援引 Glassnode：美国 10 年期实际收益率升至 2.8%，接近 2008 年后高点；尽管股市上涨，比特币仍比历史高点低约 64%。",
   "author": "@Cointelegraph",
@@ -815,24 +779,6 @@
   },
   "why": "日本大型传统券商入局加密，对日本市场（含用户关注的日本方向）有参考意义。",
   "verify": "Cointelegraph 与吴说均引用路透，原文链接未逐一打开。",
-  "edition": "晚报"
- },
- {
-  "date": "2026-12-22",
-  "category": "Crypto",
-  "summary": "CoinDesk：美国 SEC 废除两条已有二十年历史的股票交易规则，为区块链股票市场与传统交易所竞争扫除监管障碍。",
-  "author": "@CoinDesk",
-  "url": "https://x.com/CoinDesk/status/2135334638822305915",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 43,
-   "reposts": 13,
-   "replies": 9,
-   "views": 11728,
-   "bookmarks": 3
-  },
-  "why": "利好代币化股票等链上证券市场，与 Armstrong“7×24 小时代币化股票”叙事呼应。",
-  "verify": "仅 CoinDesk 简讯，具体是哪两条规则未在帖中列出，需点链接确认。",
   "edition": "晚报"
  },
  {
@@ -941,24 +887,6 @@
   },
   "why": "芯片出口管制外溢到欧美关系，是早报/午报法案条目的后续进展。",
   "verify": "Polymarket 简讯，欧盟具体表态载体和措辞待核实。",
-  "edition": "晚报"
- },
- {
-  "date": "2026-12-22",
-  "category": "国际形势",
-  "summary": "【待核实】Polymarket：法国国民联盟领袖勒庞改口，称若当选法国总统将继续向乌克兰提供武器和人道援助，撤回此前停止援助的承诺。",
-  "author": "@Polymarket",
-  "url": "https://x.com/Polymarket/status/2135303580433482157",
-  "extra_urls": [],
-  "metrics": {
-   "likes": 282,
-   "reposts": 29,
-   "replies": 39,
-   "views": 24853,
-   "bookmarks": 19
-  },
-  "why": "法国右翼对乌援助立场转向，影响欧洲对俄政策预期。",
-  "verify": "Polymarket 简讯，未附原话，需对照法国媒体或勒庞本人表态。",
   "edition": "晚报"
  },
  {
