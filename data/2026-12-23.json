@@ -1,0 +1,473 @@
+[
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "Figure AI 发布“The Loop”研究设施，称其为同类规模最大的真实世界车队级强化学习基地，部署约 400 台人形机器人在物理环境中自主交互与试错学习，推动通用人形机器人从演示走向规模化训练。",
+    "author": "@Figure_robot",
+    "url": "https://x.com/Figure_robot/status/2135405145169047564",
+    "metrics": {
+      "likes": 12776,
+      "reposts": 1407,
+      "replies": 691,
+      "views": 1324169,
+      "bookmarks": 3660
+    },
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2135475243758322002"
+    ],
+    "why": "人形机器人卡在真实物理交互数据稀缺，车队级真机强化学习设施意味着具身智能进入类似大模型预训练的规模化数据飞轮阶段。",
+    "verify": "对照 @Figure_robot 官方发布帖确认“The Loop”已正式公布并主打车队级真机强化学习；“400 台人形机器人”具体数字来自 @Polymarket 转述，原帖未写明具体台数，待官方技术报告进一步核实。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "Anthropic 发布物理学家 Ben Safdi 教授客座文章，介绍团队如何在暗物质候选粒子轴子（axion）研究中，全程结合 Claude 进行理论推演、数值计算与实验方案设计。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+    "metrics": {
+      "likes": 3328,
+      "reposts": 293,
+      "replies": 275,
+      "views": 257781,
+      "bookmarks": 766
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "OpenAI 宣布大幅升级 ChatGPT for Financial Services，结合 GPT-6.3 Astra 更强的金融推理能力，新增公司筛选器（Company Screeners）、更精准的金融检索及更丰富的内置投研数据。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2135466129850249397",
+    "metrics": {
+      "likes": 2403,
+      "reposts": 170,
+      "replies": 157,
+      "views": 205792,
+      "bookmarks": 808
+    },
+    "extra_urls": [
+      "https://openai.com/index/chatgpt-for-financial-services/"
+    ],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "OpenAI 宣布内部所有涉及推理的研究任务现均须有获批的“安全论证（safety case）”，以实证方式管控新工作负载与能力风险；另据披露，OpenAI 此前曾因安全顾虑暂停大规模 AI Agent 集群研究近六周。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2135455971493441626",
+    "metrics": {
+      "likes": 1317,
+      "reposts": 120,
+      "replies": 194,
+      "views": 191498,
+      "bookmarks": 316
+    },
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2135459113207497009"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "MIT 与微软联合研究显示，大型企业在采用 AI 编程工具 GitHub Copilot 一年后，对初级软件工程师的招聘量减少了约 40%。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135468950603588073",
+    "metrics": {
+      "likes": 686,
+      "reposts": 65,
+      "replies": 31,
+      "views": 77534,
+      "bookmarks": 66
+    },
+    "extra_urls": [],
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "中文 AI 开发者分享出海工具选品与变现实操：花 0.17 美元抓取 97 条海外 1 星差评和 95 个 Google 关键词，挖出月搜 8,100 的低竞争需求，零服务器免公司上线收款并开源全套 Prompt 与源码。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2135330117933265114",
+    "metrics": {
+      "likes": 118,
+      "reposts": 17,
+      "replies": 75,
+      "views": 18622,
+      "bookmarks": 199
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "解读黄仁勋点赞文章《为什么英伟达会慢慢消亡，谁又会取代它？》：文章认为英伟达最大的长期威胁正是其 GPU 训练出的 AI 本身——当 AI 能自动编写编译器、优化底层算子甚至设计芯片时，CUDA 生态护城河将被削弱。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2135378966777319811",
+    "metrics": {
+      "likes": 139,
+      "reposts": 23,
+      "replies": 18,
+      "views": 27674,
+      "bookmarks": 103
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "summary": "慢雾创始人余弦实测称，GPT-6.3 Astra 能力虽强，但在安全分析涉及源码时因安全限制过严经常拒答，反观 DeepSeek、Claude Opus/Fable 与 Gemini 表现更稳定实用。",
+    "author": "@evilcos",
+    "url": "https://x.com/evilcos/status/2135378057414471890",
+    "metrics": {
+      "likes": 106,
+      "reposts": 3,
+      "replies": 14,
+      "views": 19003,
+      "bookmarks": 19
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "隐私币 Zcash（$ZEC）大涨超 15%、一度突破 710 美元（早些时候突破 635 美元），起因是 Anthropic GitHub 仓库中由 Claude 撰写的后量子密码学研究笔记称 Zcash 密码学“可能是迄今部署过的最精密的密码学系统”。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135466955436065251",
+    "metrics": {
+      "likes": 1235,
+      "reposts": 137,
+      "replies": 140,
+      "views": 110846,
+      "bookmarks": 111
+    },
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135475831828877741"
+    ],
+    "why": "AI 顶级实验室对后量子密码学路线的技术背书直接点燃隐私币与抗量子叙事，带动相关资产剧烈重估。",
+    "verify": "对照 CryptoBriefing 报道及 @Cointelegraph 报道，确认 Anthropic 新仓库中确有 Claude 撰写的比特币与 Zcash 后量子路径研究笔记及该原话；具体盘中最高价（635 美元与 710 美元）因发帖时段不同有所差异。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "Vitalik Buterin 详述以太坊隐私账户抽象（Private AA / EIP-8288）的进阶优势：可彻底隐藏账户单签/多签策略、活跃签名人与抗量子算法，并实现守护者看不到资产的社交恢复。",
+    "author": "@VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2135393806660833338",
+    "metrics": {
+      "likes": 874,
+      "reposts": 109,
+      "replies": 110,
+      "views": 107436,
+      "bookmarks": 79
+    },
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135465575593718213"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "加密市场短线急拉，比特币突破 47,000 美元、以太坊重上 1,500 美元，60 分钟内约 1.1 亿美元杠杆空单遭强制平仓。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2135479184222769204",
+    "metrics": {
+      "likes": 960,
+      "reposts": 74,
+      "replies": 80,
+      "views": 73169,
+      "bookmarks": 28
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "美国 SEC 废除两项沿用数十年的股票交易规则，移除了一项关键监管障碍，有望让基于区块链的股票交易市场更容易与传统交易所展开竞争。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2135334638822305915",
+    "metrics": {
+      "likes": 426,
+      "reposts": 77,
+      "replies": 69,
+      "views": 46489,
+      "bookmarks": 31
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "以太坊二层网络 Starknet 提议为其 L1 引入比特币合并挖矿（merge-mined）工作量证明共识机制，目前治理投票已正式开启。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135405264845037585",
+    "metrics": {
+      "likes": 383,
+      "reposts": 56,
+      "replies": 44,
+      "views": 41020,
+      "bookmarks": 19
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "资管规模 2,440 亿美元的 VanEck 联合 Superstate 在以太坊推出代币化货币市场基金，面向稳定币发行方、金融科技与支付平台，提供每日派息且起投门槛低至 1,000 美元。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2135358174588715099",
+    "metrics": {
+      "likes": 156,
+      "reposts": 24,
+      "replies": 34,
+      "views": 35780,
+      "bookmarks": 17
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "summary": "Bitmine 联合 Anchorage、BitGo、BNY、Coinbase、Fireblocks 与 Kraken 成立“后量子机构联盟”，协调机构验证者节点升级以应对以太坊后量子迁移。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135420383872335939",
+    "metrics": {
+      "likes": 164,
+      "reposts": 16,
+      "replies": 32,
+      "views": 29207,
+      "bookmarks": 6
+    },
+    "extra_urls": [
+      "https://x.com/CoinDesk/status/2135375667525030047"
+    ],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "summary": "珠海宣布统筹千亿资源支持华发集团一个多月后，华发集团所持华发股份股票已全部遭司法冻结或标记，叠加法院轮候冻结累计比例高达 182.37%，凸显地方国企房企债务压力。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135384866321568050",
+    "metrics": {
+      "likes": 322,
+      "reposts": 38,
+      "replies": 23,
+      "views": 66579,
+      "bookmarks": 93
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ],
+    "why": "华发属于珠海老牌地方国企，在地方政府高调统筹资源兜底后仍出现全额及超额轮候冻结，是观察地方国企地产信用风险传导的重要风向标。",
+    "verify": "对照中财网 12 月 21 日转载的华发股份（600325）控股股东股份被司法冻结公告，确认控股股东所持股份遭冻结属实；帖中“累计比例 182.37%”及与千亿兜底时间线的关联分析来自该立场账号整理，需以交易所正式公告全文为准。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "summary": "《沙丘3》北京首映礼因戏服设计师称部分服装灵感源自达赖喇嘛而被取消，路透社记者在中国外交部例行记者会上追问该片是否会被禁映；该帖另称外交部官网随后删除了发言人批评达赖喇嘛的内容。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135264070047830408",
+    "metrics": {
+      "likes": 413,
+      "reposts": 25,
+      "replies": 37,
+      "views": 142012,
+      "bookmarks": 66
+    },
+    "extra_urls": [
+      "https://x.com/ChineseWSJ/status/2135359776821272633"
+    ],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "summary": "博主爆料称，在英伟达因出口管制审查暂停对华出货之际，英特尔私下向字节跳动、阿里与腾讯降价推销新款 AI 芯片 Crescent Island，并传拿到约 200 亿美元采购意向。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2135370524780122622",
+    "metrics": {
+      "likes": 170,
+      "reposts": 11,
+      "replies": 42,
+      "views": 46480,
+      "bookmarks": 30
+    },
+    "extra_urls": [],
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "summary": "据法新社 12 月 22 日引述消息人士称，79 岁的香港壹传媒创办人黎智英狱中健康恶化并已入住玛丽医院，港府拒绝透露其具体病情；网传急性肝衰竭抢救尚未获证实。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2135373606876242073",
+    "metrics": {
+      "likes": 76,
+      "reposts": 17,
+      "replies": 14,
+      "views": 19642,
+      "bookmarks": 4
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "summary": "《华尔街日报》中文网报道，中国持续扩大南极科考站布局，引发西方安全分析人士警惕，称部分科研设施具备潜在军事用途并构成地缘政治风险。",
+    "author": "@ChineseWSJ",
+    "url": "https://x.com/ChineseWSJ/status/2135367270750630344",
+    "metrics": {
+      "likes": 25,
+      "reposts": 3,
+      "replies": 27,
+      "views": 18971,
+      "bookmarks": 6
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "summary": "世界卫生组织 12 月 20 日通报，中国新疆乌鲁木齐首次发现 3 例中东呼吸综合征（MERS）病例，其中一名老年女性死亡、一人已康复、一人住院好转，感染来源尚不明确。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2135380349370892632",
+    "metrics": {
+      "likes": 27,
+      "reposts": 5,
+      "replies": 2,
+      "views": 10359,
+      "bookmarks": 7
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "summary": "SpaceX 发射塔机械臂“Mechazilla”首次成功捕获从轨道返程的星舰（Starship）飞船本体，完成人类史上首次整枚入轨火箭的完全回收，SpaceX 宣布星舰迈入“完全且快速可重复使用时代”。",
+    "author": "@SpaceX",
+    "url": "https://x.com/SpaceX/status/2135462114399494413",
+    "metrics": {
+      "likes": 53629,
+      "reposts": 9493,
+      "replies": 2249,
+      "views": 1741478,
+      "bookmarks": 2645
+    },
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2135462030257651810",
+      "https://x.com/Polymarket/status/2135463268378452185",
+      "https://x.com/visegrad24/status/2135474745395044505"
+    ],
+    "why": "超重助推器与入轨上面级双双实现发射塔捕获，意味着重型运载火箭进入真正意义上的全复用阶段，将重塑全球商业航天发射成本与深空探测节奏。",
+    "verify": "对照 @SpaceX 官方直播与推文及路透社报道《SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket》，完全核实星舰已在德州星舰基地完成首次入轨全回收；下一代在轨对接时间表等衍生预测仍属后续计划。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "summary": "马斯克称，Neuralink 视觉恢复产品 Blindsight 已在猴子身上运行 5 年、可帮助完全失明者恢复视力，目前已完成首次人体植入准备，正等待 FDA 批准。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135458251370356788",
+    "metrics": {
+      "likes": 3189,
+      "reposts": 391,
+      "replies": 54,
+      "views": 195018,
+      "bookmarks": 205
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "summary": "据彭博社报道，耐克（$NKE）在结束与杜兰特近 20 年合作次日，已内部讨论终止与勒布朗·詹姆斯的“终身合约”（涉及其参与 Futures Basketball League）；耐克各区域销售额均下滑，股价较历史高点已跌 83%。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2135463985864720628",
+    "metrics": {
+      "likes": 2575,
+      "reposts": 179,
+      "replies": 179,
+      "views": 313294,
+      "bookmarks": 194
+    },
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2135475552039645664"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "summary": "意大利宣布向乌克兰提供总值约 22 亿美元（20 亿欧元）的军援方案，其中包括 12 架欧洲台风（Eurofighter Typhoon）战斗机及其他武器装备，将显著增强乌军空中战力。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2135457500719964605",
+    "metrics": {
+      "likes": 2072,
+      "reposts": 187,
+      "replies": 50,
+      "views": 36165,
+      "bookmarks": 36
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "summary": "《纽约时报》引述美国官员报道，特朗普政府正加大对哈瓦那施压，加快制定针对古巴的潜在军事或秘密打击计划（含评估打击古巴无人机机队等目标），五角大楼正派遣数百名海军陆战队员和特种部队赴关塔那摩湾演习并加强侦察飞行。",
+    "author": "@nytimes",
+    "url": "https://x.com/nytimes/status/2135476725798830245",
+    "metrics": {
+      "likes": 272,
+      "reposts": 116,
+      "replies": 66,
+      "views": 61449,
+      "bookmarks": 40
+    },
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2135459608386826511",
+      "https://x.com/spectatorindex/status/2135459881838924221"
+    ],
+    "why": "美军若在西半球对古巴采取直接军事或秘密打击，将标志着拉美地缘局势重大升级，并可能迅速引发能源、航运及外交连锁反应。",
+    "verify": "对照《纽约时报》官方账号原帖及多家媒体转述，确认五角大楼向关塔那摩湾派兵演习及美方官员评估对古巴打击方案的报道属实；但目前尚停留在规划与威慑阶段，白宫与五角大楼是否已批准最终行动尚未获官方确认。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "summary": "据报特朗普自 6 月以来已向佛罗里达州额外拨付近 1 亿美元联邦援助，用于 2018 年迈克尔飓风灾后项目，引发美国国内对联邦救灾资金分配偏向性的讨论。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2135469674787647734",
+    "metrics": {
+      "likes": 414,
+      "reposts": 51,
+      "replies": 35,
+      "views": 86210,
+      "bookmarks": 22
+    },
+    "extra_urls": []
+  }
+]
