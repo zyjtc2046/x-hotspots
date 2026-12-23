@@ -1,0 +1,479 @@
+[
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "OpenAI 发布人类与邀请制 Voyager 计划新模型 GPT-Ada 协作完成的展示内容，引发全网高度关注，不到 4 小时浏览量突破 85.9 万。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2135793003688288338",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 9950,
+      "reposts": 695,
+      "replies": 865,
+      "views": 859019,
+      "bookmarks": 2263
+    },
+    "why": "GPT-Ada 是 OpenAI 面向精选企业推出的邀请制 Voyager 定制模型首秀，标志着前沿实验室正从通用大模型向深度定制化人机协作产品延伸。",
+    "verify": "对照 @OpenAI 官方账号原帖及 CIO、OpenAI Developer Community 报道，确认 Voyager 为邀请制企业定制 AI 计划、GPT-Ada 为其首发模型；视频展示的具体技术指标与基准评测尚未公开，待后续技术文档核实。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "OpenAI CEO Sam Altman 发长文称“模型已在重要方面比人类更聪明”，呼吁设立美国联邦 AI 监管机构，对前沿系统设定能力上限与安全论证门槛，并称未来或需限制 AI 相对人类的智力上限。",
+    "author": "@sama",
+    "url": "https://x.com/sama/status/2135841878721589325",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 4323,
+      "reposts": 433,
+      "replies": 1121,
+      "views": 296894,
+      "bookmarks": 1524
+    },
+    "why": "头部模型掌门人罕见主动呼吁联邦层面设立具备审查权与智力上限约束的监管机构，同时明确反对各州碎片化立法，直接影响 2027 年美国 AI 监管与合规走向。",
+    "verify": "对照 @sama 本人完整长文及 OfficeChai 报道核实了五项核心原则（聚焦头部少数公司、安全论证与审查权、智力上限、全国统一框架优于州法、牵头国际标准）；其所称“OpenAI 已主动大幅放缓能力提升速度”属公司单方表述，缺乏独立第三方审计核实。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "YC 孵化的美国 AI 科研公司 Antinuous 宣布与 Anthropic 解约并全面停用 Claude，公开指责其对大模型与生物研究设限及数据留存政策是在“试图垄断科学研究的未来”。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2135512486057259031",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1503,
+      "reposts": 165,
+      "replies": 98,
+      "views": 51475,
+      "bookmarks": 131
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "Google DeepMind 总结 2026 年 Antigravity 科研进展，展示其在论文分析、化学数据解码、潜在新药设计及人类 DNA 研究中的落地应用。",
+    "author": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2135813347052536029",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 931,
+      "reposts": 62,
+      "replies": 73,
+      "views": 50384,
+      "bookmarks": 156
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "Anthropic 公布与数学家 David Jordan 的合作成果，借助 AI 将原本在 Lean 中几乎空白的量子拓扑学（quantum topology）大规模形式化，形成高质量形式化数学库。",
+    "author": "@AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 373,
+      "reposts": 43,
+      "replies": 41,
+      "views": 27528,
+      "bookmarks": 100
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "将 DeepSeek Harness 移植至手机的 7 万 Star 开源项目 DSH-Go 作者 Chimney 的 GitHub 账号与仓库突发 404，本人称事前无警告邮件，疑似遭 GitHub 自动反垃圾系统误封。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2135736257842180314",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 344,
+      "reposts": 21,
+      "replies": 27,
+      "views": 42587,
+      "bookmarks": 43
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "summary": "TechCrunch 援引内部员工及两份独立嵌入式研究人员报告称，已上市的 Anthropic 内部日常运作已由数万个 AI Agent 承担，人类员工正努力追赶其运转节奏。",
+    "author": "@TechCrunch",
+    "url": "https://x.com/TechCrunch/status/2135810946337472975",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 31,
+      "reposts": 4,
+      "replies": 11,
+      "views": 18409,
+      "bookmarks": 12
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "summary": "Ripple 与 XRP Ledger 基金会宣布成功测试抗量子数字签名，目标在 2027 年实现 XRP Ledger 向抗量子安全架构的全面过渡，验证者投票预计即将启动。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2135780728264958302",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135782730457633109"
+    ],
+    "metrics": {
+      "likes": 5936,
+      "reposts": 938,
+      "replies": 233,
+      "views": 290598,
+      "bookmarks": 352
+    },
+    "why": "量子计算对公链椭圆曲线签名的潜在威胁正从远期讨论转向工程落地，主流公链率先将抗量子升级提前至 2027 年，将倒逼 BTC/ETH 等生态加快安全路线图。",
+    "verify": "对照 @WatcherGuru、@Cointelegraph 及 CoinDesk、XRPL 官方博客报道，核实 Ripple 与 XRP Ledger 基金会确实将抗量子防御列为 2027 年优先目标并完成签名测试；验证者正式投票时间表与主网激活节点尚未最终敲定。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "summary": "美国财政部正式敲定《GENIUS 法案》稳定币监管细则，为全美 50 州建立统一监管标准（覆盖发行量 100 亿美元以下的州级监管发行方，现有州持牌机构获最长 12 个月安全港）；OCC 同步考虑修订发行方需持有 12 个月运营费用的要求。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135832441046675591",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135837453311181305",
+      "https://x.com/Cointelegraph/status/2135767767055757525"
+    ],
+    "metrics": {
+      "likes": 617,
+      "reposts": 91,
+      "replies": 20,
+      "views": 26752,
+      "bookmarks": 27
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "summary": "乌克兰总统泽连斯基签署加密货币法案，允许乌克兰公民在未产生收益的情况下持有比特币及其他加密资产而无需申报（据 Unchained 报道，法案同时对加密获利设定 23% 税率或存量卖出 10% 优惠税率）。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135737565055492292",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 497,
+      "reposts": 58,
+      "replies": 51,
+      "views": 46452,
+      "bookmarks": 14
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "summary": "慢雾创始人余弦提醒，苹果 iOS 最新版 27.3.1 修复了一项高危无感 TLS 中间人攻击漏洞（可拦截并篡改 HTTPS 流量），建议加密资产持有者立即升级。",
+    "author": "@evilcos",
+    "url": "https://x.com/evilcos/status/2135744160011596198",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 101,
+      "reposts": 10,
+      "replies": 4,
+      "views": 20586,
+      "bookmarks": 51
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "summary": "12 月 23 日加密现货 ETF 资金流更新：比特币 ETF 单日净流出 3,241 BTC（约 1.53 亿美元），7 日累计净流出 6.34 亿美元；以太坊 ETF 单日净流出 17,315 ETH（约 2,626 万美元），但 7 日仍净流入 7,460 万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2135730997614539198",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 95,
+      "reposts": 8,
+      "replies": 39,
+      "views": 41872,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "summary": "链上监测显示，USDC Treasury 单笔新铸造 2.5 亿枚 USDC（约 2.5 亿美元），市场稳定币流动性持续补充。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2135796563565838677",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 133,
+      "reposts": 5,
+      "replies": 8,
+      "views": 43717,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "美国财政部长贝森特宣布，美中双方已同意将贸易休战协议再延长 6 个月至 2027 年 7 月 10 日，继续暂缓美方加征更高关税及中方稀土等反制措施。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2135847975675171054",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 126,
+      "reposts": 22,
+      "replies": 15,
+      "views": 35149,
+      "bookmarks": 16
+    },
+    "why": "美中贸易休战再延半年直接消除 2027 年上半年最大宏观尾部风险，对港股、A 股出海链及全球半导体与供应链预期构成重大利好。",
+    "verify": "对照 @DeItaone 快讯及彭博社、路透社、CNBC 12 月 23 日报道，核实美财长贝森特已确认美中达成将釜山贸易休战协议延长 6 个月至 2027 年 7 月 10 日的共识；中方商务部正式书面公告及具体细则待后续发布核实。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "北京税务部门发布公告公开点名 SOHO 中国联创潘张欣等 5 人，提醒其在 30 日内就离岸信托收益申报个人所得税，境外家族信托纳入中国税务监管引发全网热议。",
+    "author": "@_FORAB",
+    "url": "https://x.com/_FORAB/status/2135668033247146246",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 301,
+      "reposts": 24,
+      "replies": 67,
+      "views": 138263,
+      "bookmarks": 65
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "12 月 23 日晚，山西运城新绛县德鑫化工有限公司厂区发生爆炸，现场火势与浓烟较大，周边数公里震感明显、多栋建筑门窗被震碎；据澎湃新闻等媒体通报，目前已救出 9 人，事故原因正在进一步核查。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135769569176543244",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2135766271534711127"
+    ],
+    "metrics": {
+      "likes": 286,
+      "reposts": 26,
+      "replies": 20,
+      "views": 48418,
+      "bookmarks": 51
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "平安夜前夕，重庆观音桥北城天街连夜拆除巨型水晶圣诞树，商场公告称系“设备损耗与故障”，引发网友关于是否针对“洋节”的广泛讨论。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135747254317363439",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2135820238801305796"
+    ],
+    "metrics": {
+      "likes": 254,
+      "reposts": 25,
+      "replies": 26,
+      "views": 54757,
+      "bookmarks": 40
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "中国时隔 11 年再现中东呼吸综合征（MERS）病例，世卫组织称 3 名患者间无流行病学关联，且似乎与出境史无关，引发国内外公共卫生专家关注。",
+    "author": "@nytchinese",
+    "url": "https://x.com/nytchinese/status/2135563451057770518",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 130,
+      "reposts": 11,
+      "replies": 29,
+      "views": 102191,
+      "bookmarks": 37
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "中国、欧盟与日本罕见一致反对美国国会最新芯片出口限制法案，外界担忧该法案不仅可能冲击美中贸易休战，也将使欧洲和日本半导体企业陷入夹缝。",
+    "author": "@nytchinese",
+    "url": "https://x.com/nytchinese/status/2135536080053276760",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 145,
+      "reposts": 15,
+      "replies": 40,
+      "views": 82572,
+      "bookmarks": 39
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "浙江舟山嵊泗县联合阿里巴巴将当地传统渔岛打造成国内首个“词元自由岛”，向长期旅居岛上的数字游民与创业者每人每年免费提供约 10 亿个 AI 词元。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2135684619542348189",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 74,
+      "reposts": 3,
+      "replies": 25,
+      "views": 46782,
+      "bookmarks": 26
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "summary": "《华尔街日报》报道，一名旧金山初创公司创始人通过服务器日志位置代码，称阿里巴巴疑似在内蒙古乌兰察布一处数据中心运行受出口管制的英伟达高端芯片。",
+    "author": "@ChineseWSJ",
+    "url": "https://x.com/ChineseWSJ/status/2135722174937772452",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 102,
+      "reposts": 30,
+      "replies": 13,
+      "views": 33464,
+      "bookmarks": 21
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基宣布，俄乌三阶段节日停火的第一阶段（圣诞节 48 小时停火）定于基辅时间 12 月 23 日 23:00 启动，后续还将覆盖新年与东正教圣诞节；而就在停火生效前夕，俄军发动了今年最大规模空袭之一。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2135828517015241108",
+    "extra_urls": [
+      "https://x.com/ZelenskyyUa/status/2135825600254247374"
+    ],
+    "metrics": {
+      "likes": 3756,
+      "reposts": 690,
+      "replies": 262,
+      "views": 103127,
+      "bookmarks": 54
+    },
+    "why": "这是俄乌冲突中罕见覆盖圣诞、新年与东正教圣诞的三阶段 48 小时停火安排，其能否真正落地将直接检验双方在 2027 年初走向实质谈判的意愿。",
+    "verify": "对照 @ZelenskyyUa 官方发布帖及 BBC News、RBC-Ukraine 报道，核实俄乌圣诞两天停火期已启动、停火前俄军空袭致乌克兰至少 14 人遇难；停火生效后前线双方是否严格遵守、有无零星交火尚待 48 小时观察核实。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "马斯克旗下 SpaceX（$SPCX）完成星舰首次火箭“双回收”后，交易开盘前 30 分钟大涨 5.50%，股价重回 155 美元上方。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2135754175007150139",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 4249,
+      "reposts": 340,
+      "replies": 179,
+      "views": 238651,
+      "bookmarks": 69
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "美国公开股票市场总市值攀升至 76.3 万亿美元，规模接近欧洲发达市场以及中国内地与香港股市总和的近 4 倍。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2135567485671751917",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1740,
+      "reposts": 208,
+      "replies": 184,
+      "views": 205662,
+      "bookmarks": 237
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "快讯称阿根廷经济正式步入衰退（同期半岛电视台报道阿根廷批准税收减免以吸引 AI 数据中心投资）。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135839691886977155",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 655,
+      "reposts": 167,
+      "replies": 65,
+      "views": 77108,
+      "bookmarks": 33
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "美国得克萨斯州议员提出法案，拟立法禁止人工智能结婚、拥有财产、担任企业高管职务或提起诉讼。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135826862412877912",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 627,
+      "reposts": 81,
+      "replies": 41,
+      "views": 82920,
+      "bookmarks": 42
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "受 AI 概念股大涨带动，纳斯达克 100 指数收涨 1.1%，标普 500 指数创 12 月 3 日以来收盘新高，美股单日市值增加 7,000 亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2135844027501056008",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 637,
+      "reposts": 52,
+      "replies": 35,
+      "views": 55511,
+      "bookmarks": 11
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "summary": "美国联邦法官叫停特朗普政府驱逐 4,400 余名未获绿卡索马里难民的计划。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135826876916707800",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 298,
+      "reposts": 41,
+      "replies": 89,
+      "views": 41405,
+      "bookmarks": 22
+    },
+    "tags": [
+      "待核实"
+    ]
+  }
+]
