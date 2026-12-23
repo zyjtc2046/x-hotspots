@@ -469,5 +469,222 @@
       "bookmarks": 22
     },
     "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "OpenAI 展示 Voyager 计划首个模型 GPT-Ada，称其在游戏开发领域达到世界级水平；团队仅用两周便借助 GPT-Ada 开发出两款游戏，大幅加快原型制作与并行创意探索节奏。",
+    "author": "@OpenAI",
+    "url": "https://x.com/OpenAI/status/2135495906405532006",
+    "metrics": {
+      "likes": 5943,
+      "reposts": 353,
+      "replies": 528,
+      "views": 465715,
+      "bookmarks": 1165
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ],
+    "why": "OpenAI 通过 Voyager 计划将前沿模型切入完整游戏开发流程，意味着 AI 正从代码片段补全走向端到端复杂软件原型交付，直接压缩研发周期与试错成本。",
+    "verify": "@OpenAI 官方账号于北京时间 12 月 23 日 06:01 正式发布该消息，并获多家科技媒体跟进；目前公开的是 OpenAI 内部两周原型案例，对外开放节奏及复杂商业游戏工程能力仍待观察。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "AI 安全评估机构 METR 发布对 Anthropic 的安全报告：一方面未发现新的重大安全事故且明显违规率下降，另一方面对前沿模型能力提升后更难检测隐蔽失对齐（misalignment）表达强烈担忧；马斯克转发评论称“听起来人类并未完全掌控 Anthropic 的 AI”。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2135565265874178457",
+    "metrics": {
+      "likes": 2237,
+      "reposts": 186,
+      "replies": 196,
+      "views": 149033,
+      "bookmarks": 101
+    },
+    "extra_urls": [
+      "https://x.com/elonmusk/status/2135562065960137127",
+      "https://x.com/emollick/status/2135579522304991563"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "宝玉推荐前 Vercel 产品副总裁、前 Cursor 产品负责人、现 SpaceX 参与搭建 Grok Bot 的 Lee Robinson 在斯坦福 CS146S 的 45 分钟讲座，系统拆解可连续工作数周甚至数月的常驻型 AI 智能体设计思路。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2135489243652686265",
+    "metrics": {
+      "likes": 357,
+      "reposts": 68,
+      "replies": 101,
+      "views": 28521,
+      "bookmarks": 670
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "针对早报已报的 Anthropic GitHub 密码学研究笔记引发的加密市场情绪，以太坊联合创始人 Vitalik Buterin 发文降温，称不必对其中的混淆协议过于兴奋，直言其规模“天文级（galactic）”，远超当前实用边界。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135537941090820478",
+    "metrics": {
+      "likes": 370,
+      "reposts": 23,
+      "replies": 19,
+      "views": 41164,
+      "bookmarks": 30
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "Robinhood 宣布计划在 2027 年底前实现平台上所有加密货币的全面抗量子防护，并将于 2027 年第一季度率先为比特币（BTC）和以太坊（ETH）上线额外安全保护措施。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135541145010634968",
+    "metrics": {
+      "likes": 281,
+      "reposts": 40,
+      "replies": 44,
+      "views": 27964,
+      "bookmarks": 9
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "据《南华早报》12 月 22 日独家专访，国台办原副主任、现任海协会副会长孙亚夫表示，其个人主张两岸统一后不应允许主张“台独”的政党继续存在、不得允许“台独”人士竞选公职，并称应吸取香港国安立法的教训。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135571096544145734",
+    "metrics": {
+      "likes": 111,
+      "reposts": 9,
+      "replies": 33,
+      "views": 21172,
+      "bookmarks": 9
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "中国半导体行业协会 12 月 22 日就美国国会《出口管制现代化法案》（S.6088）发表声明，称法案将冲击全球产业链，建议必要时采取精准反制并重审美国芯片进口关税，呼吁业界“丢掉幻想、团结奋进”；该帖另称声明发布不久后被从官网撤下，原因不明。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135591225956896916",
+    "metrics": {
+      "likes": 16,
+      "reposts": 1,
+      "replies": 2,
+      "views": 4780,
+      "bookmarks": 4
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "美国检方 12 月 22 日宣布，37 岁福建籍男子 Su Yuanmiao（音译：苏元苗）已从日本引渡抵美，被控在缅甸 KK 园区、顺达园区等地主导针对美国受害者的加密货币投资诈骗及共谋洗钱，涉人口贩运与强迫劳动。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135581159484510388",
+    "metrics": {
+      "likes": 89,
+      "reposts": 13,
+      "replies": 12,
+      "views": 15182,
+      "bookmarks": 17
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "苹果（$AAPL）警告称，黑客可能已在一次“极其复杂的攻击”中利用了某项 iPhone 安全漏洞。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2135546806272680369",
+    "metrics": {
+      "likes": 1976,
+      "reposts": 258,
+      "replies": 171,
+      "views": 351721,
+      "bookmarks": 207
+    },
+    "extra_urls": [],
+    "why": "苹果罕见将漏洞利用定性为“极其复杂的攻击”，表明移动端零日漏洞正被高阶攻击者用于实战，对个人隐私和加密资产持有者的终端安全构成直接风险，iPhone 用户需及时关注系统更新。",
+    "verify": "路透社（Reuters）已同步报道证实苹果披露该安全漏洞可能在“极其复杂的攻击”中被利用；具体受影响机型、系统版本及补丁细节以苹果官方安全公告为准。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "好莱坞传奇影星、奥斯卡获奖导演克林特·伊斯特伍德（Clint Eastwood）12 月 22 日在加州卡梅尔牧场因自然原因去世，享年 96 岁。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2135552998114042248",
+    "metrics": {
+      "likes": 6831,
+      "reposts": 1003,
+      "replies": 180,
+      "views": 345460,
+      "bookmarks": 197
+    },
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2135589272132436013"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "美国 11 月计算机、外设及半导体进口价格指数同比大涨 31.1%，创 1990 年代有记录以来最大同比涨幅，且连续第 3 个月同比超 20%、连续 13 个月环比上涨；其中半导体进口价格同比涨 20.8%，凸显 AI 算力热潮推高硬件成本。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2135555043671540001",
+    "metrics": {
+      "likes": 459,
+      "reposts": 62,
+      "replies": 80,
+      "views": 87140,
+      "bookmarks": 49
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "乌克兰总统泽连斯基透露，在与美国总统特朗普通话后，乌克兰将很快收到一批美制防空导弹。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135542404153544821",
+    "metrics": {
+      "likes": 448,
+      "reposts": 55,
+      "replies": 33,
+      "views": 30820,
+      "bookmarks": 16
+    },
+    "extra_urls": []
   }
 ]

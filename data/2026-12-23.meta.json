@@ -2,5 +2,14 @@
   "window": "2026-12-22 05:28 ~ 2026-12-23 05:28 (北京时间)",
   "queries": 18,
   "ok": 18,
-  "failed": []
+  "failed": [],
+  "editions": {
+    "午报": {
+      "window": "北京时间 2026-12-23 05:30 — 12:32（UTC 2026-12-22T21:30Z — 2026-12-23T04:32Z）",
+      "queries": 12,
+      "ok": 12,
+      "failed": [],
+      "note": "轻量午报；search_posts_all×12（AI 英文大号/中文 KOL/中英文关键词、Crypto 大号/关键词、国际媒体/观察号/中英文关键词、国内大号/关键词），relevancy 排序，max_results=25，排除转发与回复，不翻页。12 次全部成功、无失败、无重试、无限流。另用网页检索核验 OpenAI GPT-Ada、METR Anthropic 报告、苹果 iPhone 安全漏洞、伊斯特伍德去世、美半导体进口价格、泽连斯基防空导弹、Robinhood 抗量子计划、中半协声明，不占 X 额度。已与今日早报 27 条去重（Figure AI、OpenAI 金融/安全论证、Anthropic 密码学笔记与 ZEC 涨势本身等不再重复，仅收录 Vitalik 降温回应等实质新进展）。共追加 12 条。"
+    }
+  }
 }
