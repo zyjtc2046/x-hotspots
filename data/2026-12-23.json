@@ -686,5 +686,239 @@
       "bookmarks": 16
     },
     "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "《纽约时报》报道，马斯克旗下 SpaceX（$SPCX）预计 2027 年将采购约 2,500 亿美元英伟达（$NVDA）芯片，约占英伟达 7,000 亿美元预期年销售额的 35%–36%，且英伟达向其提供了高额返点与加急维修支持。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2135686379287830668",
+    "metrics": {
+      "likes": 555,
+      "reposts": 73,
+      "replies": 58,
+      "views": 73529,
+      "bookmarks": 57
+    },
+    "extra_urls": [
+      "https://x.com/WatcherGuru/status/2135690779767210350"
+    ],
+    "tags": [
+      "值得收藏",
+      "价值观察"
+    ],
+    "why": "单一客户年采购额达 2,500 亿美元、占英伟达预期总营收超三分之一，既说明马斯克系算力扩张已迈入前所未有的资本开支量级，也凸显英伟达头部客户集中度与供应链深度绑定。",
+    "verify": "源自《纽约时报》12 月 23 日报道，获 @DeItaone、@WatcherGuru 及多家财经科技媒体交叉印证；具体交付与确认节奏仍受 2027 年产能与实际履约情况影响。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "宝玉讨论 AI 编程中“底层模型与外围 Harness（脚手架）”孰轻孰重：以 Codex 与 Antigravity 对比，认为核心仍是模型能力——Codex 交互设计优秀但模型落伍时难留用户，Antigravity 体验粗糙却能靠 Gemini 模型升级赢得接受度。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2135676036016669092",
+    "metrics": {
+      "likes": 130,
+      "reposts": 5,
+      "replies": 83,
+      "views": 22464,
+      "bookmarks": 22
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "整理图灵奖得主 Yann LeCun 在 MAIN Conference 最新发言：机器终将超越人类但绝非明年或五年内，目前仍缺多项底层概念突破；直言硅谷把 AGI 时间表压缩至明年更多是服务万亿美元级估值与 IPO 融资叙事。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2135603277429670390",
+    "metrics": {
+      "likes": 50,
+      "reposts": 10,
+      "replies": 14,
+      "views": 9963,
+      "bookmarks": 38
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏",
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "Coinbase CEO Brian Armstrong 分享内部全员会片段回应近期加密市场对量子计算与密码学的恐慌：核心结论是“暂无迫在眉睫的威胁”，但行业仍须以紧迫感推进抗量子升级，Coinbase 正按此执行。",
+    "author": "@brian_armstrong",
+    "url": "https://x.com/brian_armstrong/status/2135640727719739420",
+    "metrics": {
+      "likes": 310,
+      "reposts": 38,
+      "replies": 88,
+      "views": 37905,
+      "bookmarks": 74
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "狗狗币（Dogecoin）官方发布安全警报，称第三方跨链桥 DOGE(.)GAY 遭黑客攻击（据 The Block 涉案约 500 万美元），呼吁用户勿向非官方服务转账，并重申 Dogecoin 并无官方以太坊跨链桥。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135669483721089117",
+    "metrics": {
+      "likes": 154,
+      "reposts": 21,
+      "replies": 35,
+      "views": 32741,
+      "bookmarks": 9
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "据 SoSoValue 数据，美东时间 12 月 22 日比特币现货 ETF 总净流出 7,738 万美元（Bitwise BITB 净流出 4,501 万美元居首），以太坊现货 ETF 总净流出 3,250 万美元（贝莱德 ETHA 领跌）。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2135650323952026026",
+    "metrics": {
+      "likes": 37,
+      "reposts": 4,
+      "replies": 25,
+      "views": 12672,
+      "bookmarks": 2
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "路透社独家报道，若特朗普签署美国国会最新 AI 芯片出口管制法案，中国正考虑出台更广泛的稀土出口限制措施，甚至不排除实施全面出口禁令。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2135687521656877238",
+    "metrics": {
+      "likes": 176,
+      "reposts": 32,
+      "replies": 26,
+      "views": 60126,
+      "bookmarks": 25
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "《沙丘3》在华风波出现新动向：据《联合早报》报道，在首映礼及点映活动相继取消之际，央视电影频道节目表显示将于 12 月 26 日晚分上下两部播出《沙丘》第一部并于次日下午重播。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135681823065948193",
+    "metrics": {
+      "likes": 68,
+      "reposts": 1,
+      "replies": 11,
+      "views": 18242,
+      "bookmarks": 7
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "黎智英传出狱中紧急送医引发英国政界反应：英国反对派保守党影子外交大臣卡恩斯（Alicia Kearns）敦促英国政府在黎智英获释回英前，取消中国总理李强的访英行程。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2135676347926069562",
+    "metrics": {
+      "likes": 32,
+      "reposts": 5,
+      "replies": 12,
+      "views": 4632,
+      "bookmarks": 0
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "加拿大政府呼吁民众储备应急现金防范 AI 网络攻击数日后，部分加拿大银行网点出现现钞告急；同期澳大利亚、瑞士、日本政府机构亦在圣诞期间限制部分在线服务以防 AI 驱动的黑客攻击。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2135596505134154106",
+    "metrics": {
+      "likes": 3731,
+      "reposts": 534,
+      "replies": 289,
+      "views": 323031,
+      "bookmarks": 278
+    },
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135622025213567461",
+      "https://x.com/bbcchinese/status/2135676848075882594"
+    ],
+    "tags": [
+      "值得收藏"
+    ],
+    "why": "AI 网络攻击风险正从安全圈外溢到实体金融与国家级公共服务——应急现金指引直接触发局部取现潮，多国政府节日主动缩减在线服务，意味着 AI 安全已演变为现实金融与社会韧性考验。",
+    "verify": "Global News、Yahoo News Canada 及 BBC 中文已证实加拿大应急指引引发局部网点现金短缺；《卫报》证实澳大利亚税务局（ATO）等机构圣诞期间关闭部分在线服务。属局部短期取现需求激增，非系统性银行挤兑。"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "特朗普接受《华尔街日报》采访时反对对华实施广泛 AI 芯片出口限制，主张美国应仅限制英伟达 Blackwell 及未来顶级 AI 芯片，同时允许其他半导体产品继续对华销售。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2135686950996652134",
+    "metrics": {
+      "likes": 209,
+      "reposts": 27,
+      "replies": 19,
+      "views": 58922,
+      "bookmarks": 24
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "德国再挫败一起疑似俄罗斯破坏袭击：两名拉脱维亚籍男子抵德后被捕，涉嫌策划对巴登-符腾堡州一家生产拦截器用涡轮机的企业实施纵火袭击。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2135687809591636194",
+    "metrics": {
+      "likes": 198,
+      "reposts": 45,
+      "replies": 8,
+      "views": 13236,
+      "bookmarks": 10
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
   }
 ]
