@@ -1,0 +1,383 @@
+[
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "summary": "OpenAI 被曝正为与前苹果首席设计师 Jony Ive 联合打造的神秘 AI 硬件筹备线下实体零售布局，两则新招聘启事明确提及“OpenAI 自营体验空间”与第三方门店渠道，最高岗位年薪达 42.3 万美元外加股权。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2136186195633991885",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 513,
+      "reposts": 22,
+      "replies": 58,
+      "views": 115203,
+      "bookmarks": 79
+    },
+    "why": "标志 OpenAI 从纯软件大模型迈向消费级硬件与线下渠道闭环，直接对标苹果生态入口。",
+    "verify": "已对照 Business Insider（2026-12-24 报道）与 Yahoo Tech 核实招聘启事及 42.3 万美元薪酬区间属实；但硬件形态、发售时间及是否最终落地门店 OpenAI 尚未官方宣布。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "summary": "Google DeepMind 展示用 Gemini Helium 模型配合 Google Antigravity 全新“人机交互（HRI）”插件，实时将音乐节拍转化为四台微型机器人的同步圣诞舞蹈动作。",
+    "author": "@GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 609,
+      "reposts": 44,
+      "replies": 133,
+      "views": 47376,
+      "bookmarks": 64
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 实测 Astra 6.3 的真实数据分析与可视化能力：模型自主分析超 2.28 亿条美国道路数据后，仅凭俄亥俄州道路走向便精准还原出美国独立战争后弗吉尼亚州向老兵授地的历史边界。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2136151116970971512",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 410,
+      "reposts": 25,
+      "replies": 93,
+      "views": 24445,
+      "bookmarks": 125
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "summary": "数据统计显示 AI 资本开支（CapEx）相关股票已占台湾股市总市值的 85%，居全球主要市场之首，韩国（65%）与荷兰（53%）分列二三位，美国为 34%，全球 MSCI ACWI 指数中占比约 30%。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2136185542198890970",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 281,
+      "reposts": 20,
+      "replies": 54,
+      "views": 77362,
+      "bookmarks": 38
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "summary": "中文圈围绕“全球最强前十大 AI 大模型已无中国模型上榜”引发热议，博主称 GPT、Claude、Gemini、Grok、Muse 在部分榜单包揽前 20，评论区就评测口径与国产算力瓶颈展开激烈争论（未注明具体榜单来源，属观点讨论）。",
+    "author": "@KyxBtc",
+    "url": "https://x.com/KyxBtc/status/2135975439785226659",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 108,
+      "reposts": 2,
+      "replies": 145,
+      "views": 61769,
+      "bookmarks": 16
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "summary": "中文 AI 博主年终复盘 2026 年 AI 工具演进：指出上半年行业拼单轮出图与写代码炫技，下半年真正好用的产品转向“工程封装”，这正是此前 AI 做小工具总卡在“能看不能玩”半成品的核心症结。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2136059204788166757",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 63,
+      "reposts": 9,
+      "replies": 74,
+      "views": 3362,
+      "bookmarks": 22
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "summary": "跨链协议 Butter Network 遭黑客利用旧路由合约漏洞攻击，目前已致约 179 个钱包损失约 280 万至 300 万美元；安全机构与项目方紧急提醒曾授权过 0xEE030ec6F4307411607E55aCD08e628Ae6655B86 合约的用户立即跨链撤销授权。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136100476357947706",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2136099711970877715"
+    ],
+    "metrics": {
+      "likes": 86,
+      "reposts": 16,
+      "replies": 19,
+      "views": 69627,
+      "bookmarks": 19
+    },
+    "why": "属于仍在影响多链授权用户的实发安全事故，持有相关交互记录的散户若不及时撤销授权面临资产被持续划转风险。",
+    "verify": "已对照 Unchained、Crypto Briefing 与 Blockaid 警报核实，确认攻击发生于多条链的旧路由合约且损失在 280 万至 300 万美元以上、官方已呼吁撤权；最终精确损失与资金追回进展待项目方事后审计。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "summary": "Cointelegraph 盘点 2010–2026 年历年平安夜比特币价格走势：2024 年 98,676 美元、2025 年 87,612 美元，2026 年平安夜回落至 48,513 美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136129945139134660",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 333,
+      "reposts": 35,
+      "replies": 76,
+      "views": 48524,
+      "bookmarks": 31
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "summary": "链上监测显示，USDC Treasury 再度单笔新铸造 2.5 亿枚 USDC（约 2.50 亿美元），连续两日向市场补充稳定币流动性。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2136103972574310447",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 201,
+      "reposts": 16,
+      "replies": 13,
+      "views": 55270,
+      "bookmarks": 2
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "summary": "曾在 Hyperliquid 累计获利超 4,100 万美元、胜率逾 90% 的“聪明钱”地址 58bro.eth 从币安提出 2,000 枚 ETH（约 311 万美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136106637203222925",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 199,
+      "reposts": 10,
+      "replies": 39,
+      "views": 45616,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "summary": "据 CryptoQuant 数据，币安已将 50.6 万枚 BTC 迁移至新地址以应对量子计算潜在威胁，使其公钥暴露比例从 81% 大幅降至 21%。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136190313106382933",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 193,
+      "reposts": 20,
+      "replies": 41,
+      "views": 25029,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "summary": "上海市交通委回应出租车与网约车新政引发的打车难问题时称“改革阵痛期给市民带来的不便，恳请大家谅解”，相关表态在社交平台引发网友广泛吐槽与讨论。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136129783155290190",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 462,
+      "reposts": 25,
+      "replies": 42,
+      "views": 101694,
+      "bookmarks": 78
+    },
+    "why": "上海作为一线城市推进出租车与网约车合规改革，其出行供给短期承压与官方沟通方式直接牵动民生体感与同类城市政策风向。",
+    "verify": "已对照澎湃新闻与腾讯新闻（2026-12-23/24 报道）核实，上海市交通委确曾作出“改革处于阵痛期，恳请大家予以谅解”的表态，并正推出就近派单等调整措施；原帖所引部分网友吐槽截图属舆论情绪呈现。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "summary": "英国首相安迪·伯纳姆（Andy Burnham）在播客中透露，上周迈阿密 G20 峰会期间听取中方介绍五年规划后称赞中国“方向清晰”，并当面表示“我们正在努力赶上你们”，遭英国反对党嘲讽为“曼彻斯特的毛泽东”。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136114696419987870",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 318,
+      "reposts": 22,
+      "replies": 41,
+      "views": 80089,
+      "bookmarks": 58
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "summary": "美国众议院中国问题特设委员会主席约翰·穆勒纳尔（John Moolenaar）发布圣诞视频，向中国基督徒致意。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2136139844669657346",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 255,
+      "reposts": 54,
+      "replies": 13,
+      "views": 9699,
+      "bookmarks": 24
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "summary": "一名被控领导缅甸大型电诈窝点、涉劫持逾万名工作人员并诈骗美国人的中国籍嫌疑人从日本被引渡至美国受审，FBI 称其为美方追捕的“高价值目标”。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2136138746320027977",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 43,
+      "reposts": 6,
+      "replies": 0,
+      "views": 8846,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "summary": "中国国防部长董军 12 月 24 日在京会见来访的沙特国防大臣哈立德亲王，双方表示将加强两军战略沟通与务实合作（同期国家副主席韩正亦予会见）。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2136122288021856488",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 15,
+      "reposts": 0,
+      "replies": 0,
+      "views": 8748,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "美国总统特朗普表态称，尽管存在疑虑，仍将签署国会两院一致通过的 AI 芯片出口管制法案使其正式成为法律，恐为刚刚延期半年的美中贸易休战再添变数。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136170621805699224",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2136173475756966372"
+    ],
+    "metrics": {
+      "likes": 814,
+      "reposts": 77,
+      "replies": 34,
+      "views": 123788,
+      "bookmarks": 27
+    },
+    "why": "该法案将直接收紧对华高端 AI 芯片出口管制，不仅冲击英伟达等美股算力板块，也可能动摇美中刚达成的 6 个月贸易休战协议。",
+    "verify": "已对照 Reuters、CNN、CBS News 与 Axios（2026-12-24 报道）核实特朗普已明确表态将签署该芯片出口管制法案；具体签署时间、豁免条款及中方反制措施尚待落地公布。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "特朗普新农业法案允许美国奶酪厂商在海外市场使用“帕玛森（parmesan）”“菲达（feta）”“戈贡佐拉（gorgonzola）”等名称进行营销，直接挑战欧盟对地理标志食品名称的保护规则。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136157957742264524",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1783,
+      "reposts": 120,
+      "replies": 240,
+      "views": 224563,
+      "bookmarks": 227
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "标普 500 指数创 11 月 13 日以来收盘新高，较 12 月 16 日低点反弹 8%，7 个交易日内市值累计增加超 5 万亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2136161364934525027",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1995,
+      "reposts": 166,
+      "replies": 105,
+      "views": 135203,
+      "bookmarks": 50
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "英国同时打两份工的劳动者人数升至 140 万人，创 1992 年有记录以来新高。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136168983745401280",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1529,
+      "reposts": 196,
+      "replies": 46,
+      "views": 122249,
+      "bookmarks": 76
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "黎巴嫩贝鲁特烈士广场圣诞树遭真主党成员焚毁仅一天后，当地基督徒群体已重新竖起圣诞树。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2136180019789701485",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1159,
+      "reposts": 200,
+      "replies": 27,
+      "views": 29543,
+      "bookmarks": 34
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "芬兰空军 F/A-18“大黄蜂”战机在芬兰中部上空击落一架自俄罗斯东部边境越境的疑似无人机或飞行物，官方称系芬兰防空力量首次实战开火拦截。",
+    "author": "@MotionMediaLab",
+    "url": "https://x.com/MotionMediaLab/status/2135895786730758367",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1096,
+      "reposts": 126,
+      "replies": 11,
+      "views": 43119,
+      "bookmarks": 176
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "summary": "加州州长加文·纽森（Gavin Newsom）表态称治理加州是入主白宫的“最佳训练场”，为 2028 年总统大选造势，预测市场给出其赢得民主党提名的概率为 14%。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136167570298253507",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 243,
+      "reposts": 26,
+      "replies": 121,
+      "views": 108016,
+      "bookmarks": 14
+    }
+  }
+]
