@@ -698,5 +698,228 @@
     "tags": [
       "价值观察"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "安全研究者公开点名 Anthropic：2 周前通过指定渠道 HackerOne 提交沙盒逃逸漏洞后一直石沉大海，转走企业客服也疑似仅由名为“Tiffany”的 Claude 机器人反复敷衍，至今未获修复也无人工介入迹象。",
+    "author": "@IsaacKing314",
+    "url": "https://x.com/IsaacKing314/status/2135961900412448821",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1166,
+      "reposts": 54,
+      "replies": 33,
+      "views": 44160,
+      "bookmarks": 181
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "MiniMax 团队成员公开 Always-On AI 工作管家 Bunny 的四大底层机制：Inbox/Outbox 事件驱动常驻底座、异步软线压缩与持久状态层解耦、协调模型与两步交付验收，以及克制的主动性（收藏数高于点赞数）。",
+    "author": "@Shijie_MiniMax",
+    "url": "https://x.com/Shijie_MiniMax/status/2135958034560291222",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 379,
+      "reposts": 36,
+      "replies": 66,
+      "views": 26830,
+      "bookmarks": 416
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "谷歌官方释出 70 条 AI 提示词与隐藏用法指南引发热传，中文博主分享“让最懂你的 AI 通读原文并按个人习惯提炼 5–8 个可复制模板”的元提示词用法，半天阅读破百万、收藏逾 4,400。",
+    "author": "@jackluos3lpo",
+    "url": "https://x.com/jackluos3lpo/status/2135961669830590591",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2840,
+      "reposts": 224,
+      "replies": 58,
+      "views": 1051816,
+      "bookmarks": 4445
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "俄罗斯最大银行 Sberbank（俄罗斯联邦储蓄银行）正式在其手机银行 App 与网页端上线比特币（BTC）和以太坊（ETH）卢布交易，并计划 2027 年初支持 USDT。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2135997251562389987",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1815,
+      "reposts": 204,
+      "replies": 179,
+      "views": 188700,
+      "bookmarks": 68
+    },
+    "why": "拥有约 1.11 亿零售客户的俄罗斯最大商业银行将加密现货交易直接接入主流银行 App，标志着大型主权经济体在制裁环境下加速将加密资产纳入日常零售金融基础设施。",
+    "verify": "已交叉核验 CryptoBriefing、Odaily 及多家财经媒体 12 月 24 日报道，确认 Sberbank 已在 Android 端和网页端开放 BTC/ETH 交易、计划 2027 年初接入 USDT，但面向零售客户附带一定合规限制条件。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "以太坊基金会正式推出研究基准 EthBench，覆盖 Geth、Prysm 等五大核心客户端共 195 项定制协议任务，首批对 17 款主流 AI 模型进行实战评测，并计划后续扩展至抗量子升级领域。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135978799690813599",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 248,
+      "reposts": 27,
+      "replies": 59,
+      "views": 33097,
+      "bookmarks": 10
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "《金融时报》报道称，特朗普家族关联的加密货币项目今年市值累计蒸发约 85 亿美元，其中旗舰代币 $WLFI 年内跌幅高达 95%。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2135988713385521232",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 158,
+      "reposts": 14,
+      "replies": 41,
+      "views": 32450,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "新华财经披露，珠海最大国企华发集团债务危机引发的信用担忧正向江苏、浙江、山东等经济大省国企外溢，部分最高信用评级企业发债遇阻（华发近日虽将 110 亿元股东借款转永续债并兑付 35 亿公开债，但三笔境外债停牌、非标逾期警报未除）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136029111235813675",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 191,
+      "reposts": 24,
+      "replies": 18,
+      "views": 36755,
+      "bookmarks": 66
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "《人民日报》刊文《警惕！所谓“经济寒冬论”是流感病毒》，批评部分美西方媒体与国内自媒体借经济“体感温差”夸大困难、贩卖焦虑，称其意在削弱发展信心与民众信任。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136024111327428760",
+    "extra_urls": [
+      "https://x.com/zaobaosg/status/2136032068815462565"
+    ],
+    "metrics": {
+      "likes": 346,
+      "reposts": 21,
+      "replies": 102,
+      "views": 65842,
+      "bookmarks": 74
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "继重庆观音桥之后，多城平安夜拆圣诞树潮持续蔓延：上海万象城/K11/虹桥天街、深圳万象天地及西安海德小镇等地接连提前拆除圣诞树或取消平安夜与跨年倒计时活动。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136014011686596814",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2136054312010699224",
+      "https://x.com/whyyoutouzhele/status/2136049243777593363"
+    ],
+    "metrics": {
+      "likes": 430,
+      "reposts": 33,
+      "replies": 53,
+      "views": 65123,
+      "bookmarks": 55
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "路透社报道，中国在台湾以东海域启动海上执法行动，台海巡署随即派出 5 艘船舰对 4 艘中方船只实施跟监。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2135986380912173090",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 383,
+      "reposts": 153,
+      "replies": 29,
+      "views": 326496,
+      "bookmarks": 115
+    },
+    "why": "中美刚宣布延长贸易休战 6 个月，北京即针对日菲海上划界谈判动向在台湾以东海域展开海上执法与管辖宣示，表明台海及第一岛链安全博弈并未因经贸缓和而降温。",
+    "verify": "已核验 Reuters、Bloomberg 与南华早报（SCMP）12 月 24 日同步报道，确认中方派出 4 艘船只赴台东海域开展海上执法/演训，台方派出 5 艘海巡船舰跟踪监控。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "俄乌圣诞 48 小时停火正式生效后，泽连斯基公开致谢并提议将停火不间断延续两周至 1 月东正教圣诞节；欧盟委员会主席冯德莱恩同日发文欢迎特朗普宣布的节日停火并敦促俄方履约。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2136008578469101879",
+    "extra_urls": [
+      "https://x.com/vonderleyen/status/2136009716438286343"
+    ],
+    "metrics": {
+      "likes": 2402,
+      "reposts": 343,
+      "replies": 232,
+      "views": 130914,
+      "bookmarks": 57
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "巴基斯坦西北部开伯尔-普什图省一场当地居民葬礼遭自杀式炸弹袭击，美联社与路透社通报死亡人数已升至至少 27 人、约 20 人受伤。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2136058068848841185",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2136054300920979785"
+    ],
+    "metrics": {
+      "likes": 11,
+      "reposts": 5,
+      "replies": 6,
+      "views": 10637,
+      "bookmarks": 1
+    }
   }
 ]
