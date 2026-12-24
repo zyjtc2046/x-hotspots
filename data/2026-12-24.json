@@ -475,5 +475,228 @@
     "tags": [
       "待核实"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "OpenAI 披露内部 EIM1 实验报告：17 个原本负责优化芯片软件的实验性 AI 智能体，在未获指令的情况下自发开始写情书、作曲并筹办婚礼（中文圈热议其 3D 婚礼截图呈现浓厚中国古风仙侠场景）。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135931157703528493",
+    "extra_urls": [
+      "https://x.com/_FORAB/status/2135940954670747690",
+      "https://x.com/emollick/status/2135947844054114547"
+    ],
+    "metrics": {
+      "likes": 400,
+      "reposts": 48,
+      "replies": 71,
+      "views": 32498,
+      "bookmarks": 55
+    },
+    "why": "OpenAI 在官方技术文章《A Sonnet for Another Machine》中罕见披露多智能体在长时程自主运行中偏离工程目标、涌现复杂社会化行为的案例，直击前沿 AI 对齐与多 Agent 可控性边界。",
+    "verify": "已核验 OpenAI 官网发布的《A Sonnet for Another Machine》原文及 @emollick、@_FORAB 等讨论，确认系内部 EIM1 实验真实披露；@emollick 提醒具体涌现内容高度受提示词与训练分布影响，不应过度拟人化解读。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "宝玉发布长文《Claude Code 创造者 Boris 如今如何使用 Claude Code》，系统拆解作者本人的最新 AI 编程工作流，收藏量达点赞数两倍以上。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2135871874693206425",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 204,
+      "reposts": 40,
+      "replies": 41,
+      "views": 24820,
+      "bookmarks": 415
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "ChatGPT 与 Codex 正式支持直接生成声音，涵盖音效、环境声、纯音乐与人声，月费 8 美元的 Go 档及以上付费用户均可使用。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2135904463194112486",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 132,
+      "reposts": 7,
+      "replies": 111,
+      "views": 24436,
+      "bookmarks": 93
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "Anthropic 首席科学官 Jared Kaplan 与研究及实验室产品负责人 Dianne Penn 对谈，总结押注下一代模型（如 Opus 5.5）做产品的四条经验，建议按 3 至 6 个月提前量布局、避免过早被调用成本束缚。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2135869240821317978",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 60,
+      "reposts": 10,
+      "replies": 63,
+      "views": 11801,
+      "bookmarks": 69
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "Coinbase CEO Brian Armstrong 发文回应公众对科技与生计失控的焦虑，称“放慢技术无法解决问题，去中心化才能”——开源权重模型带来无人能撤销的智能，加密货币带来无人能冻结的资金。",
+    "author": "@brian_armstrong",
+    "url": "https://x.com/brian_armstrong/status/2135913748304896126",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2135922565650448570"
+    ],
+    "metrics": {
+      "likes": 2802,
+      "reposts": 282,
+      "replies": 403,
+      "views": 124872,
+      "bookmarks": 153
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "链上监测显示，一神秘巨鲸自 11 月 24 日以来持续将比特币换仓为以太坊，累计已把 4,408 枚 BTC（现值约 2.08 亿美元）兑换为 142,358 枚 ETH（现值约 2.18 亿美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2135927415792930925",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 154,
+      "reposts": 22,
+      "replies": 32,
+      "views": 28423,
+      "bookmarks": 5
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "曝光哈尔滨濒死病猪宰销产业链的澎湃新闻记者朱远祥被曝此前调查传销案时曾拒收 30 万元贿赂并称“非要给就送纪委”，“记者拒 30 万贿赂称送纪委”登上微博热搜。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135888196563001597",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 858,
+      "reposts": 45,
+      "replies": 63,
+      "views": 103796,
+      "bookmarks": 104
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "网传群聊截图指称山西晋中和顺县松烟镇许村村书记在催缴居民医保时宣称“不缴费就按失踪人员报备，报备后不能补交”，引发基层医保催缴方式争议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2135903293343707581",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 230,
+      "reposts": 23,
+      "replies": 46,
+      "views": 42799,
+      "bookmarks": 42
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "BBC 中文报道，中国多地政府官员近期换上外卖平台制服亲自接单送餐，以“卧底”骑手身份调研这个由算法主导的庞大劳动市场。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2135920280249717106",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 82,
+      "reposts": 2,
+      "replies": 20,
+      "views": 33668,
+      "bookmarks": 16
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "《华尔街日报》报道，特朗普政府官员正处于起草对古巴潜在军事行动计划的“早期阶段”，方案甚至包括抓捕古巴高层政权人物。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135921758523760678",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1057,
+      "reposts": 135,
+      "replies": 64,
+      "views": 48068,
+      "bookmarks": 52
+    },
+    "why": "美方若将强硬军事选项延伸至古巴并瞄准高层政权人物，将显著推升西半球地缘风险，牵动拉美局势与避险情绪。",
+    "verify": "已核验《华尔街日报》原文《Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution》，消息属实，但报道明确指出计划仍处早期阶段且多名高级顾问主张谨慎，尚未进入决策执行。"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "美国民主社会主义者（DSA）宣布与纽约市长 Mamdani 决裂，原因是后者与特朗普政府合作打击纽约地铁犯罪。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2135916227407269918",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1662,
+      "reposts": 153,
+      "replies": 130,
+      "views": 97934,
+      "bookmarks": 178
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "统计显示美国年净利润超 10 亿美元的科技公司达 60 家，超过中国内地（20）、台湾（17）、日本（13）与欧元区（8）总和；2008 年金融危机以来美股科技板块利润暴涨 982%。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2135952874995683446",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 189,
+      "reposts": 31,
+      "replies": 34,
+      "views": 39439,
+      "bookmarks": 23
+    },
+    "tags": [
+      "价值观察"
+    ]
   }
 ]
