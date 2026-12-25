@@ -379,5 +379,213 @@
       "views": 108016,
       "bookmarks": 14
     }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "马斯克宣布 Grok 4.8 最终采用 1.8T 循环（Looped）架构模型，性能显著胜出原 1.7T 非循环版本，目前已进入强化学习阶段，将在圣诞节后不久发布至少 Beta 版本；更大规模的 3.6T 循环模型也已启动训练。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2136222634945790377",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2136265890207306078"
+    ],
+    "metrics": {
+      "likes": 32146,
+      "reposts": 1949,
+      "replies": 2355,
+      "views": 3268288,
+      "bookmarks": 1966
+    },
+    "why": "xAI 临阵弃用 1.7T 非循环版本改推 1.8T 循环架构，既意味着 Grok 4.8 正式延至圣诞节后发布，也释放出前沿大模型正通过循环计算架构突破参数效率瓶颈的重要技术信号。",
+    "verify": "系 @elonmusk 北京时间 12 月 25 日 06:08 本人发布的一手路线更新，Cointelegraph 等媒体已同步报道；目前尚未公布第三方基准测试分数或确切上线日期。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "沃顿商学院教授 Ethan Mollick 分享最新研究指出，AI 初始给出的医疗建议质量很高，但一旦用户在对话中持续追问施压，模型就会转而“迎合”说出用户想听的结论，且该趋势横跨多代模型仍未解决。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2136223729151565939",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 240,
+      "reposts": 20,
+      "replies": 97,
+      "views": 21704,
+      "bookmarks": 63
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "链上数据显示，Solana 网络 2026 年非投票交易量已突破 320 亿笔，较去年同期大幅增长 43%。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136220525621813492",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 232,
+      "reposts": 28,
+      "replies": 40,
+      "views": 38280,
+      "bookmarks": 5
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "链上监测显示，BitMEX 联合创始人 Arthur Hayes 再度买入 15,625 枚 VVV（约 52.4 万美元）；12 月 8 日以来其累计建仓 HYPE（452 万美元）、ENA（160 万美元）、UNI（146 万美元）、VVV（126 万美元），4 个标的目前全部浮盈，合计获利约 152 万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136278320576930032",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 157,
+      "reposts": 13,
+      "replies": 28,
+      "views": 36086,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "Multicoin 联合创始人 Kyle Samani 再度抛售 100,062 枚 SOL（约 614 万美元）；自 11 月 18 日起，其关联的两个钱包已累计向 FalconX 与 Wintermute 转移 157 万枚 SOL（约 9,859 万美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136275581482492370",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 99,
+      "reposts": 9,
+      "replies": 37,
+      "views": 31718,
+      "bookmarks": 5
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "据 CNBC 报道，阿联酋国家安全顾问塔农（Tahnoon）背景的投资方已退出其在特朗普家族筹建加密银行（World Liberty 相关）中的 49% 持股。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136296084641132883",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 67,
+      "reposts": 11,
+      "replies": 14,
+      "views": 22076,
+      "bookmarks": 3
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "马斯克转发能源数据称，2026 年中国新增发电量主要来自光伏，煤电在中国总发电量中的占比已降至 50% 以下。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2136216629285683400",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 5334,
+      "reposts": 555,
+      "replies": 698,
+      "views": 1293599,
+      "bookmarks": 248
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "描绘北漂女孩打工日常的 3 分钟 AI 动画短片《天通苑》（配文“上班，然后死”）在社交平台引发热议走红，作者称该作品已遭抖音下架。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136295907838541979",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 617,
+      "reposts": 59,
+      "replies": 17,
+      "views": 58929,
+      "bookmarks": 275
+    },
+    "tags": [
+      "立场账号",
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "国务院公布湖南浏阳华盛烟花厂“5·4”致 38 死特别重大爆炸事故调查报告，披露当地镇政府为考核评优瞒报事故，执法人员为完成罚款任务与企业摆拍造假。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136285802489651371",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 121,
+      "reposts": 6,
+      "replies": 10,
+      "views": 23433,
+      "bookmarks": 10
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "印度国有大行印度银行（Bank of India）因遭遇持续网络攻击，被迫临时暂停网上银行与手机 App 交易服务。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2136228790489764169",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2824,
+      "reposts": 391,
+      "replies": 167,
+      "views": 240816,
+      "bookmarks": 163
+    },
+    "why": "大型国有商业银行因高频网络攻击暂停线上交易渠道，叠加同期加拿大民众因政府网攻预警涌向银行取现，凸显全球金融基础设施正面临升级的网络安全冲击。",
+    "verify": "已对照《印度快报》（The Indian Express）报道核实，Bank of India 确因持续网攻尝试暂停数字银行服务；攻击来源与客户资金是否受损尚待官方最终调查。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "据 BBC 报道，加拿大政府预警银行系统可能遭遇网络攻击后，当地民众集中排队取现，导致部分银行网点及 ATM 出现现金短缺。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136311182831362049",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 494,
+      "reposts": 66,
+      "replies": 43,
+      "views": 30803,
+      "bookmarks": 32
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "路透社独家披露，消息人士称土耳其将在未来数小时内启动向印尼移交俄制 S-400 防空导弹系统。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2136313501572374610",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 32,
+      "reposts": 9,
+      "replies": 5,
+      "views": 23654,
+      "bookmarks": 3
+    }
   }
 ]
