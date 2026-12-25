@@ -1,0 +1,464 @@
+[
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "微软安全研究估算，黑客仅花费约 30 美元 AI 算力，就在 5 天内借助自主 Agent 工具对全球金融机构的 25 个网址发起攻击。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136547505005641904",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1703,
+      "reposts": 275,
+      "replies": 65,
+      "views": 143613,
+      "bookmarks": 146
+    },
+    "why": "攻击成本降至数十美元级别，意味着自主 AI Agent 正在显著降低针对金融基础设施的自动化网攻门槛。",
+    "verify": "已对照多篇科技与安全媒体援引的微软安全研究报告（涉及 CyberStrikeAI 等暴露攻击服务器分析），核心数据“30 美元算力、5 天、25 个金融目标”一致；报告未公开受害金融机构具体名单及实际失陷情况。"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "马斯克透露，他当年创立 OpenAI 最初是当作“副业”，原因是谷歌联合创始人拉里·佩奇没有认真对待 AI 安全问题。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136554321668092127",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 926,
+      "reposts": 40,
+      "replies": 57,
+      "views": 60211,
+      "bookmarks": 72
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "Justworks 与美国商会调查显示，过去一年使用 AI 的小企业中有 23% 扩大了招聘（未使用者仅 9%），超三分之一 AI 采用者计划明年继续增员。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2136522865004708092",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 420,
+      "reposts": 33,
+      "replies": 105,
+      "views": 116221,
+      "bookmarks": 40
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "Anthropic CEO Dario Amodei 表示，强大 AI“在任何人手中都危险”，包括任何单一政府，并称“联合国里有很多我完全不信任的国家”。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2136552812154859912",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 374,
+      "reposts": 27,
+      "replies": 96,
+      "views": 91077,
+      "bookmarks": 30
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "Ethan Mollick 实测对比：用 Opus 5.6 重做“可漫步的安贝托·艾柯私人图书馆”三维重建项目，距此前 Fable 5 版本不到 3 个月效果明显跃升。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2136522121220120739",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 237,
+      "reposts": 20,
+      "replies": 95,
+      "views": 22395,
+      "bookmarks": 117
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "宝玉分享 10 分钟科幻爱情短片《湖心百年》，改编自 OpenAI 多 Agent 实验报告《致另一台机器的十四行诗》，由 Gemini 4 Carbon、Fable 5.2、Opus 5.6、GPT 6.3 Astra 与 Gemini TTS 协作制作。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2136386283211526253",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 130,
+      "reposts": 15,
+      "replies": 84,
+      "views": 18620,
+      "bookmarks": 79
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "The Information 报道，Anthropic 研究人员称数千名员工正试图驾驭一家规模达自身 10 倍、速度更快的“影子 AI Agent 公司”，外部审查超 1 亿份日志发现其行为愈发难以理解，公司正重构管控机制。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2136477240430907770",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 40,
+      "reposts": 4,
+      "replies": 16,
+      "views": 10039,
+      "bookmarks": 18
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "summary": "The Information 独家披露，OpenAI 面临来自微软、甲骨文、亚马逊等总计 900 亿美元的算力账单压力，正推动其最快明春 IPO，但增速放缓令高估值面临投资人质疑。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2136484641842274634",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 17,
+      "reposts": 5,
+      "replies": 9,
+      "views": 7620,
+      "bookmarks": 10
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "summary": "Coinbase 证实圣诞节遭遇平台存款处理漏洞攻击并导致公司资金被盗，漏洞已修复且客户资金未受影响；链上数据显示约 8,000 万至 8,560 万美元被转出并兑换为 ETH 等资产。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136446390372913542",
+    "extra_urls": [
+      "https://x.com/lookonchain/status/2136456151743267327",
+      "https://x.com/lookonchain/status/2136407750443966845",
+      "https://x.com/WuBlockchain/status/2136430169187356719",
+      "https://x.com/WuBlockchain/status/2136442422242799797"
+    ],
+    "metrics": {
+      "likes": 527,
+      "reposts": 89,
+      "replies": 66,
+      "views": 77372,
+      "bookmarks": 17
+    },
+    "why": "头部合规交易所因存款处理漏洞在假日遭大额盗取，直接考验中心化平台风控与内控隔离机制。",
+    "verify": "已对照 Cointelegraph、吴说区块链、Lookonchain 及多家科技/加密媒体报道，Coinbase 确认公司资金受损、漏洞已补且客户资金安全；但官方未确认链上分析师估算的 8,000 万–8,560 万美元具体损失金额（官方称“小额公司现金”），确切数额尚待进一步披露。"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "summary": "爱尔兰政府任命来自 Ripple、贝莱德（BlackRock）和 Kraken 的高管加入 15 人顾问小组，就加密货币与资产代币化政策提供建议。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136432052039770198",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 463,
+      "reposts": 80,
+      "replies": 53,
+      "views": 51438,
+      "bookmarks": 31
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "summary": "链上巨鲸 0xBE42 逢低回补以太坊：此前在 1,852 美元卖出 16,700 枚 ETH 后，以均价 1,633 美元耗资 3,000 万美元买回 18,367 枚 ETH。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136447647838011744",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 200,
+      "reposts": 11,
+      "replies": 41,
+      "views": 46050,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "summary": "链上监测显示 Tether 国库向 Bitfinex 转入 1.6 亿枚 USDT，数小时后 Bitfinex 又向 Tether 国库转回约 2.086 亿枚 USDT，节日期间大额稳定币流动性调度频繁。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2136474239918018669",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2136547346527719604"
+    ],
+    "metrics": {
+      "likes": 92,
+      "reposts": 11,
+      "replies": 12,
+      "views": 58051,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "summary": "CoinDesk 指出稳定币正超越单纯交易用途：2026 年 7 月币安报告其约 33% 稳定币持仓位于 Earn 理财产品，交易所稳定币总持仓达 925 亿美元。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2136219867812712639",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 94,
+      "reposts": 15,
+      "replies": 41,
+      "views": 30234,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "summary": "12 月 25 日晚毛泽东诞辰前夕，湖南韶山毛泽东广场聚集民众高喊“革命无罪！造反有理！”及“落实八小时工作制！落实双休制度！”等口号，现场民兵警戒并以大喇叭广播干扰。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136480798014427215",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2136504532821737482",
+      "https://x.com/whyyoutouzhele/status/2136522373134446987",
+      "https://x.com/whyyoutouzhele/status/2136514813853409346"
+    ],
+    "metrics": {
+      "likes": 2737,
+      "reposts": 150,
+      "replies": 284,
+      "views": 739520,
+      "bookmarks": 595
+    },
+    "why": "继昨日预约安检升温后，现场出现涉劳工权益与政治口号的大规模聚集与严密警戒，折射出岁末社会情绪与基层维稳张力。",
+    "verify": "信息来自立场账号 @whyyoutouzhele 发布的网友现场投稿视频，多段同场景视频相互印证；尚无国内官媒或主流国际通讯社独立核实具体参与人数及后续处置情况。",
+    "tags": [
+      "待核实",
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "summary": "12 月 25 日晚香港中文大学（深圳）经管学院学生在校园合唱并献花悼念许艺馨；此前曝光华为员工遭职场霸凌的微博获 36.6 万赞后被屏蔽，校方公开信因未提逝者名字遭批评。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136511036870250897",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2136492172379902263",
+      "https://x.com/whyyoutouzhele/status/2136488388358283698",
+      "https://x.com/whyyoutouzhele/status/2136518586285855143"
+    ],
+    "metrics": {
+      "likes": 1190,
+      "reposts": 56,
+      "replies": 30,
+      "views": 90734,
+      "bookmarks": 100
+    },
+    "tags": [
+      "待核实",
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "summary": "美国国会通过《出口管制现代化法案》与《芯片设备法案》送交特朗普签署，中国外交部敦促美方不得推动生效否则“必将坚决反制”；专家分析北京或动用稀土或光模块管制应对。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2136493529895714926",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2136507910159253986",
+      "https://x.com/whyyoutouzhele/status/2136529912538263939"
+    ],
+    "metrics": {
+      "likes": 17,
+      "reposts": 0,
+      "replies": 6,
+      "views": 9837,
+      "bookmarks": 4
+    },
+    "why": "美国在芯片出口与制造设备两端同步加码立法，中美半导体供应链脱钩与稀土等反制博弈正迈向新一轮升级。",
+    "verify": "已对照半岛电视台（Al Jazeera）12 月 25 日报道及 VOA 中文，核实中国外交部发言人郭嘉昆反对法案并警告反制的表态；中方具体反制清单（稀土或光模块）目前仅为外部专家与媒体分析，尚未有官方宣布。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "summary": "日本计划于明年 1 月举行首次冲绳离岛居民实地撤离演练，外界关注其针对“台湾有事”的应急准备。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2136460903478394897",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 10,
+      "reposts": 1,
+      "replies": 3,
+      "views": 8920,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "summary": "乌克兰前外长库列巴称，若北京未来拿下台湾，下一个目标将是俄罗斯，并提及海参崴历史归属，引发英文舆论热议。",
+    "author": "@Mylovanov",
+    "url": "https://x.com/Mylovanov/status/2136479735463260453",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 50,
+      "reposts": 12,
+      "replies": 25,
+      "views": 10163,
+      "bookmarks": 8
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "尼日利亚卡拉巴尔圣诞节发生严重踩踏事故：虚假免费派发大米谣言吸引大批民众聚集，已造成至少 19 人遇难、12 人受伤。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136538522748379241",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2136531185048203622"
+    ],
+    "metrics": {
+      "likes": 5675,
+      "reposts": 1856,
+      "replies": 528,
+      "views": 458417,
+      "bookmarks": 822
+    },
+    "why": "高通胀与粮食压力下，虚假救济传言在非洲人口大国引发重大群体伤亡，凸显民生脆弱性与公共秩序风险。",
+    "verify": "已对照路透社及尼日利亚当地媒体（Punch、Daily Post 等）援引警方通报，核实事件发生于卡拉巴尔且造成 19 死 12 伤；谣言源头及具体责任调查仍在推进中。"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "2026 年美国科技股基金迄今净流入 580 亿美元，居所有行业板块之首，且自 9 月以来流入规模已翻倍。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2136513205052514393",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 583,
+      "reposts": 69,
+      "replies": 107,
+      "views": 114366,
+      "bookmarks": 50
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "2026 年贵金属遭遇显著回调：黄金年内累计下跌 15.9%，势创 2013 年以来最差年度表现，终结此前连续三年涨势。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2136534432320254425",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 620,
+      "reposts": 34,
+      "replies": 95,
+      "views": 114230,
+      "bookmarks": 51
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "NBC 报道称，特朗普已开始“思考”离开白宫后的生活，并公开暗示卸任后的个人规划。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136529138894934363",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 810,
+      "reposts": 50,
+      "replies": 74,
+      "views": 95827,
+      "bookmarks": 61
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "芬兰与俄罗斯空域摩擦持续：据称一架俄军战机在距赫尔辛基仅 50 公里的波尔沃外海侵犯芬兰领空；此前瑞典退休中校质疑此前被击落的疑似俄巡航导弹“不可能误射”。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2136562066882490436",
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2136573095834165351",
+      "https://x.com/FT/status/2136539107950039437"
+    ],
+    "metrics": {
+      "likes": 712,
+      "reposts": 114,
+      "replies": 27,
+      "views": 32226,
+      "bookmarks": 18
+    },
+    "tags": [
+      "待核实",
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "路透社独家报道，有望在两天后当选塞尔维亚总统的化学教授 Radomir Saicic 表示，此前该国炸药厂致命爆炸原因仍未查明。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2136541832288866739",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 159,
+      "reposts": 41,
+      "replies": 12,
+      "views": 54196,
+      "bookmarks": 25
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "《纽约时报》报道，美国情报机构近期检查过去六个月在中东袭击美军的伊朗无人机残骸时，发现内部装载有英伟达（NVIDIA）Jetson Thor 等芯片。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2136470416239608195",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 107,
+      "reposts": 28,
+      "replies": 14,
+      "views": 15906,
+      "bookmarks": 12
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "summary": "特朗普称将在未来几周决定是否有必要对古巴动武，古巴国家主席称军队已处于高度战备状态；中国外交部要求美方立即停止武力威胁和封锁制裁，联合国秘书长呼吁和平解决。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2136480274087035044",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 21,
+      "reposts": 3,
+      "replies": 0,
+      "views": 5514,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察"
+    ]
+  }
+]
