@@ -587,5 +587,231 @@
       "views": 23654,
       "bookmarks": 3
     }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "马斯克发文断言“数字超级智能（Digital Super Intelligence）将在 2027 年在几乎所有（甚至全部）领域超越人类”，相关表态引发科技与加密圈广泛转发热议。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2136330436267622853",
+    "extra_urls": [
+      "https://x.com/WatcherGuru/status/2136331600355053870",
+      "https://x.com/Cointelegraph/status/2136344942536458397"
+    ],
+    "metrics": {
+      "likes": 18910,
+      "reposts": 2306,
+      "replies": 2824,
+      "views": 2117798,
+      "bookmarks": 3658
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "中文 AI 博主提出年末“给 Agent 清理 Skill”的实用观察：年初为弱模型编写的最优路径 Skill，到了年底强模型时代反而变成路径依赖、压制智能涌现，建议定期清理冗余 Skill。",
+    "author": "@oran_ge",
+    "url": "https://x.com/oran_ge/status/2136359541101261101",
+    "metrics": {
+      "likes": 72,
+      "reposts": 7,
+      "replies": 57,
+      "views": 12224,
+      "bookmarks": 70
+    },
+    "tags": [
+      "值得收藏",
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "比特币重新站上 50,000 美元整数关口，较平安夜 48,513 美元低位明显反弹。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2136370230561779856",
+    "metrics": {
+      "likes": 5052,
+      "reposts": 434,
+      "replies": 352,
+      "views": 202091,
+      "bookmarks": 48
+    },
+    "why": "早报盘点比特币平安夜一度回落至 48,513 美元，今日下午在 2026 年最后一次百亿美元级季度期权交割窗口（北京时间 16:00）前后强势重返 5 万美元关口，叠加链上巨鲸追涨 ETH，显示圣诞低流动性时段买盘承接力增强、年末空头回补情绪升温。",
+    "verify": "@WatcherGuru 北京时间 15:55 报出 BTC 重回 50,000 美元，与今日 16:00 Deribit 108.3 亿美元 BTC/ETH 季度期权交割时间点高度吻合；假期现货流动性偏薄，后续走势仍需观察节后美股开盘表现。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "2026 年最后一次季度期权交割落地：总计 108.3 亿美元的 BTC 与 ETH 期权于今日北京时间 16:00（UTC 08:00）到期结算。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136326286641381686",
+    "metrics": {
+      "likes": 366,
+      "reposts": 44,
+      "replies": 74,
+      "views": 44965,
+      "bookmarks": 12
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "链上监测显示，2015 年参与以太坊 ICO 的 OG 巨鲸追涨 ETH，动用 3,000 万 USDT 以约 1,633 美元均价买入 18,367 枚 ETH；该地址此前曾于 11 月卖出 1.67 万枚 ETH 套现 3,093 万 USDT。",
+    "author": "@EmberCN",
+    "url": "https://x.com/EmberCN/status/2136414410210238956",
+    "metrics": {
+      "likes": 20,
+      "reposts": 4,
+      "replies": 6,
+      "views": 4037,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "深圳华为 22 岁女员工（港中深毕业生许艺馨）疑遭职场霸凌坠楼事件持续发酵：微博相关话题遭屏蔽，港中深撤下荣誉墙照片后有人在空白墙面写下“Why?”，并有学生在校园公交站牌张贴相关文章。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136406598788784542",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2136401575866515614",
+      "https://x.com/whyyoutouzhele/status/2136420439526449490"
+    ],
+    "metrics": {
+      "likes": 236,
+      "reposts": 9,
+      "replies": 15,
+      "views": 22289,
+      "bookmarks": 17
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "毛泽东诞辰前夕（12 月 25 日），湖南韶山对毛泽东铜像广场实施严格预约与进出身份证核验安检；一支“武汉工农团”疑因未提前预约被拦在入口，现场高唱歌曲并喊出“拆除路障”口号。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136396533109236007",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2136391498942001591"
+    ],
+    "metrics": {
+      "likes": 197,
+      "reposts": 7,
+      "replies": 51,
+      "views": 39788,
+      "bookmarks": 39
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "BBC 中文报道称中国正加强对富裕阶层海外资产的税务追缴监管，SOHO 中国联合创办人张欣成为最新被点名对象，引发外界对新规追溯效力与民营企业家财产安全担忧的讨论。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2136419462324613160",
+    "metrics": {
+      "likes": 12,
+      "reposts": 1,
+      "replies": 6,
+      "views": 4562,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "芬兰总统亚历山大·斯图布（Alexander Stubb）最新表示，周三在芬兰领空被击落的越境飞行物“极有可能”是一枚携带炸药的俄罗斯巡航导弹，较早报“疑似无人机”定性大幅升级。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136416623489855638",
+    "extra_urls": [
+      "https://x.com/AP/status/2136420899397996779"
+    ],
+    "metrics": {
+      "likes": 316,
+      "reposts": 49,
+      "replies": 17,
+      "views": 48432,
+      "bookmarks": 9
+    },
+    "why": "这是今日早报“芬兰 F/A-18 首次实战开火拦截越境目标”的重大性质升级——从“疑似无人机”转为芬兰总统公开定性为“极可能携炸药的俄制巡航导弹”，意味着俄乌战火首次以实弹导弹形式直接触及北约新成员国领空防线，显著抬升北约与俄罗斯的军事摩擦风险。",
+    "verify": "美联社（@AP）与路透社（Reuters）均已同步报道芬兰总统斯图布 12 月 25 日公开表态，属一手官方升级声明；最终弹体残骸鉴定结论仍待芬兰军方公布。"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "日本政府批准 2027 财年创纪录的 820 亿美元防卫预算；同时据路透社与日经报道，日方同意在未来五年向驻日美军支付创纪录的 100 亿美元驻军分摊费用。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136413059711393939",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2136410388560273569",
+      "https://x.com/RFI_Cn/status/2136389542512844848"
+    ],
+    "metrics": {
+      "likes": 381,
+      "reposts": 61,
+      "replies": 21,
+      "views": 58201,
+      "bookmarks": 12
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "克里姆林宫拒绝将俄乌 48 小时圣诞停火延长为覆盖东正教圣诞节的连续两周停火；另据 BBC 中文报道，停火生效前俄军发动大规模夜间空袭致十余人遇难。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136370359519809857",
+    "extra_urls": [
+      "https://x.com/bbcchinese/status/2136408967278715002"
+    ],
+    "metrics": {
+      "likes": 258,
+      "reposts": 41,
+      "replies": 18,
+      "views": 27078,
+      "bookmarks": 16
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "中方在台湾以东海域开展海上演训，台方海巡部门出动 5 艘舰艇应对，台海周边紧张态势再起。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136330094213808264",
+    "metrics": {
+      "likes": 481,
+      "reposts": 63,
+      "replies": 21,
+      "views": 43276,
+      "bookmarks": 16
+    }
   }
 ]
