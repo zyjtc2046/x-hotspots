@@ -460,5 +460,224 @@
     "tags": [
       "价值观察"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "马斯克表示，SpaceX 团队在每一轮连续的模型训练中，都显著改善了训练算力的能耗效率。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2136610716605878511",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 11847,
+      "reposts": 849,
+      "replies": 970,
+      "views": 1999341,
+      "bookmarks": 872
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "The Information 披露，Anthropic 刚完成一项为期 14 天的实验：暂停使用其最新模型协助研发下一代模型，以测试放缓 AI 研发速度的可行性；业界同步讨论按固定周期暂停的“脉冲式（pulsing）”机制。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2136582804125130918",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 5,
+      "reposts": 4,
+      "replies": 2,
+      "views": 5863,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "宝玉分享使用 Codex + GPT 6.3 Astra 内置浏览器（Browser Use）自动排版发布 X Article 长文的实战 Skill，支持富文本、图片、代码与表格，并默认仅保存草稿防止误发。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2136658233972457855",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 69,
+      "reposts": 7,
+      "replies": 44,
+      "views": 8025,
+      "bookmarks": 82
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "据报道，在 Lido 披露节点商安全入侵事件前两天，约 2.89 亿美元质押 ETH 已停止出块下线；Lido 官方尚未证实该具体金额。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136613170290594127",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 173,
+      "reposts": 23,
+      "replies": 47,
+      "views": 40067,
+      "bookmarks": 25
+    },
+    "why": "Lido 是以太坊最大的流动性质押协议，节点运营商基础设施受损且暴露出约 48 小时的披露时间差，直接考验以太坊质押生态的运维透明度与节点托管安全。",
+    "verify": "Odaily、TokenPost、Cropty 等多家加密媒体已报道 Lido 节点运营商 Launchnodes 因基础设施遭入侵启动验证者退出，涉及约 1,164 个验证者、价值约 2.89 亿美元 ETH；但 Lido 官方尚未确认 2.89 亿美元这一具体规模。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "过去 24 小时全网加密货币合约爆仓 2.7 亿美元，其中空单爆仓 1.82 亿美元、多单爆仓 8,800 万美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136628270191796237",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 148,
+      "reposts": 18,
+      "replies": 52,
+      "views": 27196,
+      "bookmarks": 6
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "链上监测显示，一神秘巨鲸自 11 月 24 日以来持续将 BTC 换仓为 ETH，累计将 5,105 枚 BTC（约 2.55 亿美元）兑换为 164,145 枚 ETH（约 2.61 亿美元），其中 121,892 枚 ETH（约 1.93 亿美元）已质押。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136646927022506045",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 152,
+      "reposts": 6,
+      "replies": 42,
+      "views": 32117,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "链上数据显示，Multicoin 联创 Kyle Samani 8 小时前再度抛售 170,489 枚 SOL（约 1,040 万美元），不到一个月累计抛售 173 万枚 SOL（约 1.08 亿美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136642713655332953",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 141,
+      "reposts": 12,
+      "replies": 47,
+      "views": 35673,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "一名中国黑龙江籍游客在俄远东海参崴旅游期间，因在微信发布涉及当地历史领土归属的视频，被俄法院以“煽动仇恨”为由罚款 1 万卢布，引发对中俄历史争议与跨境言论管辖的关注。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2136636478792810621",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 319,
+      "reposts": 42,
+      "replies": 46,
+      "views": 42287,
+      "bookmarks": 39
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "多名技术人员在 GitHub 公布分析报告称，中国高校近期推广的“官方翻墙”学术访问通道会修改电脑安全设置，使运营方能查看用户谷歌搜索与浏览记录，甚至篡改网页内容。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136597868609987051",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 405,
+      "reposts": 31,
+      "replies": 27,
+      "views": 66412,
+      "bookmarks": 140
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "美古军事紧张急剧升级：美军军舰据报现身距古巴海岸仅 7.5 英里海域，19 架美军空中加油机飞往佛罗里达，FAA 以“特殊行动”为由令迈阿密国际航班改道；另据华邮称古巴已获俄伊无人机，特立尼达和多巴哥宣布撤回驻古巴外交官。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136663420816818523",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2136653485009502247",
+      "https://x.com/unusual_whales/status/2136677244558840074",
+      "https://x.com/visegrad24/status/2136647201929691419",
+      "https://x.com/visegrad24/status/2136653286493102137"
+    ],
+    "metrics": {
+      "likes": 6441,
+      "reposts": 615,
+      "replies": 129,
+      "views": 251662,
+      "bookmarks": 239
+    },
+    "why": "相较早报“特朗普考虑未来几周是否对古巴动武”的表态，今晨已出现实质性兵力调动与空域管制，叠加邻国撤离外交官，意味着美古危机正快速逼近实战或强威慑节点。",
+    "verify": "航班追踪与媒体报道（Unusual Whales、CiberCuba 等）已交叉印证多架 KC-135/KC-46 加油机调往佛州、FAA 以“特殊行动”调整迈阿密航线及美舰抵近古巴外海；但“距海岸 7.5 英里”及美方具体行动意图尚无五角大楼正式通报。"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "受伊朗冲突导致本国液化天然气出口受阻影响，卡塔尔据报已开始采购美国 LNG 转售给客户，凸显霍尔木兹海峡危机对全球能源贸易链的重塑。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136654676095381851",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 499,
+      "reposts": 50,
+      "replies": 20,
+      "views": 40433,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "《华尔街日报》调查披露，朝鲜黑客团伙正利用美国 AI 工具诱捕目标并在视频通话中盗用受害者人脸（FaceStealer 行动）；另据披露，独立朝鲜黑客团伙曾在 60 亿美元加密大劫案前入侵至少 5 名币安员工（含 2 名高管）电脑。",
+    "author": "@WSJ",
+    "url": "https://x.com/WSJ/status/2136643858586861947",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2136649120664485994"
+    ],
+    "metrics": {
+      "likes": 52,
+      "reposts": 10,
+      "replies": 13,
+      "views": 117615,
+      "bookmarks": 13
+    },
+    "tags": [
+      "价值观察"
+    ]
   }
 ]
