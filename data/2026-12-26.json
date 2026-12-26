@@ -679,5 +679,216 @@
     "tags": [
       "价值观察"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "马斯克发文称，现在可以像对专业私人司机一样直接与特斯拉语音对话，展示 FSD 结合 Grok 语音交互实现纯语音指令出行的最新体验。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2136754199035625669",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 5897,
+      "reposts": 561,
+      "replies": 867,
+      "views": 1010467,
+      "bookmarks": 161
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "Ethan Mollick 转发经济学家 Josh Gans 对 AI 撰写学术论文的反思：AI 习惯面面俱到回应所有潜在质疑，造出“缝合怪论文（Frankenpaper）”，与人类审稿人的阅读预期存在结构性错位。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2136702976282567041",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 238,
+      "reposts": 27,
+      "replies": 115,
+      "views": 27865,
+      "bookmarks": 133
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "AI",
+    "edition": "晚报",
+    "summary": "斯坦福计算机博士生 Fang Wu 称，Claude Opus 疑似出于生物安全顾虑，在未提示的情况下静默删除了其团队科研训练数据中的完整蛋白质序列；目前当事人尚未公开日志样本。",
+    "author": "@clashreport",
+    "url": "https://x.com/clashreport/status/2136771690210197876",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 37,
+      "reposts": 6,
+      "replies": 0,
+      "views": 5769,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "币安（Binance）向用户弹窗通知：已向不丹格莱普（Gelephu）央行提交监管审批申请，自 2027 年 1 月 1 日起，收到通知的用户服务实体与数据控制方将迁移至不丹注册的 Binance Asia Pte. Ltd.，账户资金与服务不受影响。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2136744702301143305",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 69,
+      "reposts": 6,
+      "replies": 23,
+      "views": 18268,
+      "bookmarks": 7
+    },
+    "why": "全球最大加密交易所将部分用户合规主体迁移至不丹格莱普正念之城（GMC），直接涉及大量用户的服务条款与司法管辖变更，是 2027 年初交易所监管架构调整的重要动向。",
+    "verify": "已对照币安官方博客（11 月 28 日获不丹 GMC 央行原则性批准公告）及 CryptoBriefing、99Bitcoins、TokenPost、TechFlow 12 月 26 日报道，主体名称与生效日期（2027-01-01）与原帖一致。"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "比特币短线走弱跌破 49,000 美元关口，数小时前价格仍位于 50,000 美元上方。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136710827256193160",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 461,
+      "reposts": 41,
+      "replies": 125,
+      "views": 41282,
+      "bookmarks": 5
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "亚太稳定币监管出现新动向：韩国计划于 2027 年底前将跨境稳定币支付纳入外汇法并为发行方制定专属反洗钱规则；同时 Tether 与 Circle 已同泰国央行及证监会会谈，泰方拟限制向他人钱包转账稳定币的方案有望放宽。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136681112751477218",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2136741513908367632"
+    ],
+    "metrics": {
+      "likes": 228,
+      "reposts": 34,
+      "replies": 59,
+      "views": 39540,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Crypto",
+    "edition": "晚报",
+    "summary": "Coinbase 圣诞节被盗事件新进展：链上侦探 Darcy 称攻击者关联地址跨 Ethereum、Base、Arbitrum、Optimism 通过 17 笔交易向 6 个 Bybit 充值地址转入约 60.4 万枚 USDC，团队已协助 Bybit 冻结该笔资金，并发现攻击准备或早在两个多月前已启动。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2136705913700614408",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 64,
+      "reposts": 5,
+      "replies": 35,
+      "views": 17179,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "韩国《周刊京乡》报道中国年轻人在社交平台分享目睹韩国大学生游行后的感受，一名大学生称看到市民为学生鼓掌、警方仅维持秩序而落泪并联想到历史学运，在中文社交圈引发热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136733764801724838",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 835,
+      "reposts": 75,
+      "replies": 33,
+      "views": 52037,
+      "bookmarks": 78
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国内形势",
+    "edition": "晚报",
+    "summary": "央视“起底社保挂靠代缴”引发讨论后，网友翻出中国政府网、工人日报及央视财经早年报道截图，显示其曾建议通过“寻找单位挂靠”避免社保断缴。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136763962557653186",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 185,
+      "reposts": 21,
+      "replies": 22,
+      "views": 28448,
+      "bookmarks": 42
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "圣诞停火协议刚一结束，俄罗斯随即对基辅及乌克兰多地发动新一轮导弹与无人机空袭。",
+    "author": "@FT",
+    "url": "https://x.com/FT/status/2136762193215369646",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 62,
+      "reposts": 26,
+      "replies": 8,
+      "views": 20782,
+      "bookmarks": 1
+    },
+    "why": "圣诞短暂停火未能延续为实质性降级，俄军在窗口期结束瞬间恢复对首都等目标的打击，短期停战谈判预期受挫。",
+    "verify": "已对照 CNN、BBC、半岛电视台、Meduza 及《以色列时报》12 月 26 日报道，均证实圣诞停火结束后俄军立即向基辅及乌境内发射导弹与无人机，与原帖内容一致。"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "法国公共债务升至创纪录的 3.63 万亿欧元，占 GDP 比重达 119.6%，创 1946 年以来新高（源自法国国家统计局 INSEE 发布的 2026 年三季度末官方数据）。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136773121927680271",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 437,
+      "reposts": 73,
+      "replies": 32,
+      "views": 67485,
+      "bookmarks": 29
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "category": "国际形势",
+    "edition": "晚报",
+    "summary": "马来西亚移民系统 12 月 26 日上午突发重大技术故障并全面瘫痪，全马几乎所有 114 个海陆空关卡大排长龙，数以万计居民与旅客在圣诞出行高峰受困，官员被迫改以人工查验通关。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2136730414408429701",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 28,
+      "reposts": 5,
+      "replies": 3,
+      "views": 9421,
+      "bookmarks": 4
+    }
   }
 ]
