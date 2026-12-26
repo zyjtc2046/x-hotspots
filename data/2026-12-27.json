@@ -1,0 +1,432 @@
+[
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "威斯康星大学麦迪逊分校博士生蔡泽凡在 X 宣布，成功将 128K 长上下文下的 KV Cache 显存占用从 36GiB 压降至 3.75GiB（压缩近 10 倍），且模型表现不降反升。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2136844986117177778",
+    "metrics": {
+      "likes": 1119,
+      "reposts": 78,
+      "replies": 74,
+      "views": 146827,
+      "bookmarks": 725
+    },
+    "extra_urls": [
+      "https://x.com/Zefan_Cai/status/2136602922205204629"
+    ],
+    "why": "长上下文推理的最大瓶颈是 KV Cache 显存占用，若近 10 倍无损压缩在通用架构上可复现，将直接大幅降低大模型长文本推理成本与硬件门槛。",
+    "verify": "已对照原作者 @Zefan_Cai 12 月 26 日原帖核实核心表述与方向；但完整论文、开源代码及第三方基准复现数据尚未公开，实际泛化效果待核实。",
+    "tags": [
+      "值得收藏",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "《财富》援引房产经纪消息称，Anthropic 与 OpenAI 员工正利用新获财富购置家族庄园式住宅，预算普遍在 1000 万至 2000 万美元之间。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2136900100458676648",
+    "metrics": {
+      "likes": 1163,
+      "reposts": 46,
+      "replies": 128,
+      "views": 196107,
+      "bookmarks": 103
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "AI 研究者兼投资人 Leopold Aschenbrenner 称，2027 年将是“现代生活中一切仍让人感觉略微正常的最后一年”。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136913900599935211",
+    "metrics": {
+      "likes": 1400,
+      "reposts": 128,
+      "replies": 92,
+      "views": 81732,
+      "bookmarks": 172
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "美国两党参议员联合提出《Doctors Not AI Act》法案，拟禁止医保公司在未经人工审核的情况下使用 AI 拒绝患者医疗赔付。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2136899805196763580",
+    "metrics": {
+      "likes": 1504,
+      "reposts": 111,
+      "replies": 57,
+      "views": 61150,
+      "bookmarks": 83
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 反驳“人文社科注定被 AI 毁灭”的论调，指出相关学科在 AI 之前已面临困境，AI 反而可能在诸多场景提升人文研究的现实相关性。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2136843641737859467",
+    "metrics": {
+      "likes": 661,
+      "reposts": 86,
+      "replies": 138,
+      "views": 64917,
+      "bookmarks": 203
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "据《金融时报》报道，亚马逊正与 OpenAI 和 Meta 谈判，拟开放其电商平台供双方 AI Agent 代购下单，此前亚马逊已封堵外部购物机器人逾一年。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136783026927398971",
+    "metrics": {
+      "likes": 229,
+      "reposts": 18,
+      "replies": 63,
+      "views": 60216,
+      "bookmarks": 7
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "summary": "宝玉分享用 AI Agent 改进产品文档排版的实操经验：让 Agent 直接阅读设计规范文章并重点针对中英文混排场景重构 Open Artifacts 文档样式。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2136650169361772612",
+    "metrics": {
+      "likes": 178,
+      "reposts": 19,
+      "replies": 76,
+      "views": 22313,
+      "bookmarks": 222
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "summary": "币安更新用户协议，自 2027 年 1 月 1 日起将部分亚洲用户签约主体由阿联酋阿布扎比持牌公司迁至不丹实体 Binance Asia；CZ 同期发帖盛赞不丹，引发市场对 CRS/CARF 税务合规影响的讨论。",
+    "author": "@cz_binance",
+    "url": "https://x.com/cz_binance/status/2136843432811524466",
+    "metrics": {
+      "likes": 1656,
+      "reposts": 105,
+      "replies": 166,
+      "views": 280445,
+      "bookmarks": 43
+    },
+    "extra_urls": [
+      "https://x.com/PhyrexNi/status/2136722890104193083"
+    ],
+    "why": "阿联酋将于 2027 年 1 月 1 日起实施加密资产税务信息交换框架（CARF），币安在同一时间节点将部分亚洲用户协议主体迁往不丹，直接关系亚洲用户的合规与税务申报边界。",
+    "verify": "已对照 CryptoBriefing 与 BeInCrypto 报道核实币安确已发函通知部分用户自 2027 年 1 月 1 日迁移至不丹实体 Binance Asia；但不丹牌照监管细则及对 CRS/CARF 的实际豁免范围尚待币安官方说明。"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "summary": "Phyrex 推荐一款免费、免注册、开源且支持定制开发和夜间模式的实时加密订单流工具，数据几乎无延迟，引发社区极高收藏量。",
+    "author": "@PhyrexNi",
+    "url": "https://x.com/PhyrexNi/status/2136599799843680709",
+    "metrics": {
+      "likes": 770,
+      "reposts": 155,
+      "replies": 52,
+      "views": 75822,
+      "bookmarks": 1089
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "summary": "据《华尔街日报》披露，朝鲜黑客在涉案超 4 亿美元的加密货币盗窃行动中，系统性使用了 Gemini、Claude、ChatGPT 和 Grok 等美国主流 AI 工具。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136696213651014089",
+    "metrics": {
+      "likes": 1043,
+      "reposts": 124,
+      "replies": 121,
+      "views": 76295,
+      "bookmarks": 69
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "summary": "链上追踪显示，巨鲸地址 bc1pjc 四个月前以 62,576 美元均价买入 1,200 枚 BTC（7509 万美元），浮盈一度超 2800 万美元未止盈，近日全数转入币安（5646 万美元），实亏逾 1800 万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2136696684998750370",
+    "metrics": {
+      "likes": 311,
+      "reposts": 21,
+      "replies": 107,
+      "views": 64919,
+      "bookmarks": 16
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "summary": "链上监测到 Tether 国库向韩国最大交易所 Upbit 转入 1.4 亿枚 USDT（约 1.399 亿美元）。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2136810274321502698",
+    "metrics": {
+      "likes": 123,
+      "reposts": 11,
+      "replies": 24,
+      "views": 66292,
+      "bookmarks": 1
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "summary": "行业人士 Brian Russ 在 CoinDesk 访谈中谈比特币清仓底线，称决定性条件在于网络是否出现资产冻结与硬分叉争议。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2136582773489934499",
+    "metrics": {
+      "likes": 66,
+      "reposts": 5,
+      "replies": 38,
+      "views": 43677,
+      "bookmarks": 4
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "summary": "人民日报客户端连续三天发文批驳“经济寒冬论”，将其比作“流感病毒”并回应民众“赚钱难”“就业难”焦虑，呼吁适应转型并学习 AI 技能；相关报道评论区遭网民集中嘲讽，部分视频与评论随后受限或下架。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136834417599660385",
+    "metrics": {
+      "likes": 348,
+      "reposts": 29,
+      "replies": 72,
+      "views": 81150,
+      "bookmarks": 84
+    },
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2136829384380322231"
+    ],
+    "why": "年末官方密集发声对冲悲观经济叙事，但舆论场出现明显温差，折射出宏观预期引导与居民切身就业收入体感之间的张力。",
+    "verify": "已对照《联合早报》12 月 24 日报道核实人民日报确发文批驳“经济寒冬论”并称之为“人为制造的流感病毒”；评论区嘲讽及部分视频下架情况源自网友投稿，独立核验有限。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "summary": "北大教授 Michael Pettis 引述《金融时报》称，随着当局加大对富人海外及历史欠税追缴力度，中国今年个人所得税收入预计达创纪录的 2 万亿元人民币（约 3000 亿美元，占 GDP 约 1.4%）。",
+    "author": "@michaelxpettis",
+    "url": "https://x.com/michaelxpettis/status/2136712125481406744",
+    "metrics": {
+      "likes": 319,
+      "reposts": 64,
+      "replies": 21,
+      "views": 78522,
+      "bookmarks": 83
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "summary": "北京移动发布反诈公告，自 12 月 24 日起陆续关闭用户接收境外电话和短信功能并改为“按需保留”，此前天津移动已对长期未用用户实施类似关闭措施。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136849517932630362",
+    "metrics": {
+      "likes": 198,
+      "reposts": 25,
+      "replies": 33,
+      "views": 45292,
+      "bookmarks": 63
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "summary": "围绕近期“社保挂靠代缴被定性违法并清退罚款”的舆论发酵，网友热议社保政策前后不一与“视同缴纳”制度公平性争议。",
+    "author": "@KyxBtc",
+    "url": "https://x.com/KyxBtc/status/2136681652021854582",
+    "metrics": {
+      "likes": 306,
+      "reposts": 17,
+      "replies": 31,
+      "views": 27623,
+      "bookmarks": 18
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "summary": "《华尔街日报》中文网分析指出，尽管美国在英伟达 AI 芯片上领先，但中国牢牢掌控战略关键矿产开采与金属加工环节，构成美国 AI 产业链的底层瓶颈。",
+    "author": "@ChineseWSJ",
+    "url": "https://x.com/ChineseWSJ/status/2136819322047562173",
+    "metrics": {
+      "likes": 24,
+      "reposts": 2,
+      "replies": 7,
+      "views": 15577,
+      "bookmarks": 3
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "summary": "综合港媒报道，今年圣诞期间中国各地“不过洋节”执行尺度不一，上海、深圳、重庆等地多家商场临时撤除圣诞树或缩减跨年倒数活动，而部分商圈仍正常保留节日装饰。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2136848191807201460",
+    "metrics": {
+      "likes": 32,
+      "reposts": 5,
+      "replies": 7,
+      "views": 10340,
+      "bookmarks": 8
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "summary": "波兰军方证实一架俄罗斯无人机侵犯波兰领空并在波兰境内坠毁，引发北约东翼安全局势再度升温。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136909095596908582",
+    "metrics": {
+      "likes": 1871,
+      "reposts": 206,
+      "replies": 46,
+      "views": 144382,
+      "bookmarks": 41
+    },
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2136919154414461271"
+    ],
+    "why": "俄乌圣诞停火结束后战事迅速外溢至北约成员国波兰领土，直接触及北约防空拦截与集体防御红线，推升地缘避险情绪。",
+    "verify": "已对照路透社及《莫斯科时报》12 月 26 日报道核实波兰军方确认俄无人机侵入领空并坠毁于波兰境内；合并引用的 @visegrad24（立场账号）称“自杀式无人机袭击波兰”措辞更激进，具体机型、是否蓄意及伤亡情况尚待波兰官方调查。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "summary": "尼日利亚包奇州政府大楼门前圣诞救济品发放现场发生严重踩踏，至少 20 名女性遇难；此前一天该国卡拉巴尔刚发生致 19 人死亡的踩踏事故。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2136907553028391088",
+    "metrics": {
+      "likes": 2251,
+      "reposts": 1271,
+      "replies": 198,
+      "views": 179899,
+      "bookmarks": 263
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "summary": "巴勒斯坦官员向 BBC 透露，因担忧以色列实施暗杀行动，土耳其已将哈马斯领导人置于严密安全保护之下。",
+    "author": "@BBCWorld",
+    "url": "https://x.com/BBCWorld/status/2136901524399735263",
+    "metrics": {
+      "likes": 626,
+      "reposts": 187,
+      "replies": 152,
+      "views": 277822,
+      "bookmarks": 153
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "summary": "消息称伊拉克军队进入巴格达部署，称旨在防范真主党旅（Kata'ib Hezbollah）及其他与伊朗革命卫队关联武装组织。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2136904825942266279",
+    "metrics": {
+      "likes": 1441,
+      "reposts": 270,
+      "replies": 17,
+      "views": 56155,
+      "bookmarks": 61
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "summary": "美国联邦债务在 2026 年第四季度迄今大增 6930 亿美元至创纪录的 40.87 万亿美元，2026 年全年已激增 2.44 万亿美元，日均增债约 80 亿美元。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2136917535555547434",
+    "metrics": {
+      "likes": 708,
+      "reposts": 126,
+      "replies": 136,
+      "views": 113855,
+      "bookmarks": 67
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "summary": "研究显示自 2010 年以来美国年轻人线下社交时间锐减近 50%，称自己“没有密友”的美国人比例从 1990 年的 3% 飙升至 2024 年的 17%。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2136915199890497759",
+    "metrics": {
+      "likes": 963,
+      "reposts": 106,
+      "replies": 74,
+      "views": 101891,
+      "bookmarks": 123
+    },
+    "extra_urls": []
+  }
+]
