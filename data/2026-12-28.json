@@ -1,0 +1,434 @@
+[
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "Google DeepMind 宣布为最新 Gemini 模型上线专门的密码分析安全防护，在与美国政府接洽后开始禁止用户利用 Gemini 破解广泛使用的主流加密算法。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2137277632958050501",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 834,
+      "reposts": 117,
+      "replies": 30,
+      "views": 109722,
+      "bookmarks": 54
+    },
+    "why": "前沿大模型在密码分析与安全攻防上的能力已触发国家级安全红线，意味着 AI 实验室正加速将特定数学与加密研究纳入与生化核武器同级的高危管控范围。",
+    "verify": "已对照 Google DeepMind 官方博客《Dedicated cryptanalysis safeguards for Gemini》及 TechCrunch、Business Insider 报道核实确有此项防护更新；具体哪些加密算法或学术研究场景会触发拦截、是否存在误杀，官方尚未公开细则。"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "宝玉解读近期 AI 工程圈热词「shift left（检查前置）」：每当发现自己在反复纠正智能体时，就应让智能体把校验步骤前置到流程上游，避免错误层层放大。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2137109582929449404",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 375,
+      "reposts": 45,
+      "replies": 129,
+      "views": 34813,
+      "bookmarks": 477
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 展示用 AI（Astra）重建滑铁卢战役中拿破仑的战场视角，尝试借助 AI 空间推演解答「拿破仑在开战前能否看见普鲁士援军」的历史争议。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2136975538455531859",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 323,
+      "reposts": 18,
+      "replies": 146,
+      "views": 37613,
+      "bookmarks": 82
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "数据显示美国企业今年将 142,393 个裁员岗位归因于 AI，较 2025 年激增 160%；但同期全美总裁员规模反而下降 41%，折射出 AI 既在替代岗位也成了企业裁员的「叙事出口」。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137171884793831904",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 175,
+      "reposts": 10,
+      "replies": 65,
+      "views": 40922,
+      "bookmarks": 10
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "黄仁勋在 No Priors 播客中称英伟达将成为「前沿 AI 模型公司」，并列出五条开源模型产品线：Nemotron（语言）、Cosmos（物理 AI）、GR00T（人形机器人）、Alpamayo（自动驾驶）和 BioNeMo（生物学）。",
+    "author": "@qinbafrank",
+    "url": "https://x.com/qinbafrank/status/2137071680459850007",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 85,
+      "reposts": 14,
+      "replies": 33,
+      "views": 21430,
+      "bookmarks": 51
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "梳理对比 a16z《Big Ideas 2027》与 YC 2027 创业方向清单：两大硅谷顶级机构不约而同押注 AI 进入物理世界，重点聚焦机器人、数据中心、工业基础设施与 AI 驱动的新商业模式。",
+    "author": "@FinanceYF5",
+    "url": "https://x.com/FinanceYF5/status/2137026237969183224",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 89,
+      "reposts": 17,
+      "replies": 14,
+      "views": 8890,
+      "bookmarks": 91
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI",
+    "summary": "援引央视新闻及赛迪研究院报告：2026 年中国人形机器人出货量占全球九成以上，上半年整机产品超 400 款、产量超 4 万台（全年预计破 10 万台），前 9 个月智能仿生机器人出口近 1.7 万台、出口额 14.17 亿元。",
+    "author": "@zengying1107",
+    "url": "https://x.com/zengying1107/status/2137191385090465939",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 35,
+      "reposts": 3,
+      "replies": 26,
+      "views": 14837,
+      "bookmarks": 7
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Crypto",
+    "summary": "链上监测显示，巨鲸地址 bc1qu9 再次从 OKX 提出 359.3 枚 BTC（约 1,768 万美元），近 2 个月累计从 OKX 提币 8,698.8 枚 BTC（约 5.448 亿美元，均价 62,631 美元），目前账面浮亏约 1.12 亿美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137146446415826969",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 233,
+      "reposts": 12,
+      "replies": 68,
+      "views": 52176,
+      "bookmarks": 6
+    },
+    "why": "在比特币深度回调、5 万美元关口反复拉锯之际，单一大户逆势持续从交易所提币囤货，反映部分长线资金仍在左侧分批吸筹，但也承受着显著浮亏压力。",
+    "verify": "已对照 Lookonchain 链上地址追踪记录核实提币数额与均价测算；但该地址的实际归属主体（机构或个人）及是否存在合约/场外对冲仓位，无法仅凭单条链上数据证实。"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Crypto",
+    "summary": "美国 M2 货币供应量创下 23.62 万亿美元历史新高，同比增长 6.2% 创 2022 年 4 月以来最快增速；同期比特币本月第三次上探 5 万美元关口并在 4.9 万美元附近震荡，市场热议 BTC 是否将重现跟随 M2 流动性的走势。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137262480774607290",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137217205011988502"
+    ],
+    "metrics": {
+      "likes": 201,
+      "reposts": 30,
+      "replies": 52,
+      "views": 32587,
+      "bookmarks": 9
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Crypto",
+    "summary": "链上监测发现一新建钱包从 Bybit 提出 251,326 枚 VVV（约 836 万美元）并一次性全部质押。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137080929676087425",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 243,
+      "reposts": 11,
+      "replies": 46,
+      "views": 53587,
+      "bookmarks": 7
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Crypto",
+    "summary": "The Block 链上分析显示，Coinbase 圣诞节 8,600 万美元被盗案黑客疑在作案前测试了「99% 提币脚本」，43 个钱包跨 Ethereum、Base、Arbitrum 和 Optimism 提走约 8,140 万美元 USDC 及 500 万美元 cbBTC。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2137185206398591130",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 89,
+      "reposts": 15,
+      "replies": 39,
+      "views": 21816,
+      "bookmarks": 13
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Crypto",
+    "summary": "土耳其加密交易所 Paribu 发布被黑初步调查报告指出，攻击者利用先进 AI 工具，将原本需要数月的测试与漏洞分析压缩至几分钟内完成。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2137072642335371434",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 54,
+      "reposts": 6,
+      "replies": 40,
+      "views": 21146,
+      "bookmarks": 8
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Crypto",
+    "summary": "解析中国尚未加入 OECD 加密资产税务申报框架（CARF）的原因：由于 2021 年起境内禁止加密货币交易，国内缺乏合法持牌加密服务提供商作为申报主体，暂无参与自动信息交换的制度基础。",
+    "author": "@qinbafrank",
+    "url": "https://x.com/qinbafrank/status/2137153613738975314",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 59,
+      "reposts": 7,
+      "replies": 12,
+      "views": 20058,
+      "bookmarks": 20
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国内形势",
+    "summary": "上海网约车清退引发「打车难」持续发酵：知乎万赞文章用排队模型测算，假设原本 85% 车辆在载客，总数减少 11% 会令乘客可调用空车锐减 73%；多位被清退司机与大 V 亦下场热议合规成本与运力冲击。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137176672734781486",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2137181706775925042",
+      "https://x.com/whyyoutouzhele/status/2137227004365697219"
+    ],
+    "metrics": {
+      "likes": 1565,
+      "reposts": 142,
+      "replies": 41,
+      "views": 236989,
+      "bookmarks": 705
+    },
+    "why": "超一线城市网约车合规清退暴露出供需紧平衡下的非线性冲击效应，直接影响市民通勤体验与灵活就业群体生计，引发舆论对精细化治理与「降本增效」边际风险的广泛讨论。",
+    "verify": "已对照新浪新闻等国内媒体对「清退 11% 在线车辆致接驾时长大涨 28%、空车减少七成」的专题报道核实核心争议；但 85% 载客率为知乎文章的简化模型假设，全城真实运力缺口及后续调度数据尚待上海市交通委官方公布。",
+    "tags": [
+      "立场账号",
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国内形势",
+    "summary": "新版《铁路客运价格规则》今起（12 月 28 日）正式施行：动车组及普速软座、软卧实行市场调节价，铁路企业可按季节、日期、时段、客流实行折扣浮动；普速硬座、硬卧继续实行政府定价。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137221971142131994",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 291,
+      "reposts": 24,
+      "replies": 43,
+      "views": 84851,
+      "bookmarks": 79
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国内形势",
+    "summary": "《南华早报》报道中国研发出新型脉冲装置，可将传统炮弹改装为低成本智能制导弹头。",
+    "author": "@SCMPNews",
+    "url": "https://x.com/SCMPNews/status/2137182993798296040",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 82,
+      "reposts": 23,
+      "replies": 1,
+      "views": 9381,
+      "bookmarks": 17
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国内形势",
+    "summary": "德国之声引述路透社独家报道，字节跳动、阿里巴巴和腾讯等中国科技巨头已承诺采购超 200 万颗英特尔 AI 芯片，潜在交易额高达 220 亿美元，但仍面临美国监管审批及对英特尔 CEO 陈立武政治审视的不确定性。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2137190513988272569",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 42,
+      "reposts": 13,
+      "replies": 7,
+      "views": 12791,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国内形势",
+    "summary": "《南华早报》报道在市场下行与经济承压背景下，越来越多中国年轻人的提前退休（FIRE）计划难以实现。",
+    "author": "@SCMPNews",
+    "url": "https://x.com/SCMPNews/status/2137193233721725091",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 40,
+      "reposts": 6,
+      "replies": 1,
+      "views": 8681,
+      "bookmarks": 12
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "Axios 独家披露，白宫向美国国会发出警告称，限制对华芯片出口的立法将使中国大陆进攻台湾变得「不可避免」。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137278342835609882",
+    "extra_urls": [
+      "https://x.com/Maks_NAFO_FELLA/status/2137260487251509754",
+      "https://x.com/clashreport/status/2137259052308570606"
+    ],
+    "metrics": {
+      "likes": 565,
+      "reposts": 54,
+      "replies": 44,
+      "views": 60897,
+      "bookmarks": 54
+    },
+    "why": "白宫罕见以台海冲突风险为由反向施压国会芯片出口管制法案，凸显特朗普政府与国会鹰派在对华科技封锁尺度及地缘战略上的尖锐分歧，直接牵动半导体供应链与台海局势预期。",
+    "verify": "已对照 Axios 12 月 27 日独家报道《Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"》核实核心措辞与背景；但该警告属于白宫面向共和党议员的内部游说信息，国会后续立法走向及中方回应尚待观察。"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "特朗普称古巴正在秘密制造导弹和无人机并表示「美国有机会解放古巴」；古巴总统强硬回应称面对美方日益加剧的军事威胁，将「捍卫主权到底」。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2137288162791903711",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2137288869230084225",
+      "https://x.com/visegrad24/status/2137290085372670132",
+      "https://x.com/Polymarket/status/2137283816721207351"
+    ],
+    "metrics": {
+      "likes": 1643,
+      "reposts": 165,
+      "replies": 147,
+      "views": 65198,
+      "bookmarks": 61
+    },
+    "why": "继美方协助扣押运往古巴柴油后，特朗普直接释放带有政权更迭意味的强硬表态，美古关系骤然升温，西半球地缘摩擦风险明显上升。",
+    "verify": "已对照 Infobae、Clash Report 等媒体报道核实特朗普公开言论，且福克斯新闻披露五角大楼已向佛州调派加油机；但「古巴制造导弹和无人机」系美方单方面指控，尚未获独立情报或第三方核实。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "瑞银（UBS）报告显示，全球亿万富翁总财富今年飙升近 25% 至创纪录的 19.7 万亿美元，亿万富翁人数首次突破 3,000 人。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137262488324588027",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 799,
+      "reposts": 113,
+      "replies": 101,
+      "views": 112649,
+      "bookmarks": 52
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "盖洛普（Gallup）民调显示，53% 的美国人支持由政府主导的医疗体系（较去年的 46% 显著上升），为该机构 16 年来开展此项调查首次过半。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137277587718025406",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 605,
+      "reposts": 54,
+      "replies": 144,
+      "views": 90740,
+      "bookmarks": 20
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "日本取消无驾驶座自动驾驶车辆必须配备方向盘、踏板和后视镜的法规要求，目标在 2030 年前部署 10,000 辆 L4 级自动驾驶出租车与公交车。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2137267528628093204",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 632,
+      "reposts": 65,
+      "replies": 21,
+      "views": 98223,
+      "bookmarks": 43
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "伊朗高级官员向路透社透露，美国本月初已向伊朗发出希望举行直接会谈的信息，德黑兰方面尚未作出回应。",
+    "author": "@DeItaone",
+    "url": "https://x.com/DeItaone/status/2137277026255933847",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 296,
+      "reposts": 38,
+      "replies": 29,
+      "views": 90805,
+      "bookmarks": 22
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "category": "国际形势",
+    "summary": "美股市场广度显著改善：标普 500 成分股中站上 50 日均线的比例上周大涨 10 个百分点至 52%，创 12 月 10 日以来新高。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2137281110853706169",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 309,
+      "reposts": 28,
+      "replies": 50,
+      "views": 72941,
+      "bookmarks": 35
+    }
+  }
+]
