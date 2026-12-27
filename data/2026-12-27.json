@@ -428,5 +428,221 @@
       "bookmarks": 123
     },
     "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "OpenAI 与 Anthropic 正以最高 29.5 万美元年薪招聘“社区沟通经理”，专门负责游说美国地方社区接受新建 AI 数据中心。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137023915968909377",
+    "metrics": {
+      "likes": 316,
+      "reposts": 37,
+      "replies": 72,
+      "views": 34563,
+      "bookmarks": 64
+    },
+    "extra_urls": [],
+    "why": "大模型军备竞赛的瓶颈正从芯片与算法向物理基础设施（电力、土地与地方社区阻力）转移，头部 AI 实验室开出近 30 万美元高薪公关地方社区，凸显算力基建落地的现实阻力正在加大。",
+    "verify": "已对照 Hirify 上 Anthropic 发布的“Community Engagement Manager (AI Data Centers)”在招职位核实，标注年薪区间确为 26.5 万至 29.5 万美元。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "领英联合创始人 Reid Hoffman 警告，由 AI 驱动的“网络安全末日（cybersecurity apocalypse）”已经开始。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137038512100708800",
+    "metrics": {
+      "likes": 188,
+      "reposts": 32,
+      "replies": 39,
+      "views": 15291,
+      "bookmarks": 18
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "edition": "午报",
+    "summary": "博主向阳乔木实测开启 Codex/Astra 持续模式通宵运行 12 小时 26 分钟，自动完成 Sip 应用的 iPad 版开发且功能完整，引发中文 AI 开发者社区热议。",
+    "author": "@vista8",
+    "url": "https://x.com/vista8/status/2136981197972742645",
+    "metrics": {
+      "likes": 46,
+      "reposts": 5,
+      "replies": 78,
+      "views": 7938,
+      "bookmarks": 17
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "比特币正逼近史上首次“连续两年年度收跌”纪录：2025 年微跌约 6%，2026 年迄今跌幅约 44%，打破此前每次下跌次年均收涨的历史规律。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137013301280223559",
+    "metrics": {
+      "likes": 192,
+      "reposts": 36,
+      "replies": 71,
+      "views": 28226,
+      "bookmarks": 7
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "加纳央行将加密货币牌照发放列为 2027 年核心监管优先事项，将依据 2025 年通过的法案对加密企业实施持牌监管。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136968007666512221",
+    "metrics": {
+      "likes": 290,
+      "reposts": 52,
+      "replies": 46,
+      "views": 32452,
+      "bookmarks": 17
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Crypto",
+    "edition": "午报",
+    "summary": "Blockstream CEO Adam Back 提出比特币抗量子签名折中方案，建议引入可选开关，允许持币者在抗量子签名落地后自主选择何时停用现有签名机制。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2136998205476782271",
+    "metrics": {
+      "likes": 189,
+      "reposts": 17,
+      "replies": 51,
+      "views": 29244,
+      "bookmarks": 9
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "央视新闻频道播出专题节目批判互联网“伪史论”，起底“西史辨伪”“唐朝不存在”等论调及卖课引流套路，专家警告随意否定他国文明的逻辑正反噬自身历史叙事并建议平台降权。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137020652406411607",
+    "metrics": {
+      "likes": 110,
+      "reposts": 19,
+      "replies": 24,
+      "views": 23339,
+      "bookmarks": 25
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "继许艺馨事件后，又一名广东华为前员工晒出离职短信发文声援，控诉职场精神霸凌与“耗材”文化，相关帖文据称在墙内获得超 5.2 万点赞。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2136998000689872902",
+    "metrics": {
+      "likes": 365,
+      "reposts": 36,
+      "replies": 39,
+      "views": 39145,
+      "bookmarks": 46
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国内形势",
+    "edition": "午报",
+    "summary": "网友反映 12 月 26 日大批哪吒汽车（合众新能源）职工聚集浙江桐乡市政府附近维权，称公司拖欠 3000 余名职工约 4.6 亿元工资，且破产管理人在第三次债权人会议后失联。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137010578405421313",
+    "metrics": {
+      "likes": 49,
+      "reposts": 7,
+      "replies": 6,
+      "views": 15025,
+      "bookmarks": 8
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "多米尼加在美国协助下扣押 MV Grace 号货轮上运往古巴的 7.02 万加仑柴油（价值约 51.6 万美元），当局称这批分装于 10 个集装箱的燃油存在申报不符。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137035186034626878",
+    "metrics": {
+      "likes": 700,
+      "reposts": 76,
+      "replies": 43,
+      "views": 79779,
+      "bookmarks": 51
+    },
+    "extra_urls": [],
+    "why": "这是近期美古紧张局势升温后的实质性海上拦截行动，直接卡住古巴紧缺的能源补给线；结合美舰逼近古巴及美军向关塔那摩调动，美国对古巴的海上封锁与施压正由威慑转向落地。",
+    "verify": "已对照半岛电视台（12 月 27 日）、《华盛顿邮报》（12 月 26 日）及多米尼加媒体 Acento 报道核实，扣押数量、货轮与申报异常细节一致。"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "真主党证实其最高军事领导人在以色列空袭中身亡；此前以军于 12 月 26 日在贝鲁特以南发动定点空袭，目标直指真主党参谋长 Bilal Abu Issa。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2137041658369991155",
+    "metrics": {
+      "likes": 178,
+      "reposts": 37,
+      "replies": 12,
+      "views": 24026,
+      "bookmarks": 5
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2026-12-27",
+    "category": "国际形势",
+    "edition": "午报",
+    "summary": "马斯克宣布，SpaceX 将尽快向所有在上周首批划转后完成账户申领的美国儿童账户各划转 2 股 SpaceX 股票。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2137009519335182585",
+    "metrics": {
+      "likes": 39816,
+      "reposts": 3367,
+      "replies": 2802,
+      "views": 1768521,
+      "bookmarks": 829
+    },
+    "extra_urls": []
   }
 ]
