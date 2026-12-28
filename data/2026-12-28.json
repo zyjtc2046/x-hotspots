@@ -430,5 +430,223 @@
       "views": 72941,
       "bookmarks": 35
     }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Menlo Ventures 投资人 Deedy 指出，云服务诞生约 20 年后，Google Cloud 预计将于下季度（2026 Q4）超越 Azure，并有望在 2027 年底反超 AWS 成为全球第一大云厂商，头部三大超大规模云年化营收规模正迈向 5,000 亿美元以上。",
+    "author": "@deedydas",
+    "url": "https://x.com/deedydas/status/2137359308333756543",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1056,
+      "reposts": 79,
+      "replies": 73,
+      "views": 72542,
+      "bookmarks": 260
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "前白宫 AI 事务主管 David Sacks 警告称，由于大规模部署缺乏监管的 AI 智能体集群（unsupervised AI agent swarms），Anthropic 是当前「风险最高的超级智能公司」。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137389882351796720",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 628,
+      "reposts": 60,
+      "replies": 50,
+      "views": 34737,
+      "bookmarks": 41
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "AI 工程社区主理人 swyx 分享 Hacker News 单机架构现状：近 10 年硬件架构几乎未变（单台 8 核 Xeon E5-2637 v4 + FreeBSD + 镜像 SSD），如今依然稳定承载每天 7,000 万次来自人类与 AI 智能体的访问。",
+    "author": "@swyx",
+    "url": "https://x.com/swyx/status/2137315027711643712",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 125,
+      "reposts": 5,
+      "replies": 109,
+      "views": 14294,
+      "bookmarks": 39
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Sui 生态老牌去中心化交易所 Turbos Finance（累计交易量曾超 111 亿美元、一度位居 Sui 生态第二）宣布有序关停业务，用户需在 2027 年 2 月 26 日前提取资产。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137379158531481976",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2137392983788130397"
+    ],
+    "metrics": {
+      "likes": 159,
+      "reposts": 18,
+      "replies": 33,
+      "views": 27470,
+      "bookmarks": 5
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "链上监测显示，日本比特币财库公司 Metaplanet 过去两天共接收 7,832 枚 BTC（价值约 3.888 亿美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137361117433442538",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 125,
+      "reposts": 11,
+      "replies": 65,
+      "views": 34187,
+      "bookmarks": 5
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "吴说援引 The Block 数据称，比特币挖矿难度于 12 月 27 日下调 5.94% 至 126.67T，年内累计下跌 14.6%、共经历 14 次下调创历史新高，2026 年或成比特币自 2009 年上线以来首次出现年度挖矿难度负增长；12 月前 22 天十大矿企合计抛售约 17,021 枚 BTC 创 2018 年以来单月新高。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2137385013843014122",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 22,
+      "reposts": 2,
+      "replies": 24,
+      "views": 11781,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "京沪高铁今起（12 月 28 日）正式开行「一站直达」标杆列车，北京与上海间最快旅途时间压缩至 4 小时 08 分。",
+    "author": "@PDChina",
+    "url": "https://x.com/PDChina/status/2137383043367411841",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 13,
+      "reposts": 5,
+      "replies": 0,
+      "views": 3066,
+      "bookmarks": 1
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "上海 China GT 赛车碰撞起火事故 104 天后官方追责落地：上海市体育局通报赛事承办方未按要求开展赛前消防演练、罚款 50 万元；中汽摩联承认负责消防救援的裁判未在第一时间出动（首辆快速消防车 66 秒后才抵达，参赛车手 16 秒即弃赛施救）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137403165213401563",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 27,
+      "reposts": 0,
+      "replies": 3,
+      "views": 5162,
+      "bookmarks": 3
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "特朗普表态称不会签署国会两党压倒性通过的对华 AI 芯片出口管制法案，警告限制先进芯片对华出口「危险且可能引发第三次世界大战」，但同时表示不会行使否决权、将任其自动生效成为法律；受此消息影响，今日亚太股市及芯片板块早盘承压。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2137305743741313414",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137330311155302736",
+      "https://x.com/nytchinese/status/2137372385011810802"
+    ],
+    "metrics": {
+      "likes": 3434,
+      "reposts": 303,
+      "replies": 243,
+      "views": 434845,
+      "bookmarks": 196
+    },
+    "why": "在早报提及白宫私下警告国会后，特朗普今晨公开定调「不签但放行」，意味着美方对华先进 AI 芯片出口管制将在 2027 年初正式落地成法，直接冲击英伟达/英特尔对华算力供应链并放大中方反制与地缘摩擦预期。",
+    "verify": "已对照路透社（Reuters）及纽约时报中文网今日报道核实特朗普公开声明与「不签署但放行成法」的程序状态；法案最终落地后的具体执行细则及中方反制措施尚待后续披露。"
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "特朗普公开猛烈抨击美联储，称其为美国「最大、最危险的敌人（不是中国、俄罗斯或其他任何人）」，并要求美国拥有全球最低的利率。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2137377112197644295",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137383248372097254"
+    ],
+    "metrics": {
+      "likes": 2222,
+      "reposts": 241,
+      "replies": 208,
+      "views": 158667,
+      "bookmarks": 70
+    },
+    "why": "总统在年末关键节点再度正面施压美联储独立性与利率政策，加剧市场对 2027 年美国货币政策路径、美元信用及美债收益率波动的担忧，直接牵动美股与加密市场流动性预期。",
+    "verify": "已对照 CNBC 今日《The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump》报道核实原话属实；美联储方面目前尚未对此作出正式回应。"
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美国贫富分化再创新高：最富有的 10% 美国家庭目前持有创纪录的 4.0 万亿美元货币市场基金资产（自 2022 Q1 以来大增 113%），是 50%-90% 群体（1.0 万亿美元）的 4 倍、底层 50% 家庭（560 亿美元）的约 71 倍。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2137379258531991932",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 555,
+      "reposts": 84,
+      "replies": 82,
+      "views": 89227,
+      "bookmarks": 75
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "韩国延世大学遭遇重大网络攻击，导致学生及教职员工的敏感数据泄露，包括银行账户信息与居民身份证号码。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137388317251367245",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 377,
+      "reposts": 78,
+      "replies": 18,
+      "views": 29500,
+      "bookmarks": 31
+    }
   }
 ]
