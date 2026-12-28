@@ -648,5 +648,235 @@
       "views": 29500,
       "bookmarks": 31
     }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "宝玉分享 Thariq 的防 AI「slop」提示词技巧：要求模型在执行过程中随时记录未在提示词中写明的审美与设计取舍，并在完成后附上每条决策考虑过的备选方案清单，便于人工把控生成质量。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2137437601707487394",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 194,
+      "reposts": 31,
+      "replies": 97,
+      "views": 19005,
+      "bookmarks": 291
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "Anthropic 陷隐私争议：被曝在 Claude Desktop 中暗中部署代号「Umber Finch」的设备检测扫描器以追查账号倒卖者，引发「涉嫌夹带间谍软件」与法律风险的强烈批评，目前官方已紧急关停该测试。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2137425104686489671",
+    "extra_urls": [
+      "https://x.com/GaryMarcus/status/2137508259355639838"
+    ],
+    "metrics": {
+      "likes": 224,
+      "reposts": 14,
+      "replies": 58,
+      "views": 75168,
+      "bookmarks": 76
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 指出，随着 AI 发展，未来公司董事会与独立审计师的法定职责可能要求其配备拥有企业全量数据访问权限的专属 AI 智能体，尽管现阶段董事会在法律上仍倾向于依赖管理层汇报。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2137462722614776066",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 140,
+      "reposts": 13,
+      "replies": 123,
+      "views": 14206,
+      "bookmarks": 29
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "受特朗普宣布美军对古巴发动军事打击的突发地缘冲击影响，比特币短线急挫并跌破 48,000 美元关口。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2137448618206310877",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 4825,
+      "reposts": 520,
+      "replies": 434,
+      "views": 354003,
+      "bookmarks": 149
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "沉寂半年后，Mt. Gox 钱包在 1 小时内转移 34,358 枚 BTC（价值约 16.6 亿美元）至新地址；若属对外转出，其已知链上持仓将仅剩约 28.8 枚 BTC。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137418372161946020",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137436086225801495",
+      "https://x.com/WuBlockchain/status/2137421886246318540"
+    ],
+    "metrics": {
+      "likes": 937,
+      "reposts": 107,
+      "replies": 169,
+      "views": 131979,
+      "bookmarks": 72
+    },
+    "why": "Mt. Gox 持仓长期是比特币市场最大的潜在抛压悬剑之一；若此次 16.6 亿美元转账流向外部赔付或托管方，其追踪余额将骤降至不足 29 枚 BTC，在比特币受美古冲突拖累跌破 4.8 万美元的脆弱时点上，极易放大短期恐慌与抛压预期。",
+    "verify": "已对照 The Block、CoinDesk 12 月 28 日报道及 Arkham / Lookonchain 链上记录核实 34,358 枚 BTC 分批转入新钱包；但此次转移究竟属于新一轮债权人赔付准备还是托管方内部冷钱包归集整理，目前受托人尚未发布正式公告。"
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "链上追踪发现预测市场账户 nuttyosprey0105 疑似存在内幕交易：其在 4 天前投入 5,000 美元押注美军将于 12 月 31 日前打击古巴，现已暴涨至 5.17 万美元，净赚 4.67 万美元（回报率 934%）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137479069755461804",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 125,
+      "reposts": 8,
+      "replies": 22,
+      "views": 40550,
+      "bookmarks": 13
+    },
+    "tags": [
+      "待核实",
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "加密行业刚刚经历有史以来最惨重的圣诞节黑客潮，短短 3 天内至少有 13 个项目遭到攻击。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137489012646387984",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 77,
+      "reposts": 9,
+      "replies": 55,
+      "views": 27469,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "杭州湖滨商圈延安路突发轿车冲撞过街行人事件：杭州警方通报 12 月 28 日 13 时 17 分许发生交通事故致多人受伤（其中 2 人伤势较重），25 岁肇事司机高某某已被控制并排除酒驾嫌疑，事故原因仍在进一步调查。",
+    "author": "@resoundnews",
+    "url": "https://x.com/resoundnews/status/2137458342369144945",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2137508861841997974",
+      "https://x.com/Reuters/status/2137501343552024814"
+    ],
+    "metrics": {
+      "likes": 15,
+      "reposts": 4,
+      "replies": 3,
+      "views": 39552,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "中国多地银行加码回查经营贷：据第一财经与财新报道，虽然业内人士否认网传「倒查十年」说法，但今年以来多地银行确实实质性收紧了经营贷审查，并回查 2022 年以来发放的部分个人贷款。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137503851477340182",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 56,
+      "reposts": 7,
+      "replies": 8,
+      "views": 13472,
+      "bookmarks": 11
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "与中国建交三年后，洪都拉斯国会议长桑布拉诺称台湾为「友好国家」，并表示若总统决定与台湾复交将获得国会多数议员支持；此前该国已有超八成议员签署支持成立友台小组。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137493762180063641",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 74,
+      "reposts": 8,
+      "replies": 9,
+      "views": 20158,
+      "bookmarks": 14
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "特朗普宣布美军对古巴发动「精确军事打击」以摧毁其无人机和导弹设施，哈瓦那传出爆炸声；古巴总统迪亚斯-卡内尔否认拥有进攻性武器并宣布武装力量进入高度戒备，中国、俄罗斯、巴西、南非及欧洲政界相继强烈谴责并要求美方立即停火。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2137504809544737152",
+    "extra_urls": [
+      "https://x.com/disclosetv/status/2137507264663556575",
+      "https://x.com/DeItaone/status/2137508359804755991",
+      "https://x.com/spectatorindex/status/2137502057775112477",
+      "https://x.com/spectatorindex/status/2137505882149900655"
+    ],
+    "metrics": {
+      "likes": 986,
+      "reposts": 206,
+      "replies": 28,
+      "views": 57611,
+      "bookmarks": 29
+    },
+    "why": "这是美国近年来罕见直接对拉美主权国家实施的军事打击，标志着特朗普政府外交与安全策略急剧升级；事件已迅速引发全球主要经济体强烈反应并冲击风险资产（BTC 应声跌破 4.8 万美元），后续是否演变为长期地区冲突或次生制裁将直接影响全球地缘与市场定价。",
+    "verify": "已对照 Reuters、CNN、Washington Post、BBC、NPR 12 月 28 日报道核实特朗普宣布美军对古巴无人机及导弹目标实施精确打击、哈瓦那传出爆炸声及古巴总统迪亚斯-卡内尔的回应；具体伤亡人数、摧毁目标详情以及美方是否发动后续打击目前仍有待独立核实。"
+  },
+  {
+    "date": "2026-12-28",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "新加坡检方正式对科技公司超速国际（Megaspeed）提出刑事起诉，该案处于英伟达芯片违规流向丑闻的风暴中心。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2137506361118208215",
+    "extra_urls": [
+      "https://x.com/bbcchinese/status/2137474658710495273"
+    ],
+    "metrics": {
+      "likes": 7,
+      "reposts": 3,
+      "replies": 3,
+      "views": 19670,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
   }
 ]

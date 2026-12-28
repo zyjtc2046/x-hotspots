@@ -10,6 +10,13 @@
       "ok": 12,
       "failed": [],
       "note": "轻量午报；search_posts_all×12（AI 英文大号/中文 KOL/中英文关键词、Crypto 英文大号/中文大号/中英文关键词、国际英文大号/英文关键词/中文媒体、国内大号/经济科技关键词/社会突发关键词），relevancy 排序，max_results=25，排除转发与回复，不翻页。12 次全部成功、无失败、无重试、无限流。另用网页检索核验特朗普不签署但放行对华芯片管制法案（Reuters/纽约时报）、特朗普抨击美联储（CNBC）、David Sacks 评价 Anthropic、Metaplanet 接收 7,832 BTC、Turbos Finance 关停、京沪高铁 4 小时 08 分一站直达（联合早报）及延世大学遭黑客攻击（Bloomberg），不占 X 额度。已与今日早报 25 条去重。共追加 12 条。"
+    },
+    "晚报": {
+      "window": "北京时间 2026-12-28 12:30 — 19:30（UTC 2026-12-28T04:30Z — 11:30Z）",
+      "queries": 12,
+      "ok": 12,
+      "failed": [],
+      "note": "轻量晚报；search_posts_all×12（AI 英文大号/中文 KOL/中英文关键词、Crypto 英文大号/中文大号/中英文关键词、国际英文大号/英文关键词/中文媒体、国内大号/经济科技关键词/社会突发关键词），relevancy 排序，max_results=25，排除转发与回复，不翻页。12 次全部成功、无失败、无重试、无限流。另用网页检索核验美军打击古巴（Reuters/CNN/BBC/WaPo）、Mt. Gox 转账 34,358 BTC（The Block/CoinDesk）、Anthropic Claude Desktop「Umber Finch」设备检测争议（Digital Trends/TNW）、杭州延安路车祸警方通报（澎湃/正义网）、银行回查经营贷（第一财经/21财经）及洪都拉斯涉台表态（VOA/中央社），不占 X 额度。已与今日早报 25 条及午报 12 条去重。共追加 12 条。"
     }
   }
 }
