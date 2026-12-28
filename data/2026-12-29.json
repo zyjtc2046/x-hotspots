@@ -1,0 +1,484 @@
+[
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "Anthropic 承认 Claude Desktop 曾暗藏未披露的设备扫描模块「Umber Finch」收集部分用户硬件与网络信息，引发隐私争议后官方紧急推送 20.3155.2 版本将其彻底从安装包移除。",
+    "author": "@bobopig57",
+    "url": "https://x.com/bobopig57/status/2137518226422534607",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2137644579335889189",
+      "https://x.com/unusual_whales/status/2137638968661340487"
+    ],
+    "metrics": {
+      "likes": 695,
+      "reposts": 124,
+      "replies": 39,
+      "views": 38094,
+      "bookmarks": 231
+    },
+    "why": "桌面端 AI 客户端拥有极高的本机权限，Anthropic 在未充分告知的情况下静默采集设备信息，直接冲击开发者对头部 AI 实验室隐私边界与信任机制的底线。",
+    "verify": "已对照 ShiftDelete.Net、MLQ.ai 及开发者解包对比（20.3155.2 较 20.3155.1 已删除 umber-finch.bin）核实确已移除且 Anthropic 承认该模块用于反黑产账号农场测试；具体曾覆盖多少用户及历史采集数据是否已彻底销毁，官方尚未披露细则。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 用 AI（Astra）复核 32 张 Gartner AI 技术成熟度曲线（共 1,061 个数据点），对比 Hacker News 讨论热度与英国招聘广告后发现几乎无规律可循，且未找到一个完整走完的周期。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2137568257704165653",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 396,
+      "reposts": 30,
+      "replies": 237,
+      "views": 40951,
+      "bookmarks": 133
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "OpenAI 宣布 Codex 现已支持直接在 iPhone 上用自然语言构建并实时预览调试 iPhone 应用，无需配置 Xcode，已面向 ChatGPT Plus、Pro 与 Business 用户开放。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137651613502455950",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 313,
+      "reposts": 30,
+      "replies": 33,
+      "views": 79707,
+      "bookmarks": 112
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "CrowdStrike 最新监测显示 AI 驱动的网络攻击正以空前速度激增：11 月检测到的 AI 辅助网络入侵数量较 7 月暴增至 91 倍，Salesforce CEO 与美军印太司令部上将呼吁政企联手应对。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2137651935050125791",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 238,
+      "reposts": 36,
+      "replies": 38,
+      "views": 69404,
+      "bookmarks": 40
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "开源离线语音合成模型 NeuTTS 引发中文 AI 圈实测热潮：生成速度约为 M5 的 10 倍且合成音质在线，权重托管在 Hugging Face（需登录同意授权）。",
+    "author": "@vista8",
+    "url": "https://x.com/vista8/status/2137571187857469549",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 217,
+      "reposts": 21,
+      "replies": 33,
+      "views": 12136,
+      "bookmarks": 323
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "「AI 教父」杰弗里·辛顿（Geoffrey Hinton）再次发出安全警告，公开呼吁对 AI 实施严格监管并禁止开源权重模型。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2137654111151542616",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 178,
+      "reposts": 36,
+      "replies": 65,
+      "views": 35347,
+      "bookmarks": 49
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "宝玉评影视飓风用 MCP 驱动 AE 与 Blender 制作动效：相比让 Agent 绕路操作给人类设计的 GUI，直接用代码驱动剪辑与 3D 渲染才是更原生的范式；多位创作者同步分享「Agent 许愿式剪辑」与直连 Blender 渲染实践。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2137618016510570693",
+    "extra_urls": [
+      "https://x.com/oran_ge/status/2137547415318368441",
+      "https://x.com/lxfater/status/2137484262441930942"
+    ],
+    "metrics": {
+      "likes": 91,
+      "reposts": 10,
+      "replies": 32,
+      "views": 8497,
+      "bookmarks": 82
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "AI",
+    "summary": "美国参议员伯尼·桑德斯在 X 上公开质问 OpenAI CEO Sam Altman 囤积枪支、黄金并豪掷 140 万美元升级离网太阳能与应急设施，反问「他们到底知道什么我们不知道的事？」。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2137576763865854181",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137579654156259719"
+    ],
+    "metrics": {
+      "likes": 76,
+      "reposts": 6,
+      "replies": 5,
+      "views": 17165,
+      "bookmarks": 26
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Crypto",
+    "summary": "Strategy 宣布结束连续 8 周增持比特币的纪录，本周暂停购入 BTC，转而投入 2.426 亿美元用于回购旗下优先股 $STRC。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137609844278407595",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 221,
+      "reposts": 23,
+      "replies": 60,
+      "views": 31216,
+      "bookmarks": 8
+    },
+    "why": "作为全球最大企业级比特币买盘，Strategy 在连续 8 周加仓后转向回购自家资本工具，反映其在年末波动期更注重资本结构与股价防卫，短期少了一个重要的机构增量买盘。",
+    "verify": "已对照 Bitcoin Magazine、CryptoGazette 与 CryptoTimes 报道核实 Strategy 确实暂停本周 BTC 购入并将约 2.426 亿美元投入 STRC 回购；下周是否恢复 BTC 常规增持尚未有官方指引。"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Crypto",
+    "summary": "知名高杠杆交易员 AguilaTrades 经历连续清算后重返 Hyperliquid，存入 17.3 万枚 USDC 开出 40 倍杠杆 100 枚 BTC（约 485 万美元）多单，开仓价 $48,249.6、清算价 $47,110.3。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137542577503281249",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 139,
+      "reposts": 5,
+      "replies": 53,
+      "views": 48441,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Crypto",
+    "summary": "链上大额稳定币异动：USDC Treasury 单笔增发 2.5 亿枚 USDC，同期 Tether Treasury 向币安转入 2 亿枚 USDT，年末交易所流动性补给显著升温。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2137554970081648868",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2137600977121276306"
+    ],
+    "metrics": {
+      "likes": 143,
+      "reposts": 12,
+      "replies": 7,
+      "views": 54921,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Crypto",
+    "summary": "12 月 28 日美国加密现货 ETF 资金流更新：比特币 ETF 单日净流入 2,912 枚 BTC（+1.4134 亿美元），7 日净流入 5,045 万美元；以太坊 ETF 单日仅微幅净流入 16 枚 ETH，近 7 日净流出 920 万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2137543839288308008",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 96,
+      "reposts": 5,
+      "replies": 35,
+      "views": 41651,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Crypto",
+    "summary": "链上监测发现 Avalanche 链上高达 93.6% 的 USDe 集中在单一鲸鱼地址的 Aave V4 循环贷仓位中，该地址自 10 月底起持续抵押 USDe 借出 USDT 再换回 USDe 加杠杆。",
+    "author": "@EmberCN",
+    "url": "https://x.com/EmberCN/status/2137466573434872111",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 70,
+      "reposts": 2,
+      "replies": 30,
+      "views": 32013,
+      "bookmarks": 17
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国内形势",
+    "summary": "特朗普在社交媒体再度称台湾是中国的一部分，WSJ 记者魏玲灵引述中方消息称「北京极为欣喜」；与此同时，特朗普表示不签署但也不阻止国会《2026 年出口管制现代化法案》于明年 1 月 1 日自动生效。",
+    "author": "@Lingling_Wei",
+    "url": "https://x.com/Lingling_Wei/status/2137557747910463595",
+    "extra_urls": [
+      "https://x.com/wangjupaian/status/2137333739713921144"
+    ],
+    "metrics": {
+      "likes": 378,
+      "reposts": 150,
+      "replies": 0,
+      "views": 115324,
+      "bookmarks": 97
+    },
+    "why": "美方在台海政治表述上释放罕见松动信号的同时，对华 AI 芯片出口管制却通过立法进一步刚性化，显示中美博弈正呈现「政治话术交易化、科技封锁制度化」的并行格局。",
+    "verify": "已对照路透社（Reuters）及半岛电视台（Al Jazeera）12 月 27–28 日报道核实特朗普确实在社媒称台湾是中国一部分（台方已驳斥）且确认放行《2026 年出口管制现代化法案》生效；「北京极为欣喜」为 WSJ 记者引述的匿名中方消息源，尚无中国官方公开表态佐证。"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国内形势",
+    "summary": "特朗普对台表态与《2026 年出口管制现代化法案》生效前夕，市场密集重估美股 AI 芯片供应链（NVDA、TSM、ASML、AVGO）的地缘政治风险溢价。",
+    "author": "@outliercapx",
+    "url": "https://x.com/outliercapx/status/2137306654303556003",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 315,
+      "reposts": 36,
+      "replies": 26,
+      "views": 188857,
+      "bookmarks": 132
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国内形势",
+    "summary": "中国央行四季度货币政策委员会例会措辞被指悄悄转鹰：相较此前中央经济工作会议与三季度例会，本次通稿未再提「降准降息」与「加大逆周期调节力度」，引发市场对国内宽松节奏的广泛讨论。",
+    "author": "@MrPingChecks",
+    "url": "https://x.com/MrPingChecks/status/2137518550462169200",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 287,
+      "reposts": 32,
+      "replies": 27,
+      "views": 80992,
+      "bookmarks": 176
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国内形势",
+    "summary": "中国宣布将自 2027 年 1 月 1 日起调整部分商品进出口关税税率及税目。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137549475451204037",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 340,
+      "reposts": 38,
+      "replies": 28,
+      "views": 47015,
+      "bookmarks": 9
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国内形势",
+    "summary": "白宫发布特朗普就空袭古巴发表讲话视频并点名中国、俄罗斯与伊朗；中国外交部强烈谴责美军空袭古巴，敦促美方立即停止军事行动及封锁制裁，外媒同时聚焦古巴疑似中国监听站动向。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137581842492748030",
+    "extra_urls": [
+      "https://x.com/VOAChinese/status/2137582313454092701",
+      "https://x.com/whyyoutouzhele/status/2137606035380875716",
+      "https://x.com/whyyoutouzhele/status/2137583645078483085"
+    ],
+    "metrics": {
+      "likes": 1203,
+      "reposts": 83,
+      "replies": 52,
+      "views": 156628,
+      "bookmarks": 223
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国内形势",
+    "summary": "小红书博主发帖称年底取自己现金攒钱却被警方询问用途并「叫家长」，银行卡随后遭「保护性冻结」，在社交平台引发关于银行反诈风控边界的热议（单方网帖，待核实）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137569259647877270",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 300,
+      "reposts": 18,
+      "replies": 17,
+      "views": 62382,
+      "bookmarks": 42
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "美军空袭哈瓦那军事设施后续升级：古巴正式宣布与美国断绝外交关系、限期美外交人员离境并暂停接收遣返航班，古巴总统迪亚斯-卡内尔走上哈瓦那街头参加美国驻古使馆附近抗议集会。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2137645535263957457",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2137654308506149254",
+      "https://x.com/whyyoutouzhele/status/2137579337130143885"
+    ],
+    "metrics": {
+      "likes": 1492,
+      "reposts": 161,
+      "replies": 31,
+      "views": 104300,
+      "bookmarks": 36
+    },
+    "why": "美古关系彻底跌回冷战冰点，外交断绝与遣返航班暂停将直接冲击拉美地缘安全、能源与航运格局，并显著推升短期全球避险情绪。",
+    "verify": "已对照路透社（Reuters）、半岛电视台（Al Jazeera）及西班牙《国家报》（EL PAÍS）12 月 28 日报道核实古巴已正式宣布与美断交且迪亚斯-卡内尔公开发声抗议；美方是否会发动第二轮打击及古方具体反制手段尚未明确。"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "比尔·盖茨悄然成立一家新的非营利组织，架构上获准「更积极地参与政治活动」并寻求直接影响公共政策走向。",
+    "author": "@disclosetv",
+    "url": "https://x.com/disclosetv/status/2137651241282830730",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 840,
+      "reposts": 229,
+      "replies": 75,
+      "views": 56169,
+      "bookmarks": 120
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "美军突袭古巴引发美国国内政治剧烈震荡：Polymarket 上特朗普遭弹劾赔率飙升，参议院民主党领袖舒默以未获国会授权为由威胁采取国会行动，哈里斯公开予以强烈谴责。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137646095866253661",
+    "extra_urls": [
+      "https://x.com/DeItaone/status/2137647044768497689",
+      "https://x.com/Polymarket/status/2137649128377389429"
+    ],
+    "metrics": {
+      "likes": 784,
+      "reposts": 144,
+      "replies": 66,
+      "views": 94373,
+      "bookmarks": 43
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "美军空袭古巴消息传出后，美国迈阿密大批古巴裔侨民走上街头欢呼庆祝，不少人与古巴境内亲属视频通话传递消息。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2137646851893457047",
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2137655472488693806"
+    ],
+    "metrics": {
+      "likes": 777,
+      "reposts": 135,
+      "replies": 41,
+      "views": 30284,
+      "bookmarks": 71
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "路透社消息：美国战略石油储备（SPR）原油库存已降至有记录以来的历史最低水平。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137649034919833747",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 330,
+      "reposts": 61,
+      "replies": 41,
+      "views": 70312,
+      "bookmarks": 21
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基会见地区青年代表大会，青年开发者现场展示已投入使用的 AI 助手，用于协助汇总各地区面临的挑战与前线实况。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2137656892239257690",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 472,
+      "reposts": 76,
+      "replies": 37,
+      "views": 38433,
+      "bookmarks": 4
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "美军空袭古巴引发全球外交表态明显分化：中、俄、伊朗、巴西、墨西哥多国强烈谴责，日本高市早苗被记者追问是否违反国际法时仅回应「仍在收集情报」。",
+    "author": "@MeitanteaSea",
+    "url": "https://x.com/MeitanteaSea/status/2137519162230735131",
+    "extra_urls": [
+      "https://x.com/laowei2026/status/2137539565942644821"
+    ],
+    "metrics": {
+      "likes": 382,
+      "reposts": 72,
+      "replies": 18,
+      "views": 48879,
+      "bookmarks": 36
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "category": "国际形势",
+    "summary": "SpaceX 向两名奥地利学生颁发 10 万美元漏洞赏金，表彰其发现可完全接管 Starlink 终端的高危漏洞，SpaceX 在数小时内完成了修复。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137652775286661275",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 512,
+      "reposts": 35,
+      "replies": 21,
+      "views": 18207,
+      "bookmarks": 21
+    }
+  }
+]
