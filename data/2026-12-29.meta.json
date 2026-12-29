@@ -10,6 +10,13 @@
       "ok": 12,
       "failed": [],
       "note": "轻量午报；search_posts_all×12（AI 英文大号/中文 KOL/中英文关键词、Crypto 英文大号/中文大号/中英文关键词、国际英文大号/英文关键词/中文媒体、国内大号/经济科技关键词/社会突发关键词），relevancy 排序，max_results=25，排除转发与回复，不翻页。12 次全部成功、无失败、无重试、无限流。另用网页检索核验 SEC 废除交易穿透规则遭 Citadel 起诉（Bloomberg Law）、Coinbase 8,751 万美元漏洞追踪（Unchained/BlockSec）、Polymarket 61 个新账号押注古巴空袭（WSJ/Reuters）、英伟达重组芯片测试部门（Business Insider）、AMD Token Factory 免费 API、哈佛大学关闭研究数据存储库（Harvard Crimson）、马克龙与澳总理反对美军空袭古巴（Reuters/BBC/Guardian）、美国法官关闭马斯克特斯拉 SEC 和解基金（Reuters）、台湾国安局拆除 47 处北斗定位天线（中央社 CNA）及海南省长要求纪检查清物流园通风报信内应（联合早报/澎湃新闻），不占 X 额度。已与今日早报 27 条去重。共追加 12 条。"
+    },
+    "晚报": {
+      "window": "北京时间 2026-12-29 12:30 — 19:35（UTC 2026-12-29T04:30Z — 2026-12-29T11:35Z）",
+      "queries": 12,
+      "ok": 12,
+      "failed": [],
+      "note": "轻量晚报；search_posts_all×12（AI/Crypto/国内形势/国际形势各 3 次：英文大号、中文大号/关键词、英文关键词），relevancy 排序，max_results=25，排除转发与回复，不翻页。12 次全部成功、无失败、无重试、无限流。另用网页检索核验德国研究员 Hanno Böck 披露中国护照证书 RSA 漏洞（Hanno's blog）、越南发放首张加密交易所牌照给 SCEX（VnExpress）、霍尔木兹海峡油轮遇袭推高油价（Reuters）、黄仁勋家族信托捐赠 93.3 万股英伟达股票、芬兰采购 8,500 万美元反无人机雷达（Reuters）、《汉密尔顿》中国及香港巡演取消（SCMP）、Artemis 被 Token Terminal 收购后关闭加密业务（The Block），不占 X 额度。已与今日早报 27 条及午报 12 条去重，共追加 12 条。"
     }
   }
 }

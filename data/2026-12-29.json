@@ -706,5 +706,222 @@
       "bookmarks": 26
     },
     "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "英伟达 CEO 黄仁勋家族信托向慈善基金会（62.2 万股）及捐赠人建议基金（31.1 万股）合计捐赠 93.3 万股 NVDA 股票，按现价约合 1.32 亿美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137775747565527096",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 205,
+      "reposts": 20,
+      "replies": 27,
+      "views": 39136,
+      "bookmarks": 5
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 发文直言 X 大号评论区已几近崩溃：其热门帖子的数百条评论经 AI 检测工具 Pangram 筛查几乎全是机器人，真人讨论被严重淹没。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2137840686011502977",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 308,
+      "reposts": 26,
+      "replies": 97,
+      "views": 20468,
+      "bookmarks": 35
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "一名 15 岁开发者在 GitHub 汇总主流大模型「破甲」提示词大全斩获 3 万+ Star，README 底部直言买不起 OpenRouter API 额度求赞助引发中文 AI 圈热传，收藏数反超点赞。",
+    "author": "@jackluos3lpo",
+    "url": "https://x.com/jackluos3lpo/status/2137819284789195089",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 101,
+      "reposts": 11,
+      "replies": 11,
+      "views": 7728,
+      "bookmarks": 129
+    },
+    "tags": [
+      "值得收藏",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "越南正式发放国内首张加密货币交易所牌照并授予 SCEX，标志着越南加密资产交易正式迈入持牌合规阶段。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137851289769808023",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 167,
+      "reposts": 17,
+      "replies": 31,
+      "views": 27231,
+      "bookmarks": 5
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Solana 上周占据全网超 90% 的稳定币借贷份额，过去 30 天稳定币借贷总量创下 218.7 亿美元历史新高。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137836185997164995",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 103,
+      "reposts": 17,
+      "replies": 32,
+      "views": 28462,
+      "bookmarks": 2
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "加密数据平台 Artemis 被 Token Terminal 收购后宣布关闭运营 4.5 年的加密数据业务，团队将转向社交投资领域。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137805979467104533",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 62,
+      "reposts": 7,
+      "replies": 32,
+      "views": 31453,
+      "bookmarks": 0
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "德国安全研究员 Hanno Böck 披露，中国外交部旗下护照认证机构签发的 58 张电子护照签发证书存在不安全 RSA 密钥漏洞，任何人仅凭公开信息即可仿造数字签名（「电子公章」）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137851132856950979",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 169,
+      "reposts": 10,
+      "replies": 14,
+      "views": 32603,
+      "bookmarks": 61
+    },
+    "tags": [
+      "立场账号",
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "杭州延安路湖滨银泰商圈 12 月 28 日轿车冲撞行人事件后续：警方通报仅称「多人受伤」，两家媒体披露单家医院收治 13 名伤者后报道被删，肇事司机家属称其「没喝酒、有一点强迫症」引发舆论热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137856150963904805",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2137846083716026407"
+    ],
+    "metrics": {
+      "likes": 55,
+      "reposts": 9,
+      "replies": 13,
+      "views": 13596,
+      "bookmarks": 9
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "百老汇音乐剧《汉密尔顿》原定 2027 年赴中国北京、上海等地巡演未获批准，香港档期亦同步取消，当局未说明原因。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2137851149000622381",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 37,
+      "reposts": 6,
+      "replies": 6,
+      "views": 11929,
+      "bookmarks": 5
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "霍尔木兹海峡发生油轮遇袭事件，引发市场对原油供应中断的担忧，推动国际油价走高。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2137853653121724655",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 42,
+      "reposts": 18,
+      "replies": 9,
+      "views": 60173,
+      "bookmarks": 3
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "美军空袭古巴的军事理由遭外界质疑：特朗普称古巴无人机与导弹构成严重威胁，但路透社核查美政府公布的照片显示，现场武器多为简陋无人机及专家研判仅处原型阶段的水下装备。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2137863699704492338",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 58,
+      "reposts": 33,
+      "replies": 35,
+      "views": 25063,
+      "bookmarks": 7
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "芬兰在遭遇领空入侵后宣布斥资 8,500 万美元采购反无人机雷达系统，以强化边境低空防御能力。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2137858694649933883",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 51,
+      "reposts": 38,
+      "replies": 7,
+      "views": 27905,
+      "bookmarks": 6
+    },
+    "tags": []
   }
 ]
