@@ -1,0 +1,430 @@
+[
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "匿名研究者借助 AI 在 GitHub 发布约 1,800 万行 Lean 代码，宣称部分证明“数学大统一理论”朗兰兹纲领核心猜想，引发全球数学与 AI 界震动。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137999265733497233",
+    "extra_urls": [
+      "https://x.com/MaxForAI/status/2137974211683787219",
+      "https://x.com/choblin29/status/2137968893725376996",
+      "https://x.com/ChineseWSJ/status/2137934201131286793"
+    ],
+    "metrics": {
+      "likes": 2052,
+      "reposts": 120,
+      "replies": 93,
+      "views": 120361,
+      "bookmarks": 231
+    },
+    "why": "若证明经形式化与同行评审成立，将标志着 AI 在最前沿纯数学理论突破上迈出历史性一步；即便存在漏洞，也展示出 AI+Lean 形式化证明的爆发力。",
+    "verify": "已对照《Scientific American》报道（“Was math’s ‘grand unified theory’ just solved by AI?”），确认匿名账号确实上传了约 1,820 万行 Lean 代码；尚未核实：证明本身未经同行评审，且已有 MIT 数学家报告发现若干疑似错误，结论仍待学界验证。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "谷歌向美国 SEC 提交 8-K 披露，12 月 24–25 日圣诞节期间有攻击者利用员工凭证漏洞入侵其云端测试环境，窃取 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型代码副本，谷歌已联合执法部门调查。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2137934716745707568",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137941961545797794",
+      "https://x.com/dotey/status/2137993430240219217",
+      "https://x.com/MaxForAI/status/2137970731271270897"
+    ],
+    "metrics": {
+      "likes": 136,
+      "reposts": 6,
+      "replies": 17,
+      "views": 22043,
+      "bookmarks": 29
+    },
+    "why": "顶级前沿大模型的研发测试环境遭凭证入侵并被盗取代码，直接暴露 AI 巨头在核心知识产权与内部安全防线上的风险，同时网传“权重泄露”已被业内辟谣。",
+    "verify": "已对照路透社报道及谷歌 SEC Form 8-K（Item 1.05）披露，确认入侵时间（12 月 24–25 日）、涉事模型名称（Gemini 4 Hydrogen/Carbon）及代码副本被盗事实；尚未核实：具体攻击者归属及被盗代码对模型安全/商业机密的实际影响范围。"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "索尼 PlayStation 修改隐私政策，允许使用玩家个人信息训练 AI 模型且未提供专门退出选项，该变更已于 9 月生效但近期才被曝光引发热议。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137986257032708393",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1698,
+      "reposts": 297,
+      "replies": 106,
+      "views": 158207,
+      "bookmarks": 157
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "Anthropic 因在 Claude 桌面端测试中静默收集用户设备与按键数据被批“形同间谍软件”，相关员工公开致歉并表示将删除已采集数据。",
+    "author": "@MaxForAI",
+    "url": "https://x.com/MaxForAI/status/2137892948436287565",
+    "extra_urls": [
+      "https://x.com/Frenchie_/status/2138009380024918278"
+    ],
+    "metrics": {
+      "likes": 241,
+      "reposts": 18,
+      "replies": 17,
+      "views": 10948,
+      "bookmarks": 13
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 实测 Claude Opus 5.6，时隔近四年再问“大猩猩需要多大才能把汽车扔进太空”，模型已能纯靠代码直接生成完整动画。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2137931410090385566",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 378,
+      "reposts": 23,
+      "replies": 130,
+      "views": 32518,
+      "bookmarks": 44
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "Sam Altman、Dario Amodei、Elon Musk、Mark Zuckerberg 与 Sundar Pichai 五大科技/AI 掌门人同意于 2027 年 2 月 9 日就 AI 安全问题赴美国国会作证。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2138014743679975469",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137987215246455253"
+    ],
+    "metrics": {
+      "likes": 26,
+      "reposts": 8,
+      "replies": 13,
+      "views": 29419,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "AI",
+    "summary": "开发者宝玉力荐轻量级开源多 Agent 编排框架 Paseo，称其调用本地系统 Agent 架构简洁合理，适合二次开发或作为自有 Agent 编排应用内核。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2137948729605075168",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 89,
+      "reposts": 11,
+      "replies": 26,
+      "views": 10441,
+      "bookmarks": 110
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Crypto",
+    "summary": "美国联邦法官叫停美股单股永续合约交易（涉及 Kalshi、Coinbase Derivatives 与 Bitnomial），裁定 CFTC 此前批准程序很可能构成越权。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2137996926364914073",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2137985290023387286",
+      "https://x.com/CoinDesk/status/2138018972876554498"
+    ],
+    "metrics": {
+      "likes": 820,
+      "reposts": 137,
+      "replies": 101,
+      "views": 150447,
+      "bookmarks": 62
+    },
+    "why": "美股永续合约原本是加密交易所与预测市场向传统权益衍生品扩张的关键增量产品，法院叫停直接冲击 Coinbase、Kalshi 等平台合规创新节奏，也重划 SEC 与 CFTC 监管边界。",
+    "verify": "已对照彭博社与路透社报道，确认美国纽约联邦法院已暂停 CFTC 对 Kalshi、Coinbase、Bitnomial 单股永续合约的批准；尚未核实：CFTC 及涉事平台后续上诉时间表与最终实体判决结果。"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Crypto",
+    "summary": "阿根廷宣布自 12 月 30 日起禁止在 50 万美元投资入籍计划中使用比特币、稳定币等加密货币，所有款项须通过本地银行以外汇支付。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137972147641340298",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 220,
+      "reposts": 27,
+      "replies": 63,
+      "views": 37282,
+      "bookmarks": 16
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Crypto",
+    "summary": "韩国国家情报院披露朝鲜 2026 年共窃取约 9.3 万亿韩元（约 69 亿美元）加密资产创历史新高，其中币安单案占比极高；Chainalysis 同期报告称被盗稳定币在朝鲜关联钱包平均停留时间已从超 27 小时骤降至 29 分钟。",
+    "author": "@ypzlslpzls",
+    "url": "https://x.com/ypzlslpzls/status/2137919158469955723",
+    "extra_urls": [
+      "https://x.com/WessWeb3/status/2137842323824296095",
+      "https://x.com/chainalysis/status/2137971409376678052"
+    ],
+    "metrics": {
+      "likes": 52,
+      "reposts": 0,
+      "replies": 4,
+      "views": 87189,
+      "bookmarks": 37
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Crypto",
+    "summary": "KOL @qinbafrank 援引经济学家 Carlota Perez《技术革命与金融资本》框架，系统拆解技术革命与资本周期的上下半场逻辑。",
+    "author": "@qinbafrank",
+    "url": "https://x.com/qinbafrank/status/2137772013590847738",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 142,
+      "reposts": 30,
+      "replies": 39,
+      "views": 17677,
+      "bookmarks": 107
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Crypto",
+    "summary": "以太坊将于 1 月 7 日暂停验证者自动罚没（attester slashing），以在后量子升级前防范潜在的 AI 驱动攻击风险。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138017372464087454",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 87,
+      "reposts": 9,
+      "replies": 28,
+      "views": 19421,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Crypto",
+    "summary": "哈萨克斯坦启动将本土挖矿产出的比特币纳入国家加密储备，通过向合规矿企提供长期电力合同换取扣除电费后的部分挖矿分成。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2137930391268798547",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 53,
+      "reposts": 8,
+      "replies": 31,
+      "views": 23171,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国内形势",
+    "summary": "上海整治网约车新规引发广泛讨论：特惠订单减少六成、乘客普遍反映打车变贵，上海市交通委 12 月 28 日回应称新规旨在遏制恶性低价无序竞争。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137926638361083970",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 317,
+      "reposts": 12,
+      "replies": 83,
+      "views": 119664,
+      "bookmarks": 63
+    },
+    "why": "在中央明确提出整治“内卷式”低价无序竞争背景下，上海网约车限价/控特惠成为一线城市反内卷监管落地的典型样本，直接影响出行消费价格与平台司机收入平衡。",
+    "verify": "已核对帖子引述的 12 月 28 日上海市交通委公开回应背景；尚未核实：“特惠订单减少六成”为网传/局部统计口径，尚无全市官方平台披露的完整订单降幅数据，且发布者为立场鲜明账号。",
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国内形势",
+    "summary": "蒙古国 12 月 29 日在乌兰巴托甘丹寺举行坐床典礼，册立一名 11 岁美国出生男童为第十世哲布尊丹巴呼图克图（蒙古最高藏传佛教领袖），美联社指此举可能引发与北京关系紧张。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2137902455275065413",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2138009013992174043"
+    ],
+    "metrics": {
+      "likes": 237,
+      "reposts": 49,
+      "replies": 71,
+      "views": 87562,
+      "bookmarks": 66
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国内形势",
+    "summary": "据蓝鲸新闻报道及网友反馈，医生谭秦东去世消息传出后，鸿茅药酒在抖音等多平台官方旗舰店于 12 月 29 日陆续紧急下架商品链接。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137916549319069878",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 289,
+      "reposts": 19,
+      "replies": 28,
+      "views": 60263,
+      "bookmarks": 36
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国内形势",
+    "summary": "特朗普谈及芯片法案时发文称“几乎所有芯片都是在中国（台湾！）制造的”，台湾外交部批其言论错误并重申“互不隶属”，赖清德 12 月 29 日回应称“台湾就是台湾”。",
+    "author": "@nytchinese",
+    "url": "https://x.com/nytchinese/status/2137706939660558658",
+    "extra_urls": [
+      "https://x.com/dw_chinese/status/2137920956404310026"
+    ],
+    "metrics": {
+      "likes": 102,
+      "reposts": 11,
+      "replies": 45,
+      "views": 83323,
+      "bookmarks": 11
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国内形势",
+    "summary": "一名中国游客在俄罗斯远东城市符拉迪沃斯托克（海参崴）旅游期间发微信视频称当地为“历史上中国领土”，遭俄方处以 1 万卢布罚款，引发中文舆论热议。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2137911979868086482",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 87,
+      "reposts": 5,
+      "replies": 11,
+      "views": 18864,
+      "bookmarks": 7
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基发文警告，在元旦停火生效前的今明两天局势可能极为艰难，情报已证实俄军正准备发动新一轮大规模袭击。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2138003939719311798",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 3452,
+      "reposts": 843,
+      "replies": 348,
+      "views": 101611,
+      "bookmarks": 54
+    },
+    "why": "俄乌元旦停火窗口临近之际，若俄军在停火前夕发动大规模空袭，不仅将对乌方能源与基础设施造成重创，也可能直接动摇后续停火协议的执行基础。",
+    "verify": "已对照法新社（AFP）与《基辅邮报》12 月 29 日报道，确认泽连斯基公开发出“俄军准备在新年停火前发动大规模袭击”警告；尚未核实：俄军具体打击目标、规模及停火能否如期落实。"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国际形势",
+    "summary": "美军空袭古巴持续发酵：巴西、加拿大、墨西哥发表联合声明谴责美方军事行动，31 国在联合国大会谴责美方，FAA 延长美航司古巴领空禁令；《今日美国》披露战前秘密谈判因古巴拒绝美方数十亿美元资产要求而破裂。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137988023346159731",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2137991290193350887",
+      "https://x.com/business/status/2138015234027573426",
+      "https://x.com/Reuters/status/2138019751586594959",
+      "https://x.com/bbcchinese/status/2137912334093787320"
+    ],
+    "metrics": {
+      "likes": 942,
+      "reposts": 105,
+      "replies": 357,
+      "views": 68673,
+      "bookmarks": 33
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国际形势",
+    "summary": "强生（Johnson & Johnson）推进一项约 55 亿美元的和解方案，以解决数万起指控其滑石粉产品致卵巢癌的集体诉讼。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2138013045913997786",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 871,
+      "reposts": 199,
+      "replies": 28,
+      "views": 93135,
+      "bookmarks": 68
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国际形势",
+    "summary": "随着美债收益率走高、市场押注 2027 年进一步加息，贵金属延续跌势，现货黄金跌破 3,550 美元/盎司，现货白银跌破 41 美元/盎司。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2138007412506234990",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1037,
+      "reposts": 73,
+      "replies": 91,
+      "views": 98362,
+      "bookmarks": 37
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国际形势",
+    "summary": "受网络安全威胁影响，荷兰三家银行宣布临时限制部分金融服务。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2138017315908178353",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 18,
+      "reposts": 11,
+      "replies": 3,
+      "views": 22418,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "category": "国际形势",
+    "summary": "西班牙人民党（PP）与极右翼政党 VOX 正就限制非法居留移民享有全民医保的措施展开谈判。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2137990787518574929",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 370,
+      "reposts": 59,
+      "replies": 7,
+      "views": 24328,
+      "bookmarks": 10
+    },
+    "tags": [
+      "立场账号"
+    ]
+  }
+]
