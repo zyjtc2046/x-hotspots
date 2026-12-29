@@ -480,5 +480,231 @@
       "views": 18207,
       "bookmarks": 21
     }
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "英伟达（Nvidia）正重组其芯片测试部门，以应对新一代 AI GPU 架构设计日益复杂带来的验证与良率挑战。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137685161781198876",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 146,
+      "reposts": 16,
+      "replies": 40,
+      "views": 29868,
+      "bookmarks": 4
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "AMD 中国开发者平台悄悄上线 Token Factory，向开发者免绑卡免费开放 DeepSeek V4.1 Flash、Qwen4、GLM-5.3-Flash、小米 MiMo 等热门开源大模型 API，引发中文开发者社区热议。",
+    "author": "@ziyouzhixu",
+    "url": "https://x.com/ziyouzhixu/status/2137686829017305397",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 59,
+      "reposts": 5,
+      "replies": 17,
+      "views": 16095,
+      "bookmarks": 96
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "宝玉分享 Open Artifacts 播客精华摘要模板：安装插件并配合 Antigravity 与 Gemini Neon，输入 YouTube 链接即可自动生成播客精华摘要与完整文稿。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2137684072419696924",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 173,
+      "reposts": 34,
+      "replies": 57,
+      "views": 21098,
+      "bookmarks": 254
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "美国 SEC 坚持废除 2005 年「交易穿透规则（trade-through rule）」并否认偏袒加密行业，该举措被视为代币化股票的重大利好，Citadel Securities 已提起诉讼试图阻挠；同日 Robinhood CEO Vlad Tenev 称「代币化超级周期正在加速」。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137700308201414742",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2137745549738606766"
+    ],
+    "metrics": {
+      "likes": 198,
+      "reposts": 38,
+      "replies": 31,
+      "views": 31752,
+      "bookmarks": 11
+    },
+    "why": "「交易穿透规则」是过去二十年美股撮合与做市体系的底座，SEC 坚持废除该规则将直接扫清代币化美股在多场所流通的制度障碍，Citadel 诉诸法律标志着传统做市商与券商/加密阵营围绕下一代美股交易基础设施展开正面交锋。",
+    "verify": "已对照 Bloomberg Law、The Business Times 与 Crypto Briefing 核实 SEC 正式为废除该规则辩护，Citadel Securities 正在推进诉讼；Robinhood CEO 表态与 Cointelegraph 同步报道一致。",
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Coinbase 充值漏洞被盗事件最新追踪：安全机构 BlockSec 监测确认共有 8,751 万美元加密资产流向 44 个接收地址，目前涉案钱包尚未检测到对外资金转出。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137670149360501135",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 171,
+      "reposts": 15,
+      "replies": 39,
+      "views": 38019,
+      "bookmarks": 7
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "《华尔街日报》披露，至少 61 个新注册的 Polymarket 账号在美军空袭古巴前精准押注并获利，引发外界对预测市场内幕交易与军事泄密的强烈质疑。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2137730450579742830",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 102,
+      "reposts": 16,
+      "replies": 24,
+      "views": 24805,
+      "bookmarks": 8
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "网友投稿称，12 月 27 日数十名河南村镇银行储户乘火车抵达郑州站时，遭上百名戴口罩不明人员强行拖拽下车、收缴手机并押送至酒店限制自由，亲友多次报警未获出警（单方投稿，待核实）。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137674956406247787",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 506,
+      "reposts": 38,
+      "replies": 29,
+      "views": 86704,
+      "bookmarks": 71
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "台湾国安局宣布已全数拆除全台 47 处支持中国北斗卫星导航系统的屋顶定位天线，并证实部分站点周边紧邻军事营区；报道称涉事企业曾以每年 500 美元招募当地民众安装。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137700133877817467",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 298,
+      "reposts": 20,
+      "replies": 20,
+      "views": 45558,
+      "bookmarks": 38
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "央视曝光海口南北通物流园违规加工存在重大粉尘爆炸风险且检查前工厂集体关门后，海南省长刘小明现场督导整改，要求纪检监察机关全程介入查清谁在通风报信、谁在充当「内应」。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2137740387204944208",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 119,
+      "reposts": 4,
+      "replies": 11,
+      "views": 31159,
+      "bookmarks": 36
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美军空袭古巴引发西方核心盟友公开反对：法国总统马克龙与联合国指责美方行动「违反国际法」，澳大利亚总理阿尔巴尼斯表态深感担忧并要求紧急降级；美国国会两党议员与专家亦公开质疑特朗普所谓古巴「致命威胁」的依据。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2137758022717833366",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2137731612620230694",
+      "https://x.com/Reuters/status/2137745584345801092"
+    ],
+    "metrics": {
+      "likes": 99,
+      "reposts": 31,
+      "replies": 35,
+      "views": 29873,
+      "bookmarks": 6
+    },
+    "why": "相较早报阶段以中俄伊及拉美国家谴责为主，此次法、澳等核心西方盟友罕见公开反水，叠加美国国会内部质疑情报依据，标志着特朗普政府此次单边军事打击正在冲击西方盟友共识并面临显著的国内政治反噬。",
+    "verify": "已对照 Reuters、BBC News 与 The Guardian 核实马克龙及联合国均定性空袭违反国际法、澳大利亚总理阿尔巴尼斯明确不支持军事行动并呼吁避免新战争，且 Reuters 报道美国议员与专家正质疑「致命威胁」说法。",
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "因网络安全担忧，哈佛大学紧急临时关闭其中央研究数据存储库（Harvard Dataverse）及十余个科研网站，预计将持续离线至 2027 年 1 月。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2137761526765474285",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 621,
+      "reposts": 90,
+      "replies": 99,
+      "views": 30503,
+      "bookmarks": 56
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-29",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美国联邦法官正式裁定关闭马斯克与特斯拉因 2018 年 SEC「私有化推文」和解协议设立的专项投资者赔付基金，历时多年的证券监管遗留程序画上句号。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2137742931389776085",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 173,
+      "reposts": 68,
+      "replies": 17,
+      "views": 123297,
+      "bookmarks": 26
+    },
+    "tags": []
   }
 ]
