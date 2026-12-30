@@ -1,0 +1,435 @@
+[
+  {
+    "date": "2026-12-31",
+    "category": "AI",
+    "summary": "《纽约时报》披露 SpaceX 工程师曾秘密使用 Anthropic 的 Claude 协助训练 Grok 并在被发现后遭切断权限；路透社跟进称马斯克反驳系其因“数据污染”争议主动在 SpaceX 与特斯拉停用 Anthropic。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138349662914388335",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 116,
+      "reposts": 15,
+      "replies": 40,
+      "views": 30548,
+      "bookmarks": 2
+    },
+    "why": "头部 AI 实验室之间围绕模型蒸馏、数据边界与商业禁令的正面冲突公开化，直接牵动 xAI 与 Anthropic 的竞争格局及企业合规风险。",
+    "verify": "已对照路透社与 Electrek 12 月 30 日报道，核实 NYT 爆料及马斯克声称主动停用 Anthropic 的回应；双方关于“谁先断供”及具体技术细节的分歧尚无第三方审计证实。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "AI",
+    "summary": "微软 AI 首席执行官 Mustafa Suleyman 预测，2027 年可能发生一场令公众“愤怒与恐惧”的重大 AI 事故，从而促使全球领导人达成暂停 AI 开发的协议。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138375292615876623",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 375,
+      "reposts": 32,
+      "replies": 90,
+      "views": 29725,
+      "bookmarks": 44
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "category": "AI",
+    "summary": "The Information 报道 Anthropic 最新模型 Claude Opus 5.6 大范围拦截与 AI 模型训练相关的请求，引发长期支持该公司的 AI 安全研究员不满，部分研究者已退订并转向谷歌等竞品。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2138274025499467810",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 73,
+      "reposts": 17,
+      "replies": 13,
+      "views": 16122,
+      "bookmarks": 14
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "AI",
+    "summary": "开发者 @turingou 分享一项直接模拟物理镜头光学原理的影像项目，尝试将 iPhone 拍摄的照片还原为与实体光学镜头一致的成像效果，引发中文技术圈高比例收藏。",
+    "author": "@turingou",
+    "url": "https://x.com/turingou/status/2138283405557277033",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 151,
+      "reposts": 9,
+      "replies": 3,
+      "views": 25776,
+      "bookmarks": 186
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "AI",
+    "summary": "字节跳动公关刘星在微博辟谣“主要用昇腾 950 跑 Seedance 视频推理”，博主 @op7418 从昇腾 950 的 144G HBM 显存与 4.0T 带宽分析，指出国产高端算力更适配 LLM 训练与高并发推理，原传闻报道已删除。",
+    "author": "@op7418",
+    "url": "https://x.com/op7418/status/2138276777273483394",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 38,
+      "reposts": 1,
+      "replies": 26,
+      "views": 12330,
+      "bookmarks": 10
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "category": "AI",
+    "summary": "模思智能推出桌面电脑 Agent“Mossdive（纸飞机）”，依托自研 MOSS-Live 的全双工实时语音与视觉理解能力改善操作延迟，被博主称为国内首个对标 OpenAI Skydive 的实时电脑 Agent。",
+    "author": "@AYi_AInotes",
+    "url": "https://x.com/AYi_AInotes/status/2138235871837237414",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 33,
+      "reposts": 1,
+      "replies": 27,
+      "views": 6972,
+      "bookmarks": 10
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Crypto",
+    "summary": "Vitalik Buterin 详述以太坊执行层基于 EIP-8141（Frames）升级为原生后量子抗 AI 攻击账户的最新方案，并分享 EVM 主要签名算法验证器的 Alpha 实现；相关未审计主网版本单笔消耗超 57 万 gas，Vitalik 称其为过渡方案，目标半年内降至 2 万至 4 万 gas。",
+    "author": "@VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2138304053960679587",
+    "extra_urls": [
+      "https://x.com/VitalikButerin/status/2138306835966754872",
+      "https://x.com/Cointelegraph/status/2138326053755994487"
+    ],
+    "metrics": {
+      "likes": 1642,
+      "reposts": 256,
+      "replies": 150,
+      "views": 153557,
+      "bookmarks": 200
+    },
+    "why": "这是以太坊应对未来量子计算与 AI 自动化攻击的核心账户抽象路线图，直接决定 ETH 生态长期安全性与链上交易成本。",
+    "verify": "已对照 Vitalik 本人连推及 Crypto Briefing、CryptoTimes 12 月 31 日报道，核实 EIP-8141 方案更新、Alpha 验证器与 2 万–4 万 gas 优化目标；验证器仍处于未审计与验证阶段，正式主网升级时间表尚未确定。"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Crypto",
+    "summary": "Zcash 开发者公布隐私支付抗量子升级计划（目标 1 月上线、本周一启动安全审计），推动 $ZEC 飙破 960 美元；联合创始人 Eli Ben-Sasson 同时警告旧椭圆曲线隐私池“随时可能被攻破”，呼吁用户迁移资金并关停旧池。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138304414683205670",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2138319544166895933"
+    ],
+    "metrics": {
+      "likes": 425,
+      "reposts": 48,
+      "replies": 65,
+      "views": 57311,
+      "bookmarks": 35
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Crypto",
+    "summary": "链上监测显示 USDC Treasury 在约 6 小时内分两笔各增发 2.5 亿枚 USDC，累计新增铸造 5 亿枚（约 5 亿美元），年末美元稳定币流动性供给继续扩张。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2138274047242682505",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2138363899325899239"
+    ],
+    "metrics": {
+      "likes": 152,
+      "reposts": 9,
+      "replies": 19,
+      "views": 52604,
+      "bookmarks": 5
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Crypto",
+    "summary": "12 月 30 日美国现货加密 ETF 资金流分化：比特币 ETF 单日净流入 1,418 枚 BTC（+6,896 万美元，7 日净流入 4.63 亿美元），以太坊 ETF 单日净流出 23,681 枚 ETH（-3,728 万美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138273741201437104",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 80,
+      "reposts": 7,
+      "replies": 40,
+      "views": 39026,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Crypto",
+    "summary": "纽约金融服务部（NYDFS）通过新版稳定币监管规则，对齐联邦《GENIUS 法案》并允许合规加密机构自认证上架稳定币（2027 年 1 月 18 日生效）；同期监管明确 100 亿美元及以下发行商可在联邦批准州规则后选择州级监管。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2138300326671528016",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2138309947930661156"
+    ],
+    "metrics": {
+      "likes": 24,
+      "reposts": 6,
+      "replies": 19,
+      "views": 21578,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Crypto",
+    "summary": "随着欧盟加密资产税务申报大限临近，多家加密交易所向欧洲用户发出预警，未按期完成税务信息核验的账户可能面临交易与提币限制。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2138296557787337006",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 40,
+      "reposts": 4,
+      "replies": 22,
+      "views": 27713,
+      "bookmarks": 7
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国内形势",
+    "summary": "医生谭秦东离世持续引发国内舆论发酵：除多平台电商“下架”“售罄”外，鸿茅药酒官网疑遭黑客攻击并显示 404，网民涌入评论区与公众号悼念，重提当年跨省抓捕事件并热议媒体舆论监督处境。",
+    "author": "@bbcchinese",
+    "url": "https://x.com/bbcchinese/status/2138273953982431477",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2138268869659603148",
+      "https://x.com/whyyoutouzhele/status/2138278936354439562"
+    ],
+    "metrics": {
+      "likes": 843,
+      "reposts": 52,
+      "replies": 45,
+      "views": 56650,
+      "bookmarks": 29
+    },
+    "why": "事件从个体逝世演变为对当年跨省执法与舆论监督空间的集体回顾，折射国内公众对营商与司法边界的高度敏感。",
+    "verify": "已对照澎湃新闻、极目新闻与《联合早报》12 月 30 日报道，核实鸿茅药酒全网下架/售罄、官网无法访问及客服无人应答；官网是否确系黑客攻击及攻击者身份尚未获官方或警方证实。"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国内形势",
+    "summary": "《沙丘 3》确认将于 12 月 31 日在中国内地如期上映：国家电影专资办中国电影数据信息网将其列入新片预告，据《第一财经》报道各影院已取得放映密钥，预售票房突破 2,000 万元。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138294035769167880",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 239,
+      "reposts": 3,
+      "replies": 36,
+      "views": 54793,
+      "bookmarks": 15
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国内形势",
+    "summary": "河南村镇银行储户维权再传风波：网友投稿称储户家属 12 月 28 日致电许昌市中院人员，质问 12 月 27 日数十名赴豫储户遭限制自由一事。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138289016109711620",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 108,
+      "reposts": 8,
+      "replies": 6,
+      "views": 37803,
+      "bookmarks": 22
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国内形势",
+    "summary": "中国人口老龄化加剧但养老机构床位连续三年下降；据财新网报道及学者统计，2026 年上半年中国平均每天有 5 家养老机构关闭，养老服务供给与合规成本持续承压。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2138286916889956450",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 40,
+      "reposts": 13,
+      "replies": 7,
+      "views": 9256,
+      "bookmarks": 10
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国内形势",
+    "summary": "美国五角大楼最新《中国军力报告》预测，中国在全球武器出口市场的份额可能超过俄罗斯，并在多个地区抢占俄传统军售市场。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2138273908054757462",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 13,
+      "reposts": 5,
+      "replies": 2,
+      "views": 7034,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国内形势",
+    "summary": "消息称美国司法部正调查一名供职于美国顶级律所 WilmerHale 的中国籍律师 Tingting Liu，怀疑其在中方指使下试图通过私人关系接触并渗透驻北京的美国外交官。",
+    "author": "@Byron_Wan",
+    "url": "https://x.com/Byron_Wan/status/2138381435241480547",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 7,
+      "reposts": 3,
+      "replies": 0,
+      "views": 1074,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国际形势",
+    "summary": "据 CBS News 与 Axios 披露，特朗普将召集国家安全团队及内阁召开专题会议，评估是否恢复对伊朗的重大军事打击行动。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2138368930834182298",
+    "extra_urls": [
+      "https://x.com/disclosetv/status/2138382264106987537"
+    ],
+    "metrics": {
+      "likes": 1016,
+      "reposts": 104,
+      "replies": 32,
+      "views": 104992,
+      "bookmarks": 31
+    },
+    "why": "美伊冲突若在年末重启重大军事行动，将直接冲击霍尔木兹海峡航运、国际油价与全球避险资产定价。",
+    "verify": "已对照 Axios 12 月 30 日报道核实特朗普召集国安团队评估新一轮对伊打击的动向，CBS News 亦报道将举行内阁伊朗会议；白宫尚未正式公布是否已作出动武决定或具体时间表。"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国际形势",
+    "summary": "美联储 12 月会议纪要偏鹰：几乎所有官员认为未来仍可能需要进一步加息，多数官员指出 2% 通胀目标回落已陷入停滞，全员支持 12 月加息 25 个基点，并罕见警示网络攻击、科技板块前景重估与地缘风险威胁美国增长与就业。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2138366764576592129",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2138379572165087278"
+    ],
+    "metrics": {
+      "likes": 217,
+      "reposts": 33,
+      "replies": 68,
+      "views": 77302,
+      "bookmarks": 11
+    },
+    "why": "美联储在加息后仍维持强烈鹰派基调并点名科技股重估与网络安全风险，直接收紧 2027 年初美股、港股与加密市场的流动性预期。",
+    "verify": "已对照《华盛顿邮报》、路透社与 Investing.com 12 月 30 日报道，核实纪要释放 2027 年继续加息信号并将网络攻击列为美国经济风险；2027 年具体加息节奏仍取决于后续通胀与就业数据。"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国际形势",
+    "summary": "受年末获利了结与偏鹰派美联储纪要影响，标普 500 指数单日收跌 0.9%，抹去约 6,000 亿美元市值。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2138380891735081305",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 463,
+      "reposts": 43,
+      "replies": 64,
+      "views": 61226,
+      "bookmarks": 17
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国际形势",
+    "summary": "美国与 13 个西半球国家发表“美洲之盾”古巴问题联合声明，呼吁古巴政权避免向本国民众或邻国升级暴力；特朗普同期在空袭古巴次日晒出“古巴行情？”图表，称地缘冲击往往带来股市买点。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138366481012531330",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2138360991536832827"
+    ],
+    "metrics": {
+      "likes": 581,
+      "reposts": 78,
+      "replies": 18,
+      "views": 24816,
+      "bookmarks": 25
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国际形势",
+    "summary": "美国经济意外指数（Economic Surprise Index）降至 21.6 点，创 2026 年 8 月以来最低水平，反映美国实际经济数据波动加剧且逐步弱于市场预期。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2138369585082409105",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 246,
+      "reposts": 19,
+      "replies": 46,
+      "views": 72810,
+      "bookmarks": 17
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "category": "国际形势",
+    "summary": "西班牙法院释放一名因涉嫌纵火烧毁 22 辆汽车被捕的 23 岁摩洛哥籍非法移民，审前仅要求其每月两次到警局报到，引发当地舆论争议。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2138367095096385794",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 478,
+      "reposts": 111,
+      "replies": 26,
+      "views": 28575,
+      "bookmarks": 25
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  }
+]
