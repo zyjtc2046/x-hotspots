@@ -653,5 +653,230 @@
       "bookmarks": 17
     },
     "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "代码追踪账号 @testingcatalog 发现 Grok Bot 代码的模型列表已新增 Grok 4.8（位于 Grok 4.7 之上）；此前马斯克于 12 月 29 日证实 Grok 4.8 正面向 SpaceX、Tesla 及核心伙伴内测，部分用户近期遇到的安全拒答或与灰度测试有关。",
+    "author": "@testingcatalog",
+    "url": "https://x.com/testingcatalog/status/2138221612109324676",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 253,
+      "reposts": 12,
+      "replies": 40,
+      "views": 12118,
+      "bookmarks": 21
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "阿里通义发布图像生成与编辑模型 Qwen-Image-3.5 及三款 Qwen-Audio-4 语音模型（含全双工实时语音）：Qwen-Image-3.5 在 Arena 单图编辑榜取得 1,481 分，超过 Nano Banana 3（1,470）并与 GPT-Image-2.6 Sunburst (Medium) 持平，支持百轮以上编辑保持未改动像素一致及原生透明 RGBA 输出。",
+    "author": "@testingcatalog",
+    "url": "https://x.com/testingcatalog/status/2138205318295240729",
+    "extra_urls": [
+      "https://x.com/testingcatalog/status/2138218721499889685"
+    ],
+    "metrics": {
+      "likes": 112,
+      "reposts": 3,
+      "replies": 21,
+      "views": 9308,
+      "bookmarks": 18
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "越南财政部正式批准该国首张合规加密货币交易所牌照（SCEX），标志着越南加密资产市场正式迈入持牌监管交易阶段。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2138197792317170087",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2550,
+      "reposts": 238,
+      "replies": 203,
+      "views": 184315,
+      "bookmarks": 58
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "AI 公链 Bittensor（$TAO）疑似遭黑客攻击：地址 0xBace 接收 139,204 枚 WTAO 和 19,049 枚 TAO 并抛售换取 7,871 枚 ETH（约 1,236 万美元），引发 WTAO 暴跌 77%、TAO 下跌近 10%，Bittensor 主网停止出块，Upbit 已暂停 TAO 充提。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138166523101618538",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2138171134948380926"
+    ],
+    "metrics": {
+      "likes": 412,
+      "reposts": 55,
+      "replies": 67,
+      "views": 121998,
+      "bookmarks": 51
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "欧盟加密税收透明度新规 DAC8 临近 1 月 1 日生效期限，若欧盟加密用户未按期向平台提交税务居民身份信息，可能面临提现受限等合规措施。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138213676402319383",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 90,
+      "reposts": 14,
+      "replies": 31,
+      "views": 32179,
+      "bookmarks": 24
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Coinbase 高级总监 Conor Grogan 开源基于挖矿取证的中本聪比特币账本（satoshi-bitcoin-ledger），关联追踪约 111.67 万枚 BTC（约 536 亿美元），较 Arkham 等公开估算多出逾 2 万枚 BTC。",
+    "author": "@WuBlockchain",
+    "url": "https://x.com/WuBlockchain/status/2138152607067853113",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 43,
+      "reposts": 5,
+      "replies": 37,
+      "views": 14095,
+      "bookmarks": 7
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "谭秦东去世后鸿茅药酒舆论持续发酵：科普博主“凯喜博士”发布仪器成分分析视频，称鸿茅药酒干物质主要成分为蔗糖，“一瓶鸿茅堪比两瓶可乐”，再度引发中文社交平台热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138223571038310716",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 212,
+      "reposts": 12,
+      "replies": 14,
+      "views": 23062,
+      "bookmarks": 29
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "深圳壹基金多个公益项目财务明细遭网友质疑：“壹基金儿童服务站”2026 年 1–9 月总支出约 91.8 万元，其中物资采购仅约 2.38 万元、活动及运营费约 76.06 万元，另有项目报告出现 880 元/晚住宿发票引发公信力争议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138208471661088823",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 93,
+      "reposts": 10,
+      "replies": 7,
+      "views": 21613,
+      "bookmarks": 13
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "乌克兰总统泽连斯基与法国总统马克龙紧急通话，通报俄军已发动多波导弹与无人机大规模袭击并预警仍有后续打击，马克龙重申法方对乌克兰的坚定支持。",
+    "author": "@ZelenskyyUa",
+    "url": "https://x.com/ZelenskyyUa/status/2138231222073512337",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 875,
+      "reposts": 174,
+      "replies": 77,
+      "views": 41143,
+      "bookmarks": 11
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "美古冲突出现外交谈判动向：特朗普透露美国国务卿鲁比奥正“每天、每小时”与古巴官员保持接触并谈判，称美方已向古巴递交相关条件。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138225584123654220",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 400,
+      "reposts": 27,
+      "replies": 19,
+      "views": 16231,
+      "bookmarks": 9
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "土耳其官方宣布，其采购的俄制 S-400 防空导弹系统已撤离土耳其境内；路透社、美联社与华尔街日报指出，此举或为土耳其重返美国 F-35 战机项目扫清关键障碍。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2138233672113226202",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 13,
+      "reposts": 6,
+      "replies": 15,
+      "views": 18964,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "希腊将于 2027 年 1 月 1 日起正式禁止 15 岁以下儿童拥有社交媒体账号，成为欧盟首个实施全国性未成年人社媒禁令的成员国。",
+    "author": "@AP",
+    "url": "https://x.com/AP/status/2138233089746722916",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 35,
+      "reposts": 9,
+      "replies": 7,
+      "views": 13184,
+      "bookmarks": 1
+    },
+    "tags": []
   }
 ]
