@@ -426,5 +426,232 @@
     "tags": [
       "立场账号"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "《纽约时报》爆料称，英伟达 CEO 黄仁勋曾协助一名疑似间谍的绯闻对象将其公司打造为向中国输送美国 AI 芯片的渠道；两人共进晚餐一周后，该公司向阿里巴巴提供 1,500 台英伟达服务器，数周后达成 8.2 亿美元交易。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2138081132432507176",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 1761,
+      "reposts": 234,
+      "replies": 167,
+      "views": 225015,
+      "bookmarks": 122
+    },
+    "why": "直击英伟达核心管理层合规与美国对华高端 AI 芯片出口管制的敏感神经，可能引发美方监管问责及市场情绪波动。",
+    "verify": "已对照 Ars Technica、SMH、CNBC TV18 等媒体关于 NYT 调查的持续报道，确认美方情报与媒体调查持续聚焦该线；尚未核实：本次 NYT 新增“晚餐后一周向阿里供货 1,500 台服务器及 8.2 亿美元交易”的具体细节仍以 NYT 披露为主，英伟达官方回应待跟进。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "微软 AI CEO Mustafa Suleyman 预测 2027 年可能出现 AI“严重失控”或重大灾难，最终迫使美中及各国领导人按下 AI 研发暂停键并设定安全门槛；沃顿教授 Ethan Mollick 指出其 15 项预测与微软其余高管对外口径存在明显温差。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2138123925825470818",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2138127156287033637",
+      "https://x.com/emollick/status/2138056263346880609"
+    ],
+    "metrics": {
+      "likes": 726,
+      "reposts": 95,
+      "replies": 144,
+      "views": 100126,
+      "bookmarks": 52
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "《纽约时报》披露，Meta 首席 AI 官 Alexandr Wang 在一场私密创始人闭门会上称“人类太蠢了，AI 在创办企业上一定会比人类强”并使用争议措辞；他已就用词致歉，但称相关摘录被断章取义。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2138058810510242141",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2138062705990725809"
+    ],
+    "metrics": {
+      "likes": 787,
+      "reposts": 62,
+      "replies": 125,
+      "views": 210592,
+      "bookmarks": 99
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "Coinbase 正式发布 12 月 25 日安全事件调查报告，确认攻击者利用 Solana 充值漏洞套利，公司在 8 分钟内实时拦截攻击，预估损失 8,750 万美元全部为公司自有资金，并溯源攻击者最早自 2025 年 5 月起展开测试。",
+    "author": "@FirstSquawk",
+    "url": "https://x.com/FirstSquawk/status/2138110081636184214",
+    "extra_urls": [
+      "https://x.com/WuBlockchain/status/2138114233141547210",
+      "https://x.com/Cointelegraph/status/2138124682012541382"
+    ],
+    "metrics": {
+      "likes": 294,
+      "reposts": 33,
+      "replies": 28,
+      "views": 44902,
+      "bookmarks": 18
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "美国商品期货交易委员会（CFTC）主席 Michael Selig 表示，将就联邦法官叫停 Kalshi、Coinbase Derivatives 与 Bitnomial 上线美股单股永续合约的裁决提起上诉。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138052217626091639",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 118,
+      "reposts": 11,
+      "replies": 41,
+      "views": 30507,
+      "bookmarks": 4
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "21Shares 宣布将关闭旗下美国以太坊质押（TETH）、Solana 质押（TSOL）和狗狗币（TDOG）三只加密 ETF，最后交易日定于 1 月 28 日。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138108002280329494",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 61,
+      "reposts": 9,
+      "replies": 42,
+      "views": 19849,
+      "bookmarks": 6
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "SoFi 与 Paxos 向美国货币监理署（OCC）提交申请，拟依据将于 1 月 18 日生效的《GENIUS 法案》合规发行稳定币。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138123093671317593",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 40,
+      "reposts": 7,
+      "replies": 13,
+      "views": 16713,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "上海市第二中级人民法院二审维持原判，认定演员袁冰妍涉税违法构成根本违约、致古装剧《落花时节又逢君》无法按期播出，判其赔偿补拍损失 2,489 万余元及律师费等费用。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138117874548084831",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 38,
+      "reposts": 5,
+      "replies": 7,
+      "views": 14529,
+      "bookmarks": 5
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "一名抖音博主用 AI 将“房奴”拍成中式恐怖短片（成年人腰拴铁链拖着房子出门、还贷越久铁链越紧），在中文社交平台引发广泛共鸣与热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138122914436448636",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 66,
+      "reposts": 6,
+      "replies": 10,
+      "views": 11478,
+      "bookmarks": 10
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美军打击古巴局势升级：特朗普宣称美国将继续在古巴的军事行动直至古巴“获得自由”；逾 100 名国际法专家联署指美方袭击“明显违法”，国务卿鲁比奥则称美方无意统治或干预。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138078616194093323",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2138112874912367060",
+      "https://x.com/visegrad24/status/2138126400213459427"
+    ],
+    "metrics": {
+      "likes": 13988,
+      "reposts": 1407,
+      "replies": 352,
+      "views": 305326,
+      "bookmarks": 596
+    },
+    "why": "较早报阶段的“多国谴责与战前谈判破裂”出现实质升级，特朗普表态将持续军事行动，意味着西半球地缘冲突短期难以收尾并面临强烈国际法反弹。",
+    "verify": "已对照路透社（Reuters）12 月 29–30 日报道，确认逾百名国际法专家指美方行动明显违法、白宫正评估下一步军事动作；尚未核实：美方后续具体军事部署规模与时间表尚未公开。",
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "也门胡塞武装宣称对沙特阿拉伯境内多处能源设施发动袭击，并警告红海港口，中东能源与航运安全风险再度升温。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2138123061287088218",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 82,
+      "reposts": 27,
+      "replies": 10,
+      "views": 30703,
+      "bookmarks": 5
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-30",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "日本大型银行瑞穗银行（Mizuho）宣布将于 1 月 1 日至 3 日关闭网银与手机 App 服务约 54 小时，以防范新年假期期间的网络攻击风险。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2138124201978675241",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 204,
+      "reposts": 71,
+      "replies": 16,
+      "views": 44197,
+      "bookmarks": 17
+    },
+    "tags": []
   }
 ]
