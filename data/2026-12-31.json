@@ -431,5 +431,228 @@
       "立场账号",
       "待核实"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "马斯克宣布 xAI 新一代模型定名为 Grok 5，称其在部分真实的特斯拉与 SpaceX 工程基准测试中已超越所有公开发布的前沿模型，并已向部分精选用户开放 Grok 5 Beta 试用。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2138440381725319215",
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2138452693840527767"
+    ],
+    "metrics": {
+      "likes": 38653,
+      "reposts": 2935,
+      "replies": 4385,
+      "views": 2221003,
+      "bookmarks": 2260
+    },
+    "why": "xAI 直接定名并内测 Grok 5，且强调真实工业与航天工程基准，标志着前沿大模型竞争正进一步向硬核工程与企业级生产场景纵深推进。",
+    "verify": "已核对马斯克本人 X 原帖及 Cointelegraph 跟进报道；关于超越所有公开前沿模型的说法系马斯克单方披露，目前尚无公开第三方评测或技术报告印证。"
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "The Information 独家披露，甲骨文（Oracle）正从博通（Broadcom）借款最高约 160 亿美元，用于采购 OpenAI 与博通联合研发的自研芯片“Jalapeño”并出租给 OpenAI，首次为 OpenAI 自研芯片计划跑通外部融资结构。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2138395362062741854",
+    "extra_urls": [
+      "https://x.com/ChainCatcher_/status/2138452197675528369"
+    ],
+    "metrics": {
+      "likes": 11,
+      "reposts": 5,
+      "replies": 3,
+      "views": 7994,
+      "bookmarks": 5
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Anthropic CEO Dario Amodei 表态称安全将成为公司 2027 年的首要任务，并呼吁整个 AI 行业展开一场“安全领域的向上竞赛（Race to the Top on security）”。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138440049226055771",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 79,
+      "reposts": 5,
+      "replies": 26,
+      "views": 24458,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "2026 年加密货币被盗总额创下 100 亿美元历史新高；据 CNBC 与 Chainalysis 年终统计，全年黑客攻击与盗窃损失较 2025 年大幅飙升。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2138477703623856181",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 806,
+      "reposts": 83,
+      "replies": 115,
+      "views": 110400,
+      "bookmarks": 28
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "BTC 与 ETH 年末反弹引发空头清算与巨鲸提币：Abraxas Capital 过去 16 小时从 Binance 与 Kraken 累计提走 2,920 枚 BTC（约 1.42 亿美元）和 42,000 枚 ETH（约 6,670 万美元）；同期交易员 0x6fad 的 1,087 万美元 BTC/ETH 空单被全额清算。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138449572963946718",
+    "extra_urls": [
+      "https://x.com/lookonchain/status/2138459258174005618"
+    ],
+    "metrics": {
+      "likes": 79,
+      "reposts": 6,
+      "replies": 29,
+      "views": 28442,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "随着 $ZEC 强势逼近千元关口，链上最大 ZEC 空头地址 0x95fe 持有的 14,116 枚 ZEC（约 1,403 万美元）空单浮亏已超 200 万美元，逼近 1,016.18 美元清算价。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138471685066310133",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 73,
+      "reposts": 5,
+      "replies": 28,
+      "views": 27212,
+      "bookmarks": 4
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "特朗普正式签署法案，禁止中国汽车进入美国市场至少至 2042 年，并授权美国商务部可无限期延长禁令，实质上长期封锁中国车企及网联汽车进入美国的路径。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2138474834686324784",
+    "extra_urls": [
+      "https://x.com/WatcherGuru/status/2138474527537451433",
+      "https://x.com/Polymarket/status/2138475730363183295"
+    ],
+    "metrics": {
+      "likes": 1007,
+      "reposts": 96,
+      "replies": 102,
+      "views": 117703,
+      "bookmarks": 58
+    },
+    "why": "这是美国将针对中国智能网联汽车的限制由行政规则上升为跨周期联邦立法的关键一步，直接重塑中国新能源车企的全球出海版图与中美科技制造供应链格局。",
+    "verify": "已对照路透社（12 月 31 日）、《连线》及《卫报》报道，核实法案签署及“至少至 2042 年、商务部可延期”条款属实。"
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "西安科技大学雁塔校区被曝保安与外卖员发生冲突，网传视频显示保安多次踩踏外卖员头部，引发中文社交平台对校园安保暴力与外卖员权益的热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138470217864880620",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 45,
+      "reposts": 3,
+      "replies": 8,
+      "views": 11894,
+      "bookmarks": 11
+    },
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "特朗普正式签署行政令，以国家安全为由全面禁止从美国向索马里汇款，白宫已同步发布官方事实清单。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2138462602238046330",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 4586,
+      "reposts": 273,
+      "replies": 184,
+      "views": 189643,
+      "bookmarks": 76
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "特朗普签署公告宣布自 1 月 1 日起对进口精炼铜加征 15% 关税，消息刺激美国铜价盘中飙升 12%。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138475732514804023",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 304,
+      "reposts": 48,
+      "replies": 28,
+      "views": 23323,
+      "bookmarks": 18
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美军空袭古巴后续发酵：多支民间救援组织已在古巴周边部署飞机和船只准备撤离滞留当地的美国公民（外媒估计约 5,000 至 12,000 人），同时网传哈瓦那上空出现无人机。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138470433209111014",
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2138487890489561581"
+    ],
+    "metrics": {
+      "likes": 1375,
+      "reposts": 188,
+      "replies": 27,
+      "views": 55731,
+      "bookmarks": 63
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "澳大利亚最大连锁超市 Woolworths 披露，近期遭受的网络攻击已导致其本月损失 6.47 亿美元（约 10 亿澳元）销售额，线上购物服务仍在恢复中。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138486323325583784",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 201,
+      "reposts": 46,
+      "replies": 34,
+      "views": 14265,
+      "bookmarks": 12
+    }
   }
 ]
