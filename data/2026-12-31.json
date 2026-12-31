@@ -654,5 +654,230 @@
       "views": 14265,
       "bookmarks": 12
     }
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "路透社独家披露，Anthropic 在与谷歌 AI 遭入侵相近的时间段内也遭遇了类似黑客攻击尝试，但已成功拦截，目前无迹象显示有数据或模型被窃。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138515547776016714",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 119,
+      "reposts": 16,
+      "replies": 40,
+      "views": 32663,
+      "bookmarks": 5
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 分享夜间 AI 工作流新范式：半夜产生灵感后直接交给 Claude 在醒来前完成，并晒出基于最新研究自动生成的“人类深时历史分布地图”，引发高比例收藏。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2138565028135735790",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 245,
+      "reposts": 15,
+      "replies": 104,
+      "views": 15780,
+      "bookmarks": 89
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "GitHub 开源 AI 红队安全工具 Decepticon 引发中文技术圈关注：由 16 个专业 AI Agent 组成自动化攻防团队，覆盖漏洞研究与逆向工程，兼容 GPT、Claude、Gemini、DeepSeek、Grok 及本地 Ollama。",
+    "author": "@haoge6699",
+    "url": "https://x.com/haoge6699/status/2138536634056605815",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 29,
+      "reposts": 2,
+      "replies": 12,
+      "views": 2197,
+      "bookmarks": 31
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "香港将自 2027 年 1 月 1 日起强制加密资产平台按年向税务局上报客户交易数据，正式落地 OECD 加密资产申报框架（CARF），实现与 79 个司法管辖区的自动涉税信息交换。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138560940014440740",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 157,
+      "reposts": 24,
+      "replies": 54,
+      "views": 30946,
+      "bookmarks": 10
+    },
+    "why": "香港正式迈入加密资产跨境税务透明时代，直接影响通过香港合规平台或关联通道交易的个人与机构税务合规成本，并与全球 79 个司法管辖区形成信息联动。",
+    "verify": "已核验香港税务局（IRD）CARF 官方说明页面及 OECD 第二批 27 个司法管辖区自 2027 年 1 月 1 日启动加密税务数据采集的公开日程，内容属实。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Opentensor 基金会披露，攻击者利用后量子钱包迁移漏洞从 5 个 Bittensor 账户盗走约 22.9 万枚 $TAO，目前已有近半数损失获得赔付。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138500432368418987",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 207,
+      "reposts": 15,
+      "replies": 52,
+      "views": 35911,
+      "bookmarks": 6
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "午报追踪的链上最大 $ZEC 空头正式全额爆仓：14,116 枚 ZEC（约 1,450 万美元）空单被强平、亏损 257 万美元，随后该地址立即反手再开 4,677 枚 ZEC（约 485 万美元）10 倍空单，新清算价 1,086.12 美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138514577059185005",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 253,
+      "reposts": 23,
+      "replies": 73,
+      "views": 51973,
+      "bookmarks": 6
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "加密货币交易所 Crypto.com 披露第三方数据库服务商 ScyllaDB 发生安全事件，可能导致部分交易所客户的交易数据暴露，平台强调客户资金全程未受威胁。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138576017287479798",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 73,
+      "reposts": 10,
+      "replies": 43,
+      "views": 24201,
+      "bookmarks": 4
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "新华社受权发布《中华人民共和国反间谍法实施条例》，自 2027 年 2 月 1 日起施行；其中第九条细化通过网络、电话等方式联系间谍组织并表达投靠意愿的界定条款，引发中文舆论热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138575914585718850",
+    "extra_urls": [
+      "https://x.com/dw_chinese/status/2138568343044891108"
+    ],
+    "metrics": {
+      "likes": 155,
+      "reposts": 22,
+      "replies": 32,
+      "views": 31227,
+      "bookmarks": 37
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "跨年夜前夕，四川达州、河南漯河、江西赣州等多地以“存在安全风险”“不可抗力因素”为由临时叫停原定跨年音乐会等活动，达州已搭建舞台连夜拆除。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138570859577311398",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 117,
+      "reposts": 6,
+      "replies": 39,
+      "views": 24035,
+      "bookmarks": 14
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "受市场担忧特朗普政府准备重启对伊朗军事打击及中东局势升级影响，国际油价单日暴涨逾 6%：美国 WTI 原油突破 80 美元/桶，布伦特原油期货涨至 89.42 美元/桶。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2138565685731373328",
+    "extra_urls": [
+      "https://x.com/KobeissiLetter/status/2138578526458843603",
+      "https://x.com/FirstSquawk/status/2138581214995075524"
+    ],
+    "metrics": {
+      "likes": 1300,
+      "reposts": 137,
+      "replies": 137,
+      "views": 148522,
+      "bookmarks": 33
+    },
+    "why": "美伊冲突升温已从早报的白宫高层会议消息传导至全球能源市场实质定价；油价重回 80–90 美元区间将直接冲击通胀预期，并与美联储鹰派加息路径形成叠加压力。",
+    "verify": "已核验路透社 12 月 31 日即时报道（美油与布伦特均大涨约 6%，主因市场担忧美国评估重启对伊朗打击及胡塞武装袭击利雅得），行情与催化因素均属实。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "美国 10 年期国债收益率临近年末收官仍站在 5% 上方，有望自 2001 年以来首次在年末收于 5% 以上，高利率预期持续压制年末风险资产估值。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138591999930270016",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 42,
+      "reposts": 2,
+      "replies": 14,
+      "views": 7747,
+      "bookmarks": 7
+    },
+    "tags": []
+  },
+  {
+    "date": "2026-12-31",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "索罗斯家族办公室完成核心交接：亚历山大·索罗斯正式接管规模约 280 亿美元的家族基金监督权，乔治·索罗斯同步重启传奇对冲基金“量子（Quantum）”名称。",
+    "author": "@zerohedge",
+    "url": "https://x.com/zerohedge/status/2138587265475530846",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 33,
+      "reposts": 11,
+      "replies": 11,
+      "views": 29736,
+      "bookmarks": 4
+    },
+    "tags": []
   }
 ]
