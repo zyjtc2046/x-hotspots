@@ -1,0 +1,442 @@
+[
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "马斯克发文称 Grok 5 将几乎每天快速迭代，并称已看到通往榜首的清晰路径；Polymarket 援引评测称 Grok 5 Beta 距当前榜首 Claude Opus 5.6 仅差 5 分。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2138741044728733747",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2138742334447849671"
+    ],
+    "metrics": {
+      "likes": 5066,
+      "reposts": 487,
+      "replies": 730,
+      "views": 532195,
+      "bookmarks": 231
+    },
+    "why": "大模型头部竞争在 2027 年初进入高频日更阶段，Grok 5 若缩小与 Claude Opus 5.6 的评测差距，将直接影响企业与开发者选型及 xAI 估值预期。",
+    "verify": "已对照 @elonmusk 原帖与 @Polymarket 转引内容，确认马斯克本人表态及“距 Claude Opus 5.6 差 5 分”的说法流传；但 Grok 5 Beta 的完整独立基准测试报告与公开复现结果尚未核实。"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "《The Information》发布 2027 年预测称，随着其余 xAI 联合创始人悉数离职、且算力销售已成为 SpaceX 最大收入来源，马斯克或放弃追逐最前沿 AI 模型，转向 AI 基础设施业务。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2138648888777019699",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 287,
+      "reposts": 29,
+      "replies": 348,
+      "views": 179286,
+      "bookmarks": 135
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 指出，历次工业革命（铁路、农技推广、乡村电气化等）均依赖政府大规模公共基建投资释放技术红利，引发对当前 AI 时代公共投入缺口的讨论。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2138679786939547915",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 554,
+      "reposts": 87,
+      "replies": 100,
+      "views": 27320,
+      "bookmarks": 101
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "Anthropic CEO Dario Amodei 表示 2027 年公司将把安全放在首位，“即便会放慢模型研发进度”；消息公布后公司股价当日下跌 7%。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2138738428254814271",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 283,
+      "reposts": 22,
+      "replies": 24,
+      "views": 61034,
+      "bookmarks": 16
+    },
+    "why": "头部 AI 实验室公开将安全置于迭代速度之前并立即引发资本市场定价调整，折射 AI 网络攻防升级对行业商业化节奏的实质制约。",
+    "verify": "已对照 i10X News 与 The Next Web 报道，核实 Dario Amodei 将安全列为 2027 年首要优先级并提及近期挫败网络攻击的背景；Anthropic 具体股价跌幅“7%”仅见于 @spectatorindex 快讯，尚未对照交易所收盘数据进一步核实。"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "博主分享 AI 绕过传统专业打版与仿真软件、直接以线束从零编织成衣的案例，认为不仅表层软件受冲击，专业级工业仿真软件也将被绕过，下一步是 AI 直接控制流水线。",
+    "author": "@turingou",
+    "url": "https://x.com/turingou/status/2138541636951150717",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 280,
+      "reposts": 23,
+      "replies": 7,
+      "views": 51833,
+      "bookmarks": 194
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "AI 驱动网络攻击激增：CBS 报道称网安专家周均工时已达 80 小时、甚至有人被从退休状态召回；美国弗吉尼亚州同日因州政府机构遭 AI 网攻宣布进入紧急状态并动用国民警卫队。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138741231945433307",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2138747075806601310"
+    ],
+    "metrics": {
+      "likes": 340,
+      "reposts": 57,
+      "replies": 22,
+      "views": 17148,
+      "bookmarks": 30
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI",
+    "summary": "2026 年最后一天 ChatGPT 出现大范围访问异常，多地用户反馈无法正常使用；外媒称 OpenAI 官方状态页一度仍显示正常。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138731896167354659",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2138728391587361272"
+    ],
+    "metrics": {
+      "likes": 332,
+      "reposts": 18,
+      "replies": 55,
+      "views": 29005,
+      "bookmarks": 8
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Crypto",
+    "summary": "美国财政部 FinCEN 第二次推迟针对加密交易所 MEXC 的部分资金转移禁令，生效日期顺延至 2027 年 2 月 8 日。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138636462996308191",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 216,
+      "reposts": 22,
+      "replies": 42,
+      "views": 45292,
+      "bookmarks": 13
+    },
+    "why": "FinCEN 禁令直接涉及美国银行体系与离岸交易所 MEXC 的资金通道，二次延期给机构与用户留出约五周缓冲期，也反映美方反洗钱执法落地节奏的博弈。",
+    "verify": "已对照 CryptoBriefing、Cryptopolitan 及 CoinGabbar 报道，核实 FinCEN 第二次延期并将生效日延至 2027 年 2 月 8 日；延期背后的具体合规协商条款尚未公开披露。"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Crypto",
+    "summary": "美国中央司令部（CENTCOM）联合跨部门机构在 2026 年共查扣近 4.75 亿美元伊朗关联加密资产，相关资金正发放给逾 1,300 名在伊拉克和阿富汗遇袭的美方人员及金星家庭。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138661609610362923",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 211,
+      "reposts": 27,
+      "replies": 45,
+      "views": 38517,
+      "bookmarks": 7
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Crypto",
+    "summary": "链上监测显示 USDC 国库短时连续增发超 3.64 亿美元 USDC（先铸造 2.5 亿枚，数小时后再铸造约 1.15 亿枚），期间另有约 2.44 亿枚 USDC 转入未知钱包。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2138634810960568548",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2138684491535143206",
+      "https://x.com/whale_alert/status/2138678434301632629"
+    ],
+    "metrics": {
+      "likes": 150,
+      "reposts": 9,
+      "replies": 19,
+      "views": 53094,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Crypto",
+    "summary": "12 月 31 日美国加密现货 ETF 净流入数据：比特币 ETF 单日净流入 987 BTC（约 5,019 万美元）、7 日净流入 9,091 BTC（约 4.62 亿美元）；以太坊 ETF 单日净流入 40,605 ETH（约 6,639 万美元）。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138635052913484031",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 130,
+      "reposts": 9,
+      "replies": 45,
+      "views": 44426,
+      "bookmarks": 3
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Crypto",
+    "summary": "慢雾创始人余弦年终复盘称，2026 年从年初全民“养虾”（OpenClaw）演变为年底 AI 自动化渗透框架（如 ARTEX）全网横扫，密码学安全与网络安全热度达到前所未有的高度且“还只是起点”。",
+    "author": "@evilcos",
+    "url": "https://x.com/evilcos/status/2138620762739368351",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 203,
+      "reposts": 7,
+      "replies": 10,
+      "views": 15526,
+      "bookmarks": 32
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Crypto",
+    "summary": "量化巨头 QRT 高管 Thomas Uhm 表示，本轮周期中机构采用加密货币的格局已“截然不同”且“黏性显著增强”。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2138645099710222681",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 54,
+      "reposts": 11,
+      "replies": 18,
+      "views": 36034,
+      "bookmarks": 6
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国内形势",
+    "summary": "世界卫生组织 12 月 31 日通报，中国新疆乌鲁木齐一名 MERS（中东呼吸综合征）确诊患者的同住家庭成员检测呈阳性（无症状、无动物接触及外出史），正调查是否存在人际传播；当地本月已确认 3 例 MERS 病例（1 人死亡），系中国 2015 年以来首次报告。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2138657912947954174",
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2138725880545628323"
+    ],
+    "metrics": {
+      "likes": 47,
+      "reposts": 18,
+      "replies": 4,
+      "views": 13063,
+      "bookmarks": 15
+    },
+    "why": "MERS 致死率高且此次为中国逾十年来首次报告确诊病例，若证实存在家庭内人际传播，将直接影响公共卫生防控与跨区域出行预期。",
+    "verify": "已对照世界卫生组织官方疫情通报（WHO 2026-DON638）及《海峡时报》报道，核实乌鲁木齐 3 例确诊（1 例死亡）及 1 名同住家庭成员检测阳性的核心事实；是否构成确切人际传播仍有待 WHO 与中方进一步流行病学和实验室复核。"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国内形势",
+    "summary": "有业内网友称多名台湾科技界供应链高管（涉及主板、线材等行业）因提前收到风声，近年已避免前往中国大陆乃至香港出差，引发对两岸地缘风险影响供应链人员往来的讨论。",
+    "author": "@RickyYu6612",
+    "url": "https://x.com/RickyYu6612/status/2138395519273894148",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 625,
+      "reposts": 77,
+      "replies": 47,
+      "views": 88017,
+      "bookmarks": 139
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国内形势",
+    "summary": "鸿茅药酒事件当事人谭秦东医生去世后，网友转账致其账户触及年度收款上限，大批网友转而涌入其抖音网店下单支持家人，一夜买走约 4 万件商品，不少人备注“不要发货”。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138641325431951528",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 403,
+      "reposts": 32,
+      "replies": 42,
+      "views": 85275,
+      "bookmarks": 53
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国内形势",
+    "summary": "《教师法（修订草案）》提请十四届全国人大常委会第二十六次会议初审，拟明确教师有权表扬、批评学生并依法依规实施教育惩戒，同时严禁体罚并加大对侮辱殴打教师行为的追责力度。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138711790062100811",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 52,
+      "reposts": 6,
+      "replies": 10,
+      "views": 17018,
+      "bookmarks": 13
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国内形势",
+    "summary": "中国国家主席习近平发表 2027 年新年贺词，涉台措辞较 2025 年底的“祖国统一的历史大势不可阻挡”相对缓和，改为“希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来”。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2138648873669378272",
+    "extra_urls": [
+      "https://x.com/ChinaNow24/status/2138604102808666498"
+    ],
+    "metrics": {
+      "likes": 18,
+      "reposts": 4,
+      "replies": 7,
+      "views": 10271,
+      "bookmarks": 0
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国内形势",
+    "summary": "台湾电源供应器龙头台达电创办人郑崇华于 12 月 30 日逝世，享年 92 岁。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2138636918371811579",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 11,
+      "reposts": 0,
+      "replies": 2,
+      "views": 14297,
+      "bookmarks": 1
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国际形势",
+    "summary": "标普 500 指数完成 2026 年最后一个交易日，全年收涨 6.1% 实现连续第四年上涨，但 9 至 12 月连续四个月收跌，为 1941 年以来首次；路透社称美股录得 2022 年以来最弱年度表现。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2138742071691506101",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2138742379431739494",
+      "https://x.com/unusual_whales/status/2138741229055815712",
+      "https://x.com/Reuters/status/2138739490596266215"
+    ],
+    "metrics": {
+      "likes": 475,
+      "reposts": 41,
+      "replies": 48,
+      "views": 53496,
+      "bookmarks": 34
+    },
+    "why": "美股虽保住年线四连阳，但年末罕见四连阴叠加密集加息预期与 AI 估值回调，为 2027 年初全球风险资产定下偏谨慎的基调。",
+    "verify": "已对照路透社（Reuters）年终收盘报道、Business Insider 2026 市场复盘及 Investing.com 数据，核实标普 500 全年涨 6.1% 且创 2022 年以来最弱年度表现；“9 至 12 月四连跌为 1941 年以来首次”出自 @unusual_whales 统计，尚未独立回测历史月线核实。"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国际形势",
+    "summary": "美国参议员伯尼·桑德斯公开批评美方对古巴强硬立场，称“没有任何理智的人会相信古巴会攻击地球上最强大的国家”；路透社同期指出，特朗普对古巴的打击行动正威胁中古关系。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2138729655557603434",
+    "extra_urls": [
+      "https://x.com/Reuters/status/2138736981475471870"
+    ],
+    "metrics": {
+      "likes": 597,
+      "reposts": 25,
+      "replies": 117,
+      "views": 83121,
+      "bookmarks": 10
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国际形势",
+    "summary": "美国 30 年期固定房贷平均利率 2026 年收于 7.25%，自 2001 年以来首次在年末站上 7% 上方，较一年前的 6.15% 明显攀升。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2138734688835351025",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 360,
+      "reposts": 39,
+      "replies": 40,
+      "views": 71649,
+      "bookmarks": 30
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国际形势",
+    "summary": "英伟达（Nvidia）2026 年全年股价累计下跌 28%，市值蒸发约 1.3 万亿美元。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2138743320235106528",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 409,
+      "reposts": 47,
+      "replies": 10,
+      "views": 50932,
+      "bookmarks": 13
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国际形势",
+    "summary": "美国白宫宣布自 2027 年 1 月 1 日起对进口精炼铜加征 15% 关税（2028 年起升至 30%，且叠加现有关税），纽约铜价盘中一度飙升 18%、伦铜大涨 8.5%，叠加美债收益率与美元走强令年末市场承压。",
+    "author": "@qinbafrank",
+    "url": "https://x.com/qinbafrank/status/2138549243849891982",
+    "extra_urls": [
+      "https://x.com/qinbafrank/status/2138586651110912264",
+      "https://x.com/GlobalMktObserv/status/2138565679443743115"
+    ],
+    "metrics": {
+      "likes": 51,
+      "reposts": 4,
+      "replies": 13,
+      "views": 35361,
+      "bookmarks": 21
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "category": "国际形势",
+    "summary": "路透社援引市场调查称，随着全球原油供应预计增长，市场预期 2027 年国际油价将有所回落。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2138731947778052456",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 23,
+      "reposts": 7,
+      "replies": 10,
+      "views": 28679,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  }
+]
