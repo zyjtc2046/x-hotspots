@@ -650,5 +650,205 @@
       "views": 34185,
       "bookmarks": 8
     }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "中国公布人工智能法草案，强调安全治理与人类可控，并明确授权对外国“歧视性限制”采取反制措施，引发全球科技与资本市场高度关注。",
+    "author": "@WatcherGuru",
+    "url": "https://x.com/WatcherGuru/status/2138907763237347366",
+    "metrics": {
+      "likes": 1336,
+      "reposts": 124,
+      "replies": 85,
+      "views": 196226,
+      "bookmarks": 63
+    },
+    "tags": [
+      "值得收藏"
+    ],
+    "why": "中国首次在国家级 AI 立法草案中明确纳入对境外“歧视性限制”的反制条款，直接回应美欧芯片与算力出口管制，标志着中美 AI 竞争从单边管制进入双向法制博弈阶段。",
+    "verify": "已对照彭博社（Bloomberg）1 月 1 日报道核验，确认中国公布 AI 立法草案并包含人类控制、安全治理及反制外国限制等核心条文；法案目前处于草案阶段，最终细则及落地执行力度仍待后续审议明确。"
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "加州多项 AI 监管新法于 2027 年元旦正式生效：要求企业在因 AI 引发大规模裁员时履行强制披露义务，同时禁止销售内置 AI 陪伴聊天机器人的儿童玩具直至 2031 年。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138937273676935448",
+    "extra_urls": [
+      "https://x.com/Polymarket/status/2138948849905566040"
+    ],
+    "metrics": {
+      "likes": 300,
+      "reposts": 28,
+      "replies": 33,
+      "views": 18809,
+      "bookmarks": 28
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "据 Semafor 报道，OpenAI、Anthropic、Meta 等头部 AI 实验室在白宫自愿协议框架下正式引入独立外部安全审计机构。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138862859647865113",
+    "metrics": {
+      "likes": 79,
+      "reposts": 10,
+      "replies": 13,
+      "views": 30568,
+      "bookmarks": 1
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Bittensor 披露因上游 RISC Zero 密码学库存在漏洞，攻击者得以伪造证明并盗取价值 3,600 万美元的 TAO；官方已暂停相关服务并承诺向受影响用户全额赔付。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138877948736282963",
+    "metrics": {
+      "likes": 252,
+      "reposts": 16,
+      "replies": 48,
+      "views": 34046,
+      "bookmarks": 8
+    },
+    "why": "作为 AI+Crypto 赛道龙头，Bittensor 因底层零知识证明库（RISC Zero）漏洞被伪造证明并被盗 3,600 万美元，不仅冲击 TAO 自身估值，也暴露了全行业依赖上游 ZK 基础库的系统性安全风险。",
+    "verify": "已对照 @Cointelegraph 报道与独立安全分析（hol.org）核验，确认因 RISC Zero 库漏洞导致伪造证明盗取约 3,600 万美元 TAO 及链上暂停属实；官方承诺全额赔付的具体资金来源与时间表仍待进一步公告确认。"
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "链上侦探 ZachXBT 披露跨链桥协议 Relay Protocol 疑似遭遇黑客攻击，多条 EVM 链累计被盗超 1,050 万美元，项目方已紧急暂停跨链服务。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138920698903200077",
+    "metrics": {
+      "likes": 150,
+      "reposts": 18,
+      "replies": 47,
+      "views": 46819,
+      "bookmarks": 17
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "链上监测显示，“4.2 万美元 BTC 抄底巨鲸”平掉全部 1,511 枚 BTC（约 7,400 万美元）多单、落袋 897 万美元利润后反手做多以太坊，以 1,598.61 美元均价开出 20 倍杠杆 23,668 枚 ETH（约 3,767 万美元）多单。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2138866058593542634",
+    "metrics": {
+      "likes": 288,
+      "reposts": 17,
+      "replies": 81,
+      "views": 47685,
+      "bookmarks": 38
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "中国外汇交易中心宣布 2027 年调整 CFETS 人民币汇率指数货币篮子权重，欧元权重将首次超越美元成为第一大权重货币。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138959419513754002",
+    "metrics": {
+      "likes": 28,
+      "reposts": 3,
+      "replies": 3,
+      "views": 1781,
+      "bookmarks": 1
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "广州市中级人民法院于 12 月 31 日正式裁定中国恒大地产集团破产，距其受理该集团破产清算案已逾四个月。",
+    "author": "@zaobaosg",
+    "url": "https://x.com/zaobaosg/status/2138931232175980749",
+    "metrics": {
+      "likes": 18,
+      "reposts": 1,
+      "replies": 4,
+      "views": 6447,
+      "bookmarks": 0
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "12 月 31 日跨年夜成都、杭州等多地加强商圈人流管控：成都部分市民翻越护栏涌上街头跨年，杭州湖滨步行街警力排成人墙并循环广播劝离群众，相关视频在 X 上引发热议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2138923193184506011",
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2138928213992603863"
+    ],
+    "metrics": {
+      "likes": 525,
+      "reposts": 43,
+      "replies": 53,
+      "views": 44589,
+      "bookmarks": 54
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "特朗普于 12 月 30 日正式签署法案，禁止中国产汽车进入美国市场至少至 2042 年，并授权美国商务部可无限期延长该禁令。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2138926955680735624",
+    "metrics": {
+      "likes": 23,
+      "reposts": 4,
+      "replies": 10,
+      "views": 5357,
+      "bookmarks": 2
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "国际形势",
+    "summary": "欧元兑美元 2026 年全年跌幅超过 10%，创下自 2015 年以来最差年度表现。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2138944320074080551",
+    "metrics": {
+      "likes": 267,
+      "reposts": 26,
+      "replies": 19,
+      "views": 13813,
+      "bookmarks": 11
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "edition": "国际形势",
+    "summary": "路透社报道，针对特朗普近期涉台言论，台湾地区领导人赖清德公开回应称“台湾就是台湾，中国就是中国”。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2138947103321678244",
+    "metrics": {
+      "likes": 49,
+      "reposts": 10,
+      "replies": 9,
+      "views": 81265,
+      "bookmarks": 5
+    }
   }
 ]
