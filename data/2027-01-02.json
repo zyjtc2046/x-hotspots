@@ -1,0 +1,503 @@
+[
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "特斯拉发布 Optimus Gen 3 自主演示视频引发“真人穿套服”质疑，特斯拉 AI 负责人回应称“这是我们能期待的最高赞誉”。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2139080852470628730",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2876,
+      "reposts": 140,
+      "replies": 76,
+      "views": 74511,
+      "bookmarks": 98
+    },
+    "why": "Optimus Gen 3 宣称纯视觉端到端自主、无遥操作，是具身智能从实验室走向商业化量产的关键里程碑，直接牵动特斯拉估值与机器人产业链预期。",
+    "verify": "对照 ServoSpace、Techi、TIKR 及韩国《京乡新闻》1 月 1 日报道，已核实特斯拉发布 Optimus Gen 3 踢球等自主演示视频并宣称无遥操作；尚未核实的是演示全程是否经第三方独立现场验证，且外售预计仍需约一年。"
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "Andrew Kang《2027：新机器人经济》深度研报热传：开源将使机器人“大脑”智力成本趋近于零，闭源收费窗口仅剩 6—18 个月，未来暴利将集中在整机硬件产能与设备租赁金融杠杆。",
+    "author": "@kewangx",
+    "url": "https://x.com/kewangx/status/2138768648928153851",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 767,
+      "reposts": 150,
+      "replies": 32,
+      "views": 159437,
+      "bookmarks": 1171
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "沃顿商学院教授 Ethan Mollick 表示，AI 让当下成为自启蒙运动以来学者理解世界的最佳时代，许多过去难以回答的跨学科问题正变得触手可及（但对学术岗位与学科前景的影响尚不明朗）。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2138973231491235950",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 612,
+      "reposts": 59,
+      "replies": 175,
+      "views": 34459,
+      "bookmarks": 192
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "宝玉提醒 AI 编程工具用户定期清理 ~/.agents/skills、~/.claude/skills、~/.codex/skills 目录，删除多余的 skills 以免白白占用宝贵的上下文空间。",
+    "author": "@dotey",
+    "url": "https://x.com/dotey/status/2138787146429288904",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 492,
+      "reposts": 39,
+      "replies": 240,
+      "views": 58116,
+      "bookmarks": 363
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "Ethan Mollick 指出科学出版正加速分化为“双轨制”：重大 AI 与物理突破率先发布在 X、GitHub 和 arXiv 上，传统同行评审期刊则逐渐退居“常规科学”成果的发布渠道。",
+    "author": "@emollick",
+    "url": "https://x.com/emollick/status/2138919072696000573",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 618,
+      "reposts": 46,
+      "replies": 124,
+      "views": 39183,
+      "bookmarks": 87
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "《华尔街日报》报道称，尽管外界曾普遍担忧 AI 会终结传统律所，但现阶段该技术反而在法律服务行业催生出意料之外的业务繁荣。",
+    "author": "@WSJ",
+    "url": "https://x.com/WSJ/status/2139092744077238621",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 143,
+      "reposts": 27,
+      "replies": 19,
+      "views": 55488,
+      "bookmarks": 97
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "The Information 披露，Anthropic 最新模型 Claude Opus 5.6 大范围拦截与 AI 模型训练相关的研究工作，引发原本最支持它的 AI 安全学者强烈不满，不少人已退订并转向 Google 等竞品。",
+    "author": "@theinformation",
+    "url": "https://x.com/theinformation/status/2138998869023170979",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 135,
+      "reposts": 26,
+      "replies": 24,
+      "views": 20804,
+      "bookmarks": 14
+    },
+    "why": "核心开发者与安全研究员是 Anthropic 最具黏性的口碑群体，过度防蒸馏/防训练护栏若导致核心用户流失，将削弱 Claude 在科研生态的领先优势。",
+    "verify": "对照 Anthropic 官方博客《Expanding our safeguards on AI research》及 The Verge 报道，已核实 Opus/Sonnet 5.6 确实新增针对大模型预训练研究的拦截限制并引发社区争议；尚未核实具体退订规模。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "AI",
+    "summary": "独立开发者向阳乔木宣布开源 4 款自用效率工具（录屏 Capwise、截图 Rockshot、播客 Subcast、阅读+播客 Sip），并启动用 Blood 语言开发自用语音输入法 Voco。",
+    "author": "@vista8",
+    "url": "https://x.com/vista8/status/2139008185176617448",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 109,
+      "reposts": 10,
+      "replies": 42,
+      "views": 7032,
+      "bookmarks": 103
+    },
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "受媒体称特朗普正权衡对伊朗发动新一轮空袭的消息冲击，比特币扩大跌幅并跌破 48,000 美元关口。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2139110753760370779",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 431,
+      "reposts": 42,
+      "replies": 66,
+      "views": 45616,
+      "bookmarks": 16
+    },
+    "why": "地缘政治突发升级叠加美债收益率走高，直接触发加密市场避险抛售与杠杆清算，BTC 失守 5 万与 4.8 万美元两道心理关口将放大短期波动。",
+    "verify": "对照 PrimeXBT、Analytics Insight 及 Binance News 1 月 1—2 日行情报道，已核实受伊朗空袭传闻与油价走高拖累，BTC 从 5 万美元下方继续下挫；尚未核实白宫最终军事决定。"
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "链上监测显示，Ripple 在元旦当天通过托管账户分两笔合计解锁 8 亿枚 XRP（先 5 亿枚约 3.75 亿美元，后 3 亿枚约 2.24 亿美元，合计近 6 亿美元）。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2138966135227728093",
+    "extra_urls": [
+      "https://x.com/whale_alert/status/2138984292147474657"
+    ],
+    "metrics": {
+      "likes": 341,
+      "reposts": 55,
+      "replies": 48,
+      "views": 92164,
+      "bookmarks": 17
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Cointelegraph 统计称，Strategy（原 MicroStrategy）2026 年全年共买入 182,500 枚 BTC，超过同期全网矿工产出；但其买入均价达 75,340 美元，随 BTC 跌至 4.9 万美元下方，持仓浮亏显著。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2139044116449079657",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 401,
+      "reposts": 41,
+      "replies": 93,
+      "views": 37954,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "2026 年美国加密现货 ETF 全年净资金流分化：BTC 现货 ETF 净流出 73.6 亿美元、ETH 净流出 17.5 亿美元，而 SOL 与 XRP 现货 ETF 逆势分别净流入 6.24 亿美元和 5.91 亿美元。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2138969326770131046",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 269,
+      "reposts": 37,
+      "replies": 91,
+      "views": 53058,
+      "bookmarks": 12
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "链上监测到 3 亿枚 USDC（约 3 亿美元）大额资金从借贷协议 Aave 转出至未知钱包。",
+    "author": "@whale_alert",
+    "url": "https://x.com/whale_alert/status/2138962280255565866",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 123,
+      "reposts": 24,
+      "replies": 16,
+      "views": 68834,
+      "bookmarks": 2
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "Crypto",
+    "summary": "Bullish 交易所总裁向 CoinDesk 表示，目前加密交易所新增业务管线主要来自传统银行、财富管理机构和大型投资公司。",
+    "author": "@CoinDesk",
+    "url": "https://x.com/CoinDesk/status/2139007738323603479",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 45,
+      "reposts": 5,
+      "replies": 30,
+      "views": 35126,
+      "bookmarks": 2
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "《求是》2027 年第 1 期提前刊发习近平在中共二十届五中全会上的讲话，集中回应社会对“全面从严治党是否过头、是否影响干部积极性与经济发展”以及“反腐多年为何腐败问题仍多”等五个问题。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2139043976724590655",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 261,
+      "reposts": 24,
+      "replies": 82,
+      "views": 72965,
+      "bookmarks": 80
+    },
+    "why": "新年首期《求是》文章定调 2027 年政治与治理基调，明确反腐高压与全面从严治党不会放松，对体制内治理预期和宏观政策执行均有风向标意义。",
+    "verify": "对照中国政府网（gov.cn）与工信部官网 12 月 31 日通稿，已核实 2027 年第 1 期《求是》确刊发习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》并聚焦全面从严治党；原帖发布者为立场账号，引用时已剔除其评论色彩。",
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "一名男孩与母亲争吵后自缢离世，有博主应母亲思念之情用 AI“复活”男孩并生成其向母亲鞠躬道歉的视频，引发国内网络关于 AI 伦理与家庭关系的强烈争议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2139081727893237882",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 364,
+      "reposts": 27,
+      "replies": 42,
+      "views": 49136,
+      "bookmarks": 74
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "中文时政博主梳理特朗普 2026 年对华政策“两面性”：一方面全年与习近平会晤 4 次共 10 天、给予 G2 待遇；另一方面年末一周密集推进涉古巴行动、高端芯片出口管制立法及联网汽车安全法案。",
+    "author": "@sohfangwei",
+    "url": "https://x.com/sohfangwei/status/2138874291609285066",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 232,
+      "reposts": 37,
+      "replies": 63,
+      "views": 59881,
+      "bookmarks": 53
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "欧盟外交事务发言人威甘德 1 月 1 日在 X 发文重申“反对任何单方面改变台海现状的行为”，强调航行与飞越自由；同日赖清德反驳特朗普关于芯片产自“中国（台湾）”的说法，称台湾制造与中国制造不容混淆。",
+    "author": "@VOAChinese",
+    "url": "https://x.com/VOAChinese/status/2138981185929773122",
+    "extra_urls": [
+      "https://x.com/dw_chinese/status/2139001194974728445"
+    ],
+    "metrics": {
+      "likes": 179,
+      "reposts": 17,
+      "replies": 42,
+      "views": 45567,
+      "bookmarks": 19
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "有英文评论称，在中日外交摩擦僵持下，中方近期在人民大会堂会见约 80 名日本商界领袖，试图通过经贸渠道推动日本商界回国游说本国政府撤回相关表态。",
+    "author": "@aricchen",
+    "url": "https://x.com/aricchen/status/2138998690534805653",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 174,
+      "reposts": 31,
+      "replies": 8,
+      "views": 20969,
+      "bookmarks": 10
+    },
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "路透社援引美国情报评估报道称，古巴和尼加拉瓜正依赖中国提供无人机系统。",
+    "author": "@Reuters",
+    "url": "https://x.com/Reuters/status/2139094331260555374",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 50,
+      "reposts": 25,
+      "replies": 12,
+      "views": 36378,
+      "bookmarks": 5
+    },
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国内形势",
+    "summary": "蒙古国 11 岁男童 A. Altannar 于 12 月 29 日完成坐床仪式，正式成为第十世哲布尊丹巴呼图克图（又称“博格多格根”），涉藏传佛教活佛转世及中蒙敏感议题。",
+    "author": "@RFA_Chinese",
+    "url": "https://x.com/RFA_Chinese/status/2138979020922614097",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 81,
+      "reposts": 2,
+      "replies": 8,
+      "views": 23440,
+      "bookmarks": 12
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美伊冲突风险急剧升温：《纽约邮报》称特朗普预计将授权对伊朗发动新一轮猛烈空袭；Axios 披露特朗普周四致电卡塔尔埃米尔时强硬表示“必须惩罚德黑兰”；同期伊拉克、以色列、约旦上空出现多起战机与加油机活动报告。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2139104462228894116",
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2139107506932891783",
+      "https://x.com/DeItaone/status/2139099887488618951"
+    ],
+    "metrics": {
+      "likes": 1000,
+      "reposts": 175,
+      "replies": 40,
+      "views": 92816,
+      "bookmarks": 49
+    },
+    "why": "若美国对伊朗发动新一轮军事打击，将直接推高国际油价、美债收益率并重创全球风险资产（BTC 已率先跌破 4.8 万美元），左右 2027 年开年宏观交易主线。",
+    "verify": "对照 PrimeXBT、Analytics Insight、Binance News 等报道及 Axios 记者引述，已核实多家媒体同步报道特朗普正权衡对伊朗空袭且油价应声走高；尚未核实的是白宫与五角大楼尚未正式发布空袭授权，中东上空战机与加油机活动目前仅见于社媒及开源情报，尚无官方军事确认。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "挪威 2026 年全年新注册乘用车中纯电动车占比高达 98.2%，刷新历史纪录，基本完成乘用车全面电动化（据媒体报道中国品牌市场份额已升至约 20%）。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2139077218429202742",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 2151,
+      "reposts": 244,
+      "replies": 46,
+      "views": 143468,
+      "bookmarks": 64
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "美国威斯康星州州长 Tony Evers 宣布为热门纪录片《制造杀人犯》（Making a Murderer）主角 Brendan Dassey 减免终身监禁刑期。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2139085530013016286",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 543,
+      "reposts": 58,
+      "replies": 32,
+      "views": 259924,
+      "bookmarks": 53
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "法国《世界报》委托 Verian 所做的新民调显示，67% 的法国受访者认为极左翼政党“不屈法国”（LFI）领袖梅朗雄对民主构成威胁。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2139085500296171805",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 512,
+      "reposts": 66,
+      "replies": 21,
+      "views": 26110,
+      "bookmarks": 10
+    },
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "日本 IPO 市场明显降温：2026 年全年 IPO 数量同比减少 10 宗至 56 宗，创 2013 年以来新低，较 2021 年高点已缩水过半。",
+    "author": "@KobeissiLetter",
+    "url": "https://x.com/KobeissiLetter/status/2139080970523562344",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 244,
+      "reposts": 15,
+      "replies": 55,
+      "views": 86130,
+      "bookmarks": 22
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "全美房地产经纪人协会（NAR）数据显示，2026 年成为美国十余年来楼市成交最冷清的一年，11 月成屋销售年化折合 349 万套，同比大降 14.7%，为 2010 年 7 月以来最慢增速。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2139104626708209970",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 222,
+      "reposts": 26,
+      "replies": 45,
+      "views": 54854,
+      "bookmarks": 18
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "早报",
+    "category": "国际形势",
+    "summary": "英国旨在打造首个“无烟一代”的标志性法律于 2027 年 1 月 1 日正式生效，实体及网络零售商终身不得向 2009 年 1 月 1 日及以后出生者出售烟草制品。",
+    "author": "@dw_chinese",
+    "url": "https://x.com/dw_chinese/status/2138970241279373554",
+    "extra_urls": [],
+    "metrics": {
+      "likes": 116,
+      "reposts": 9,
+      "replies": 21,
+      "views": 21322,
+      "bookmarks": 19
+    }
+  }
+]
