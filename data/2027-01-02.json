@@ -499,5 +499,217 @@
       "views": 21322,
       "bookmarks": 19
     }
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "马斯克宣布 Grok 5 Beta 开放测试范围从 1,000 人扩大至 10,000 人，团队每天多次推送 Bug 修复并全面推进优化，预计本周晚些时候上线更好的游戏画面与音效。",
+    "author": "@elonmusk",
+    "url": "https://x.com/elonmusk/status/2139127433043341772",
+    "metrics": {
+      "likes": 25503,
+      "reposts": 1440,
+      "replies": 2286,
+      "views": 2872587,
+      "bookmarks": 842
+    },
+    "extra_urls": [],
+    "why": "Grok 5 作为 xAI 新一代旗舰模型迅速扩至万人级公测，且专门强调游戏画面与音效等实时交互能力，折射头部大模型竞争正从文本推理进一步迈向实时多模态与互动娱乐。",
+    "verify": "为马斯克个人官方账号在 X 直接发布的一手公告；实际基准评测表现及全量开放时间表尚未公布。"
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Anthropic 承认自 2024 年 6 月至 2026 年 12 月的两年半内，Claude 曾将用户的聊天、项目与 Artifact 标题发送给外部反欺诈公司 Sift，部分手机用户的位置数据亦被共享。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2139194490154107098",
+    "metrics": {
+      "likes": 1566,
+      "reposts": 169,
+      "replies": 83,
+      "views": 160258,
+      "bookmarks": 157
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "AI",
+    "summary": "Google Antigravity 在 2027 年开年为所有用户全面重置 Gemini 使用额度。",
+    "author": "@testingcatalog",
+    "url": "https://x.com/testingcatalog/status/2139152350333862356",
+    "metrics": {
+      "likes": 312,
+      "reposts": 12,
+      "replies": 30,
+      "views": 13061,
+      "bookmarks": 20
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "美以对伊战火外溢至海湾多国（沙特击落 5 枚导弹，阿联酋与科威特应对袭击），周末避险抛售加剧，比特币进一步下探至 46,346 美元低点（较早报跌破 4.8 万美元关口再跌近 1,700 美元）。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2139195011635818871",
+    "metrics": {
+      "likes": 229,
+      "reposts": 24,
+      "replies": 23,
+      "views": 30227,
+      "bookmarks": 4
+    },
+    "extra_urls": [
+      "https://x.com/DeFiTracer/status/2139145278791770394"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "加密市场急挫引发大规模清算：过去 24 小时全网 92,485 名交易者爆仓，清算总额达 4.6561 亿美元，其中 86% 为多单，最大单笔爆仓为 Hyperliquid 上一笔 1,116 万美元的 BTC 多单。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2139187458264760528",
+    "metrics": {
+      "likes": 48,
+      "reposts": 6,
+      "replies": 48,
+      "views": 23291,
+      "bookmarks": 2
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "Crypto",
+    "summary": "日本比特币财库公司 Metaplanet 2026 年共买入 9,080 枚 BTC，最新持仓约 44,000 枚，远低于原定年底持有 10 万枚的目标；公司已于 12 月取消该目标，且现可出售约 15% 持仓。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2139210114347250056",
+    "metrics": {
+      "likes": 73,
+      "reposts": 5,
+      "replies": 31,
+      "views": 18083,
+      "bookmarks": 2
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "网传“联通助理”宣传截图显示，联通安全管家推出“通话风险告警”功能，用户授权开启后可在接听电话时实时比对诈骗话术并在挂断后提醒，引发网民对“通话监听式反诈”与隐私边界的争议。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2139194974390693977",
+    "metrics": {
+      "likes": 103,
+      "reposts": 6,
+      "replies": 9,
+      "views": 20868,
+      "bookmarks": 22
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号",
+      "待核实"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "国内形势",
+    "summary": "网友拍到陕西榆林在零下 22 度低温下洒水车仍进行路面洒水作业，路面迅速结起厚冰导致多辆电动车接连滑倒，引发国内社交平台对基层机械化作业与冬季道路安全的强烈批评。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2139200005189902531",
+    "metrics": {
+      "likes": 99,
+      "reposts": 9,
+      "replies": 23,
+      "views": 18433,
+      "bookmarks": 11
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美以联合重启对伊朗大规模空袭，美军中央司令部（CENTCOM）确认首次对伊朗投下重达 21,600 磅的“炸弹之母”（GBU-43 MOAB）打击革命卫队驻军岛屿；伊朗随即向以色列（特拉维夫传出爆炸）及海湾多国发射导弹反击。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2139175301682995347",
+    "metrics": {
+      "likes": 6128,
+      "reposts": 508,
+      "replies": 120,
+      "views": 283615,
+      "bookmarks": 345
+    },
+    "extra_urls": [
+      "https://x.com/unusual_whales/status/2139196366249406965",
+      "https://x.com/spectatorindex/status/2139213340413247574",
+      "https://x.com/FT/status/2139215985596907825"
+    ],
+    "why": "相较早报“特朗普权衡空袭”，美以已正式重启全面对伊军事打击并动用美军最大非核武器 MOAB，叠加伊朗跨国导弹反击，中东战火外溢风险骤升，直接冲击全球能源预期与周末开市的加密资产。",
+    "verify": "对照《金融时报》、路透社及 Air & Space Forces Magazine 1 月 2 日报道，已核实美以联合大规模空袭伊朗、CENTCOM 确认投放 GBU-43 MOAB 及伊朗导弹反击；具体伤亡与关键设施损毁情况仍待核实。"
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "随着美以对伊战事急剧升级，美国国务院发布全球警戒（Worldwide Caution）安全警报，敦促全球各地的美国公民保持高度警惕。",
+    "author": "@Polymarket",
+    "url": "https://x.com/Polymarket/status/2139194810422395099",
+    "metrics": {
+      "likes": 4546,
+      "reposts": 537,
+      "replies": 115,
+      "views": 322058,
+      "bookmarks": 396
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "美国民主党众议员 Ro Khanna 宣布，鉴于特朗普重启对伊朗军事打击及涉古巴行动，众议院民主党人将于 1 月 3 日正式提出针对特朗普的弹劾条款（由候任众议员 Angela Gonzales-Torres 提交）。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2139198998573437195",
+    "metrics": {
+      "likes": 2398,
+      "reposts": 154,
+      "replies": 120,
+      "views": 170064,
+      "bookmarks": 73
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "午报",
+    "category": "国际形势",
+    "summary": "据伊朗媒体及 Fox News、Ynet 等外媒报道，伊朗最高领袖高级顾问、前首席核谈判代表赛义德·贾利利（Saeed Jalili）及其家人在美以对德黑兰的空袭中身亡。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2139208812762378690",
+    "metrics": {
+      "likes": 210,
+      "reposts": 12,
+      "replies": 21,
+      "views": 30323,
+      "bookmarks": 15
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
   }
 ]
