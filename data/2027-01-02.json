@@ -711,5 +711,222 @@
     "tags": [
       "立场账号"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "纽约州 AI 安全法正式生效，要求大模型开发者在发生重大 AI 安全事件后 72 小时内向监管机构报告（据路透社）；同日简报亦汇总 OpenAI 发布 55 篇 AI 撰写数学论文、字节 Seedance 3.0 将于 1 月下旬上线等动态。",
+    "author": "@testingcatalog",
+    "url": "https://x.com/testingcatalog/status/2139300970756514018",
+    "metrics": {
+      "likes": 44,
+      "reposts": 1,
+      "replies": 18,
+      "views": 6335,
+      "bookmarks": 5
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "AI",
+    "summary": "Nous Research 旗下 Hermes Agent v1.1.3 在 Marketplace 上线预置智能体目录，首批包含 13 个开箱即用 Agent（覆盖收件箱管理、学习教练、游戏开发工作室等），分官方、认证与社区三档并支持独立隔离安装。",
+    "author": "@testingcatalog",
+    "url": "https://x.com/testingcatalog/status/2139307797657354750",
+    "metrics": {
+      "likes": 44,
+      "reposts": 1,
+      "replies": 20,
+      "views": 4093,
+      "bookmarks": 9
+    },
+    "extra_urls": [],
+    "tags": [
+      "值得收藏"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "链上监测显示 BitMEX 联创 Arthur Hayes（@CryptoHayes）正在清仓式抛售其加密组合，已卖出 75,060 枚 HYPE（512 万美元）、1,550 万枚 ENA（180 万美元）、48,225 枚 VVV（175 万美元）及 385,881 枚 UNI（174 万美元），累计获利 139 万美元。",
+    "author": "@lookonchain",
+    "url": "https://x.com/lookonchain/status/2139285027456508210",
+    "metrics": {
+      "likes": 358,
+      "reposts": 24,
+      "replies": 119,
+      "views": 70340,
+      "bookmarks": 45
+    },
+    "extra_urls": [],
+    "why": "在美以对伊战火骤然升级、周末流动性脆弱的节点，行业标志性宏观多头集中清空逾千万美元主流山寨仓位（含大额 HYPE），既带来直接抛压，也释放强烈的避险信号。",
+    "verify": "为 Lookonchain 基于公开链上地址的实时追踪数据，交易可链上核验；是否为长期清仓或阶段性避险调仓，本人尚未公开回应。",
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "Telegram 关联公链 TON 公布抗量子升级路线图：2 月 28 日启动公开测试、3 月 15 日开启验证者投票，目标 3 月 31 日前完成主网抗量子改造并保持现有钱包兼容。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2139285646158032961",
+    "metrics": {
+      "likes": 188,
+      "reposts": 30,
+      "replies": 73,
+      "views": 33573,
+      "bookmarks": 10
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "Crypto",
+    "summary": "受美以重启对伊空袭刺激，IG 平台周末美油报价一度飙升近 8%（主流市场周一开盘受瞩目）；同日萨尔瓦多近 30 天续增 31 枚 BTC，总持仓达 7,883 枚（现值约 3.72 亿美元）。",
+    "author": "@Cointelegraph",
+    "url": "https://x.com/Cointelegraph/status/2139226815591850359",
+    "metrics": {
+      "likes": 153,
+      "reposts": 20,
+      "replies": 31,
+      "views": 36770,
+      "bookmarks": 5
+    },
+    "extra_urls": [
+      "https://x.com/Cointelegraph/status/2139300752686198942"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "中国外交部表态反对并谴责美以不顾国际社会促和努力，重启对伊朗的大规模军事打击。",
+    "author": "@globaltimesnews",
+    "url": "https://x.com/globaltimesnews/status/2139292427349586210",
+    "metrics": {
+      "likes": 119,
+      "reposts": 24,
+      "replies": 12,
+      "views": 7472,
+      "bookmarks": 6
+    },
+    "extra_urls": [],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "财政部公布 2026 年前 11 个月全国发行地方政府债券约 10.38 万亿元（新增 5.06 万亿、再融资 5.3 万亿，平均利率 1.98%）；另就官方预计 2026 年 GDP 增长约 4.6%，高盛等海外机构与美智库估算存在较大分歧。",
+    "author": "@whyyoutouzhele",
+    "url": "https://x.com/whyyoutouzhele/status/2139285581364420965",
+    "metrics": {
+      "likes": 91,
+      "reposts": 10,
+      "replies": 6,
+      "views": 25274,
+      "bookmarks": 17
+    },
+    "extra_urls": [
+      "https://x.com/whyyoutouzhele/status/2139300685879681091"
+    ],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "国内形势",
+    "summary": "中国自由派经济学家、天则经济研究所联合创始人茅于轼于 2027 年 1 月 1 日在加拿大温哥华因病逝世，享年 97 岁（虚岁 98 岁），引发华语圈广泛讨论与悼念。",
+    "author": "@Teddy689472",
+    "url": "https://x.com/Teddy689472/status/2139276697845346608",
+    "metrics": {
+      "likes": 56,
+      "reposts": 8,
+      "replies": 2,
+      "views": 11128,
+      "bookmarks": 19
+    },
+    "extra_urls": []
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "以色列第 12 频道等以媒援引消息人士称，伊朗最高领袖莫杰塔巴·哈梅内伊及革命卫队总司令艾哈迈德·瓦希迪在美以空袭中身亡；同期以军宣布对伊朗中部纳坦兹（Natanz）核设施发动大规模空袭，伊媒称国安委副秘书巴盖里·卡尼遇袭身亡。",
+    "author": "@spectatorindex",
+    "url": "https://x.com/spectatorindex/status/2139312464173109565",
+    "metrics": {
+      "likes": 5474,
+      "reposts": 898,
+      "replies": 164,
+      "views": 300967,
+      "bookmarks": 287
+    },
+    "extra_urls": [
+      "https://x.com/spectatorindex/status/2139317600199041034",
+      "https://x.com/spectatorindex/status/2139319467717148915",
+      "https://x.com/visegrad24/status/2139313407652176008"
+    ],
+    "why": "若伊朗最高领袖与革命卫队总司令身亡属实且纳坦兹核设施遭重创，中东冲突将升级为政权更迭级全面战争，周一开盘全球原油、美股与加密资产面临剧烈重定价。",
+    "verify": "哈梅内伊与瓦希迪身亡目前仅源自以色列第 12 频道及《以色列时报》引述的以方消息人士，伊朗官方尚未证实（待核实）；以军空袭纳坦兹核设施已有以军方声明与多家媒体跟进。",
+    "tags": [
+      "待核实"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "伊朗反击外溢至欧盟及海湾美方目标：3 枚伊朗弹道导弹朝塞浦路斯方向飞去触发该欧盟成员国防空警报（希腊派出军舰驰援）；另有多架伊朗自杀式无人机袭击美国驻沙特利雅得大使馆。",
+    "author": "@visegrad24",
+    "url": "https://x.com/visegrad24/status/2139309916993016016",
+    "metrics": {
+      "likes": 2165,
+      "reposts": 407,
+      "replies": 89,
+      "views": 92749,
+      "bookmarks": 134
+    },
+    "extra_urls": [
+      "https://x.com/visegrad24/status/2139322555307856365"
+    ],
+    "tags": [
+      "立场账号"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "edition": "晚报",
+    "category": "国际形势",
+    "summary": "重掌众议院的美国民主党公布新一届国会首批拟表决的 25 项法案（据 Axios），聚焦推翻特朗普 2025 年税法中的 Medicaid 削减、推动修宪终结 Citizens United 政治献金裁决、限制胰岛素月费 35 美元及涉战争权力与关税议案。",
+    "author": "@unusual_whales",
+    "url": "https://x.com/unusual_whales/status/2139222469110350177",
+    "metrics": {
+      "likes": 5640,
+      "reposts": 589,
+      "replies": 439,
+      "views": 800792,
+      "bookmarks": 1277
+    },
+    "extra_urls": [],
+    "tags": [
+      "价值观察"
+    ]
   }
 ]
